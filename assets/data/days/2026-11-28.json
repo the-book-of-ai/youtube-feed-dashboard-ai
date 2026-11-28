@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "5hhlNHRVxB4",
+      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-11-28T20:00:34+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5hhlNHRVxB4/hqdefault.jpg"
+    },
+    {
+      "id": "Hyko7HFOTt8",
+      "title": "What makes a productive engineer now",
+      "url": "https://www.youtube.com/shorts/Hyko7HFOTt8",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-11-28T16:00:11+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Hyko7HFOTt8/hqdefault.jpg"
+    },
+    {
+      "id": "PWYEp_jmXHI",
+      "title": "Where to Get 24GB+ of VRAM Now That NVIDIA Pulled It?",
+      "url": "https://www.youtube.com/watch?v=PWYEp_jmXHI",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-11-28T15:30:12+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/PWYEp_jmXHI/hqdefault.jpg"
+    },
+    {
+      "id": "DQwcuXgAIA0",
+      "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+      "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-11-28T14:00:30+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/DQwcuXgAIA0/hqdefault.jpg"
+    }
+  ]
+}
