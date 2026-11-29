@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "wpla6WXxUbY",
+      "title": "Uncensored AI Just Got Archived. Save These Tonight (Heretic AI)",
+      "url": "https://www.youtube.com/watch?v=wpla6WXxUbY",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-11-29T15:30:04+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg"
+    },
+    {
+      "id": "aHcf51UADUY",
+      "title": "Multi Agent System for 5,000+ Developers",
+      "url": "https://www.youtube.com/watch?v=aHcf51UADUY",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-11-29T15:00:48+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg"
+    },
+    {
+      "id": "HIVVDNNb_24",
+      "title": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian",
+      "url": "https://www.youtube.com/watch?v=HIVVDNNb_24",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-11-29T15:00:34+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg"
+    },
+    {
+      "id": "qgA9xm4GuS4",
+      "title": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000... - Joris Bonnefoy, Datadog",
+      "url": "https://www.youtube.com/watch?v=qgA9xm4GuS4",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-11-29T15:00:11+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg"
+    },
+    {
+      "id": "y9dJET0EOvI",
+      "title": "Is Your Agent Any Good? Lessons From a Wide and a... - Ethan Lo & Jason Jiang, Adaptive Security",
+      "url": "https://www.youtube.com/watch?v=y9dJET0EOvI",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-11-29T15:00:10+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg"
+    },
+    {
+      "id": "438fSpJ-FjE",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-11-29T14:00:07+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg"
+    },
+    {
+      "id": "iR4Cy-RURbo",
+      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+      "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-11-29T12:00:11+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
+    }
+  ]
+}
