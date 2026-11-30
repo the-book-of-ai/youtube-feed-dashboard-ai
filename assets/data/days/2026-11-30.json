@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "CPFzXqnxIfk",
+      "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-11-30T20:00:08+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/CPFzXqnxIfk/hqdefault.jpg"
+    },
+    {
+      "id": "sJf0dOU2JJs",
+      "title": "Why \"Fixing\" Vulnerabilities Fails",
+      "url": "https://www.youtube.com/shorts/sJf0dOU2JJs",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-11-30T17:00:11+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg"
+    },
+    {
+      "id": "HlQHw1-5klc",
+      "title": "Why China Is Giving Away Billion Dollar AI for FREE",
+      "url": "https://www.youtube.com/watch?v=HlQHw1-5klc",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-11-30T15:30:08+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/HlQHw1-5klc/hqdefault.jpg"
+    },
+    {
+      "id": "cjiIvQqN5eI",
+      "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+      "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-11-30T14:00:11+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/cjiIvQqN5eI/hqdefault.jpg"
+    },
+    {
+      "id": "A4mVHSblhXM",
+      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-11-30T12:00:21+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg"
+    }
+  ]
+}
