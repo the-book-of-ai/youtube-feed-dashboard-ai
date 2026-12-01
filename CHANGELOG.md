@@ -23,6 +23,10 @@ Entries use these categories, and versions are ordered newest to oldest:
 
 - Moved the America/Los_Angeles timezone notice below the feed update timestamp.
 
+### Fixed
+
+- Clearing dashboard search now resets search controls and opens Today instead of preserving the previously selected day.
+
 ## [0.2.2] - 2026-12-01
 
 ### Changed

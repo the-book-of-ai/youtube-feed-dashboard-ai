@@ -507,7 +507,17 @@
     searchClear.addEventListener("click", function () {
       searchInput.value = "";
       searchClear.hidden = true;
-      renderSearchResults("");
+      themeFilter.value = "";
+      searchScope = "title";
+      document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
+        var active = scopeButton.getAttribute("data-search-scope") === "title";
+        scopeButton.classList.toggle("btn--primary", active);
+        scopeButton.classList.toggle("btn--light-outline", !active);
+        scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      themeFilterLabel.hidden = true;
+      searchInput.placeholder = "Title or channel";
+      showDate(todayISO(), true);
       searchInput.focus();
     });
     document.getElementById("prev-day").addEventListener("click", function () {
