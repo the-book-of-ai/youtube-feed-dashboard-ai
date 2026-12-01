@@ -2,8 +2,9 @@
 <img src="/assets/images/Project-youtube-feed-dashboard-ai-banner-.jpg" alt="Banner"/>
 </div>
 
-[![Update dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/actions/workflows/update-dashboard.yml/badge.svg)](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/actions/workflows/update-dashboard.yml)
-**https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/**
+[![Update dashboard](https://github.com/the-book-of-ai/youtube-feed-dashboard-ai/actions/workflows/update-dashboard.yml/badge.svg)](https://github.com/the-book-of-ai/youtube-feed-dashboard-ai/actions/workflows/update-dashboard.yml)
+
+[Website: The Book of AI YouTube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/)
 
 # YouTube feed dashboard
 
