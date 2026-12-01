@@ -4,6 +4,11 @@ name: Update dashboard
 # Minute 30 avoids the top-of-hour rush. In Pacific time that is about
 # 30 minutes past each hour (PST), or one hour later during PDT.
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/data/**"
   schedule:
     - cron: "30 * * * *"
   workflow_dispatch:

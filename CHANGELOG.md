@@ -22,6 +22,7 @@ Entries use these categories, and versions are ordered newest to oldest:
 ### Changed
 
 - Moved the America/Los_Angeles timezone notice below the feed update timestamp.
+- The dashboard workflow runs automatically when repository changes are pushed to `main`, while data-only commits avoid triggering another run.
 
 ### Fixed
 
