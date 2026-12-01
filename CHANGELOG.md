@@ -12,6 +12,12 @@ Entries use these categories, and versions are ordered newest to oldest:
 - `Security` in case of vulnerabilities.
 - `Deprecated` for soon-to-be removed features.
 
+## [0.2.2] - 2026-12-01
+
+### Changed
+
+- Reduced the System, Light, and Dark appearance buttons to a smaller, compact size.
+
 ## [0.2.1] - 2026-11-17
 
 ### Changed
