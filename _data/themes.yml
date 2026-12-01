@@ -1,0 +1,52 @@
+- name: Agents
+  keywords:
+    - agent
+    - agents
+    - agentic
+    - autonomous
+
+- name: LLMs
+  keywords:
+    - llm
+    - llms
+    - language model
+    - language models
+
+- name: Inference
+  keywords:
+    - inference
+    - serving
+    - vllm
+    - tensor rt
+
+- name: Hardware
+  keywords:
+    - hardware
+    - gpu
+    - nvidia
+    - chip
+    - memory
+
+- name: RAG
+  keywords:
+    - rag
+    - retrieval augmented
+
+- name: Evaluation
+  keywords:
+    - eval
+    - evals
+    - benchmark
+    - evaluation
+
+- name: MCP
+  keywords:
+    - mcp
+    - model context protocol
+
+- name: Coding
+  keywords:
+    - coding
+    - coding agent
+    - code agent
+    - software engineering

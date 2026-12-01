@@ -70,6 +70,37 @@ KAI_FEED = b"""<?xml version="1.0" encoding="UTF-8"?>
 
 
 class ParseTests(unittest.TestCase):
+    def test_theme_rules_tag_title_and_description(self):
+        rules = [
+            {"name": "Agents", "keywords": ["agent", "agentic"]},
+            {"name": "LLMs", "keywords": ["llm", "language model"]},
+        ]
+        video = {
+            "title": "Building an Agentic LLM system",
+            "description": "Hardware and inference",
+        }
+        tags = fetch_feeds.tags_for_video(video, rules)
+        self.assertEqual(tags, ["Agents", "LLMs"])
+
+    def test_parse_theme_rules_supports_yaml_and_json(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            yaml_path = Path(tmp) / "themes.yml"
+            yaml_path.write_text(
+                "- name: MCP\n  keywords:\n    - mcp\n    - model context protocol\n",
+                encoding="utf-8",
+            )
+            rules = fetch_feeds.parse_theme_rules(yaml_path)
+            self.assertEqual(rules[0]["name"], "MCP")
+            self.assertIn("model context protocol", rules[0]["keywords"])
+
+            json_path = Path(tmp) / "themes.json"
+            json_path.write_text(
+                json.dumps({"themes": [{"name": "RAG", "keywords": ["rag"]}]}),
+                encoding="utf-8",
+            )
+            rules = fetch_feeds.parse_theme_rules(json_path)
+            self.assertEqual(rules, [{"name": "RAG", "keywords": ["rag"]}])
+
     def test_build_search_index_dedupes_and_normalizes_records(self):
         merged = {
             "2026-11-09": [

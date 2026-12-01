@@ -7,6 +7,7 @@
 
   var indexData = null;
   var searchData = null;
+  var searchScope = "title";
   var currentDate = null;
   var requestToken = 0;
 
@@ -297,13 +298,26 @@
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     var normalized = normalizeSearchText(query);
-    if (!normalized) {
+    var themeFilter = document.getElementById("theme-filter");
+    var selectedTheme = themeFilter ? themeFilter.value : "";
+    if (!normalized && searchScope !== "theme") {
       summary.textContent = "";
       if (currentDate) showDate(currentDate, false);
       return;
     }
     var terms = normalized.split(" ");
     var videos = ((searchData && searchData.videos) || []).filter(function (video) {
+      if (searchScope === "theme") {
+        var themes = video.themes || [];
+        if (selectedTheme && themes.indexOf(selectedTheme) === -1) return false;
+        if (!normalized) return themes.length > 0;
+        var themeHaystack = normalizeSearchText(
+          themes.join(" ") + " " + video.title + " " + (video.description || "")
+        );
+        return terms.every(function (term) {
+          return themeHaystack.indexOf(term) !== -1;
+        });
+      }
       var haystack = normalizeSearchText(
         video.title + " " + video.channel + " " + (video.description || "")
       );
@@ -462,6 +476,26 @@
     var searchForm = document.getElementById("dashboard-search");
     var searchInput = document.getElementById("search-query");
     var searchClear = document.getElementById("search-clear");
+    var themeFilter = document.getElementById("theme-filter");
+    var themeFilterLabel = document.querySelector(".dashboard-theme-filter");
+    document.querySelectorAll("[data-search-scope]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        searchScope = button.getAttribute("data-search-scope");
+        document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
+          var active = scopeButton === button;
+          scopeButton.classList.toggle("btn--primary", active);
+          scopeButton.classList.toggle("btn--light-outline", !active);
+          scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        var themeMode = searchScope === "theme";
+        themeFilterLabel.hidden = !themeMode;
+        searchInput.placeholder = themeMode ? "Search themes or titles" : "Title or channel";
+        renderSearchResults(searchInput.value);
+      });
+    });
+    themeFilter.addEventListener("change", function () {
+      renderSearchResults(searchInput.value);
+    });
     searchForm.addEventListener("submit", function (event) {
       event.preventDefault();
       renderSearchResults(searchInput.value);
@@ -518,7 +552,16 @@
     }
     try {
       var searchResponse = await fetch(dataUrl("search-index.json"), { cache: "no-cache" });
-      if (searchResponse.ok) searchData = await searchResponse.json();
+      if (searchResponse.ok) {
+        searchData = await searchResponse.json();
+        var themeFilter = document.getElementById("theme-filter");
+        (searchData.themes || []).forEach(function (theme) {
+          var option = document.createElement("option");
+          option.value = theme;
+          option.textContent = theme;
+          themeFilter.append(option);
+        });
+      }
     } catch (error) {
       searchData = null;
     }

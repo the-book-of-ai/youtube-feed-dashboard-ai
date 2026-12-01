@@ -35,9 +35,19 @@ classes:
   </div>
 
   <form id="dashboard-search" class="dashboard-search" role="search">
-    <label for="search-query">Search Title</label>
+    <label for="search-query">Search dashboard</label>
     <div class="dashboard-search__controls">
+      <div class="dashboard-search__scope" role="group" aria-label="Search scope">
+        <button type="button" class="btn btn--primary" data-search-scope="title" aria-pressed="true">Title</button>
+        <button type="button" class="btn btn--light-outline" data-search-scope="theme" aria-pressed="false">Theme</button>
+      </div>
       <input id="search-query" type="search" placeholder="Title or channel" autocomplete="off">
+      <label class="dashboard-theme-filter" for="theme-filter" hidden>
+        Theme
+        <select id="theme-filter">
+          <option value="">All themes</option>
+        </select>
+      </label>
       <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
     </div>
   </form>

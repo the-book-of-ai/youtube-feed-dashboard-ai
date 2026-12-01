@@ -76,6 +76,8 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 
 `assets/data/search-index.json` holds the deduplicated stored-catalog records used by the dashboard's browser-side Title search: id, title, channel, date, YouTube URL, description, and thumbnail.
 
+Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`; the dashboard Title/Theme scope uses the resulting `themes` field.
+
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE).

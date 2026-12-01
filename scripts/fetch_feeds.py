@@ -449,9 +449,87 @@ def write_json(path: Path, payload: dict) -> bool:
     return True
 
 
-def build_search_index(merged: dict[str, list[dict]]) -> dict:
-    """Build the small title/channel search payload from stored feed data."""
+def parse_theme_rules(path: Path) -> list[dict]:
+    """Read simple name/keywords theme rules from a YAML file."""
+    if not path.exists():
+        return []
+    text = path.read_text(encoding="utf-8")
+    if text.lstrip().startswith("{"):
+        try:
+            payload = json.loads(text)
+        except json.JSONDecodeError:
+            return []
+        raw_themes = payload if isinstance(payload, list) else payload.get("themes", [])
+        rules = []
+        for item in raw_themes:
+            if not isinstance(item, dict):
+                continue
+            name = str(item.get("name") or "").strip()
+            keywords = [str(keyword).strip() for keyword in item.get("keywords", []) if str(keyword).strip()]
+            if name:
+                rules.append({"name": name, "keywords": keywords})
+        return rules
+
+    rules = []
+    current = None
+    in_keywords = False
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("- name:"):
+            if current:
+                rules.append(current)
+            current = {"name": line.split(":", 1)[1].strip().strip("\"'"), "keywords": []}
+            in_keywords = False
+        elif line.startswith("name:") and current is None:
+            current = {"name": line.split(":", 1)[1].strip().strip("\"'"), "keywords": []}
+            in_keywords = False
+        elif line.startswith("keywords:"):
+            in_keywords = True
+        elif in_keywords and line.startswith("- "):
+            if current is not None:
+                keyword = line[2:].strip().strip("\"'")
+                if keyword:
+                    current["keywords"].append(keyword)
+    if current:
+        rules.append(current)
+    return rules
+
+
+def normalized_keyword_text(value: str) -> str:
+    return " " + re.sub(r"[^a-z0-9]+", " ", str(value).lower()).strip() + " "
+
+
+def tags_for_video(video: dict, theme_rules: list[dict]) -> list[str]:
+    text = normalized_keyword_text(
+        str(video.get("title") or "") + " " + str(video.get("description") or "")
+    )
+    tags = []
+    for rule in theme_rules:
+        for keyword in rule["keywords"]:
+            normalized = re.sub(r"[^a-z0-9]+", " ", str(keyword).lower()).strip()
+            if not normalized:
+                continue
+            if " " in normalized:
+                if " " + normalized + " " in text:
+                    tags.append(rule["name"])
+                    break
+            else:
+                if (" " + normalized + " ") in text:
+                    tags.append(rule["name"])
+                    break
+    return tags
+
+
+def build_search_index(
+    merged: dict[str, list[dict]],
+    theme_rules: list[dict] | None = None,
+) -> dict:
+    """Build the title/channel/theme search payload from stored feed data."""
     records = {}
+    theme_rules = theme_rules or []
+    theme_names = [rule["name"] for rule in theme_rules]
     for date in sorted(merged, reverse=True):
         for video in merged[date]:
             video_id = str(video.get("id") or "").strip()
@@ -467,10 +545,11 @@ def build_search_index(merged: dict[str, list[dict]]) -> dict:
                 "url": str(video.get("url") or f"https://www.youtube.com/watch?v={video_id}"),
                 "description": "",
                 "thumbnail": str(video.get("thumbnail") or ""),
+                "themes": tags_for_video(video, theme_rules),
             }
             records[video_id] = record
     videos = sorted(records.values(), key=lambda item: (item["date"], item["title"]), reverse=True)
-    return {"generated_at": "", "videos": videos}
+    return {"generated_at": "", "themes": theme_names, "videos": videos}
 
 
 def _http_status(message: str) -> int | None:
@@ -707,7 +786,8 @@ def update_dashboard(
         "days": day_names,
     }
     write_json(data_dir / "index.json", index_payload)
-    search_index = build_search_index(merged)
+    theme_rules = parse_theme_rules(data_dir.parents[1] / "_data" / "themes.yml")
+    search_index = build_search_index(merged, theme_rules)
     search_index["generated_at"] = index_payload["generated_at"]
     write_json(data_dir / "search-index.json", search_index)
     today_count = len(merged.get(today, []))

@@ -17,6 +17,7 @@ Entries use these categories, and versions are ordered newest to oldest:
 ### Added
 
 - A static Title search scope that searches stored video titles and channel names. The hourly workflow writes `assets/data/search-index.json` for browser-side search.
+- Technology theme tagging through editable `_data/themes.yml` rules, with a Theme search scope and theme dropdown.
 
 ### Changed
 

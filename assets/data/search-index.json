@@ -1,5 +1,15 @@
 {
   "generated_at": "2026-12-01T02:52:21+00:00",
+  "themes": [
+    "Agents",
+    "LLMs",
+    "Inference",
+    "Hardware",
+    "RAG",
+    "Evaluation",
+    "MCP",
+    "Coding"
+  ],
   "videos": [
     {
       "id": "HlQHw1-5klc",
@@ -8,7 +18,8 @@
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=HlQHw1-5klc",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/HlQHw1-5klc/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/HlQHw1-5klc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "sJf0dOU2JJs",
@@ -17,7 +28,8 @@
       "date": "2026-11-30",
       "url": "https://www.youtube.com/shorts/sJf0dOU2JJs",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "CPFzXqnxIfk",
@@ -26,7 +38,10 @@
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/CPFzXqnxIfk/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/CPFzXqnxIfk/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "cjiIvQqN5eI",
@@ -35,7 +50,10 @@
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/cjiIvQqN5eI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/cjiIvQqN5eI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "A4mVHSblhXM",
@@ -44,7 +62,11 @@
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "iR4Cy-RURbo",
@@ -53,7 +75,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "wpla6WXxUbY",
@@ -62,7 +87,8 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=wpla6WXxUbY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "6zJIyE-Wy_8",
@@ -71,7 +97,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "HIVVDNNb_24",
@@ -80,7 +109,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=HIVVDNNb_24",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "438fSpJ-FjE",
@@ -89,7 +121,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "aHcf51UADUY",
@@ -98,7 +133,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=aHcf51UADUY",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "y9dJET0EOvI",
@@ -107,7 +145,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=y9dJET0EOvI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "qgA9xm4GuS4",
@@ -116,7 +157,10 @@
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=qgA9xm4GuS4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "DQwcuXgAIA0",
@@ -125,7 +169,10 @@
       "date": "2026-11-28",
       "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/DQwcuXgAIA0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/DQwcuXgAIA0/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "PWYEp_jmXHI",
@@ -134,7 +181,10 @@
       "date": "2026-11-28",
       "url": "https://www.youtube.com/watch?v=PWYEp_jmXHI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PWYEp_jmXHI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PWYEp_jmXHI/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "Hyko7HFOTt8",
@@ -143,7 +193,8 @@
       "date": "2026-11-28",
       "url": "https://www.youtube.com/shorts/Hyko7HFOTt8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/Hyko7HFOTt8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/Hyko7HFOTt8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "5hhlNHRVxB4",
@@ -152,7 +203,8 @@
       "date": "2026-11-28",
       "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/5hhlNHRVxB4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/5hhlNHRVxB4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "cYcYfM9Mvwo",
@@ -161,7 +213,8 @@
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/cYcYfM9Mvwo/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/cYcYfM9Mvwo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "K5_ST-kMrvY",
@@ -170,7 +223,10 @@
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/K5_ST-kMrvY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/K5_ST-kMrvY/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "NGS9OUbCpbs",
@@ -179,7 +235,8 @@
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=NGS9OUbCpbs",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/NGS9OUbCpbs/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NGS9OUbCpbs/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "8zo0sFIhTPI",
@@ -188,7 +245,10 @@
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "ff5o3F_SKO0",
@@ -197,7 +257,10 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=ff5o3F_SKO0",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ff5o3F_SKO0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ff5o3F_SKO0/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "1S4hx3wgvBE",
@@ -206,7 +269,8 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/1S4hx3wgvBE/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1S4hx3wgvBE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "tWQDeS3EXxk",
@@ -215,7 +279,8 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=tWQDeS3EXxk",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "bFcob2p6u3A",
@@ -224,7 +289,8 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=bFcob2p6u3A",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/bFcob2p6u3A/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/bFcob2p6u3A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "gEiM4HBtPAU",
@@ -233,7 +299,8 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=gEiM4HBtPAU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "QcRXgSNsgb4",
@@ -242,7 +309,10 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=QcRXgSNsgb4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "_iTbNy5aOR0",
@@ -251,7 +321,10 @@
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=_iTbNy5aOR0",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "51rbs_HA3m4",
@@ -260,7 +333,8 @@
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=51rbs_HA3m4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "9oNvKMd7xJo",
@@ -269,7 +343,8 @@
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=9oNvKMd7xJo",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Xyb1Bn_L2U4",
@@ -278,7 +353,10 @@
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/Xyb1Bn_L2U4/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/Xyb1Bn_L2U4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "CSRrqRC9QJA",
@@ -287,7 +365,8 @@
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=CSRrqRC9QJA",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "wrfbI5eyLAI",
@@ -296,7 +375,10 @@
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wrfbI5eyLAI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wrfbI5eyLAI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "eqptplRWu2k",
@@ -305,7 +387,8 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/shorts/eqptplRWu2k",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "OX9-zSfT4xI",
@@ -314,7 +397,10 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=OX9-zSfT4xI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "SRhXgeNluIk",
@@ -323,7 +409,8 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/SRhXgeNluIk/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/SRhXgeNluIk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "O7czSnUtZ14",
@@ -332,7 +419,10 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=O7czSnUtZ14",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/O7czSnUtZ14/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/O7czSnUtZ14/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "t6OlkpO4leM",
@@ -341,7 +431,8 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=t6OlkpO4leM",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/t6OlkpO4leM/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/t6OlkpO4leM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "TvsF67C2F54",
@@ -350,7 +441,10 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/TvsF67C2F54/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TvsF67C2F54/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "btuLWMpzwtI",
@@ -359,7 +453,8 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=btuLWMpzwtI",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/btuLWMpzwtI/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/btuLWMpzwtI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "u-kn-BEvU5U",
@@ -368,7 +463,10 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=u-kn-BEvU5U",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "h4tHDFCPmQE",
@@ -377,7 +475,11 @@
       "date": "2026-11-23",
       "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "W9-fXb1lqos",
@@ -386,7 +488,11 @@
       "date": "2026-11-23",
       "url": "https://www.youtube.com/watch?v=W9-fXb1lqos",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/W9-fXb1lqos/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/W9-fXb1lqos/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
     },
     {
       "id": "-NFMsM2y0Vk",
@@ -395,7 +501,8 @@
       "date": "2026-11-23",
       "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/-NFMsM2y0Vk/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/-NFMsM2y0Vk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "1IxyDY94vLE",
@@ -404,7 +511,8 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=1IxyDY94vLE",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/1IxyDY94vLE/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1IxyDY94vLE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "xDnheQC5GIg",
@@ -413,7 +521,10 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=xDnheQC5GIg",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/xDnheQC5GIg/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/xDnheQC5GIg/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "vVxujZS4hFA",
@@ -422,7 +533,8 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=vVxujZS4hFA",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/vVxujZS4hFA/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/vVxujZS4hFA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0o93aKBvuYQ",
@@ -431,7 +543,10 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=0o93aKBvuYQ",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0o93aKBvuYQ/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0o93aKBvuYQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "JNexz3Tbiu8",
@@ -440,7 +555,8 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/JNexz3Tbiu8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/JNexz3Tbiu8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "IYVqarjWO2g",
@@ -449,7 +565,8 @@
       "date": "2026-11-22",
       "url": "https://www.youtube.com/watch?v=IYVqarjWO2g",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/IYVqarjWO2g/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/IYVqarjWO2g/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "q8I-wmLaMfs",
@@ -458,7 +575,8 @@
       "date": "2026-11-21",
       "url": "https://www.youtube.com/shorts/q8I-wmLaMfs",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/q8I-wmLaMfs/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/q8I-wmLaMfs/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "c9xCBROqB2E",
@@ -467,7 +585,8 @@
       "date": "2026-11-21",
       "url": "https://www.youtube.com/watch?v=c9xCBROqB2E",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/c9xCBROqB2E/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/c9xCBROqB2E/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "BhhEhfJ4ao0",
@@ -476,7 +595,10 @@
       "date": "2026-11-21",
       "url": "https://www.youtube.com/watch?v=BhhEhfJ4ao0",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BhhEhfJ4ao0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BhhEhfJ4ao0/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "GKSQYbELDzw",
@@ -485,7 +607,8 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/watch?v=GKSQYbELDzw",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/GKSQYbELDzw/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/GKSQYbELDzw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "NqNGIuhxOQg",
@@ -494,7 +617,10 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/watch?v=NqNGIuhxOQg",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/NqNGIuhxOQg/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NqNGIuhxOQg/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "MDI81OaZAD4",
@@ -503,7 +629,10 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/watch?v=MDI81OaZAD4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MDI81OaZAD4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MDI81OaZAD4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "0LeT996Hz3E",
@@ -512,7 +641,11 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/watch?v=0LeT996Hz3E",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0LeT996Hz3E/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0LeT996Hz3E/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "hWQjNS8iP7M",
@@ -521,7 +654,8 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/shorts/hWQjNS8iP7M",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hWQjNS8iP7M/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hWQjNS8iP7M/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Y6npte_lEKU",
@@ -530,7 +664,8 @@
       "date": "2026-11-20",
       "url": "https://www.youtube.com/watch?v=Y6npte_lEKU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "pZWPq_ZAmM4",
@@ -539,7 +674,8 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=pZWPq_ZAmM4",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/pZWPq_ZAmM4/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/pZWPq_ZAmM4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "OOXETYR3MWU",
@@ -548,7 +684,10 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=OOXETYR3MWU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/OOXETYR3MWU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/OOXETYR3MWU/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "aRFozqX4Adw",
@@ -557,7 +696,8 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=aRFozqX4Adw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/aRFozqX4Adw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/aRFozqX4Adw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "shAxoFnjtRI",
@@ -566,7 +706,8 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=shAxoFnjtRI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/shAxoFnjtRI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/shAxoFnjtRI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "4LINhsEZEDI",
@@ -575,7 +716,10 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=4LINhsEZEDI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/4LINhsEZEDI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/4LINhsEZEDI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "6ZtSLtqdBlQ",
@@ -584,7 +728,10 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/shorts/6ZtSLtqdBlQ",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "4Cjb7691GJ8",
@@ -593,7 +740,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=4Cjb7691GJ8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/4Cjb7691GJ8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/4Cjb7691GJ8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "w9VqhLZhRks",
@@ -602,7 +750,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/shorts/w9VqhLZhRks",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "fTHByDwTxGM",
@@ -611,7 +760,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=fTHByDwTxGM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/fTHByDwTxGM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/fTHByDwTxGM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Bn8DhYpy-qI",
@@ -620,7 +770,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=Bn8DhYpy-qI",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "wC6jsOU4jII",
@@ -629,7 +780,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=wC6jsOU4jII",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wC6jsOU4jII/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wC6jsOU4jII/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "U92J5mCDLMc",
@@ -638,7 +790,8 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=U92J5mCDLMc",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/U92J5mCDLMc/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/U92J5mCDLMc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "YFEYYCQIR9A",
@@ -647,7 +800,8 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/shorts/YFEYYCQIR9A",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "1kP4dQtUT50",
@@ -656,7 +810,11 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=1kP4dQtUT50",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/1kP4dQtUT50/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1kP4dQtUT50/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Evaluation"
+      ]
     },
     {
       "id": "IPh9YsWvDQk",
@@ -665,7 +823,8 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=IPh9YsWvDQk",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/IPh9YsWvDQk/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/IPh9YsWvDQk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0MvcuIrects",
@@ -674,7 +833,8 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=0MvcuIrects",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0MvcuIrects/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0MvcuIrects/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "dXgQ6dO30zA",
@@ -683,7 +843,8 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=dXgQ6dO30zA",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/dXgQ6dO30zA/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/dXgQ6dO30zA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "BwijQwOVe2E",
@@ -692,7 +853,10 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=BwijQwOVe2E",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "9RKrSF9d2SE",
@@ -701,7 +865,10 @@
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=9RKrSF9d2SE",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/9RKrSF9d2SE/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9RKrSF9d2SE/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "qm6yPw_T8DQ",
@@ -710,7 +877,8 @@
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=qm6yPw_T8DQ",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/qm6yPw_T8DQ/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qm6yPw_T8DQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "xRJMiaUoD_8",
@@ -719,7 +887,8 @@
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=xRJMiaUoD_8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/xRJMiaUoD_8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/xRJMiaUoD_8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0NE89Nzfk20",
@@ -728,7 +897,10 @@
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=0NE89Nzfk20",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0NE89Nzfk20/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0NE89Nzfk20/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "iv32wI3MBpw",
@@ -737,7 +909,10 @@
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=iv32wI3MBpw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iv32wI3MBpw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iv32wI3MBpw/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "b0v2zCLOdcM",
@@ -746,7 +921,10 @@
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=b0v2zCLOdcM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/b0v2zCLOdcM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/b0v2zCLOdcM/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "LElQ0yhTGL8",
@@ -755,7 +933,8 @@
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=LElQ0yhTGL8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "j-VqPVjztJE",
@@ -764,7 +943,8 @@
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=j-VqPVjztJE",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/j-VqPVjztJE/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/j-VqPVjztJE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "K6ffYKrlPdU",
@@ -773,7 +953,8 @@
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=K6ffYKrlPdU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/K6ffYKrlPdU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/K6ffYKrlPdU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Cyt3LU8TyNc",
@@ -782,7 +963,8 @@
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=Cyt3LU8TyNc",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/Cyt3LU8TyNc/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/Cyt3LU8TyNc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "BFI2iykN0Yc",
@@ -791,7 +973,8 @@
       "date": "2026-11-14",
       "url": "https://www.youtube.com/shorts/BFI2iykN0Yc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BFI2iykN0Yc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BFI2iykN0Yc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "UCL4K36SHp0",
@@ -800,7 +983,8 @@
       "date": "2026-11-14",
       "url": "https://www.youtube.com/watch?v=UCL4K36SHp0",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/UCL4K36SHp0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/UCL4K36SHp0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "O_zcc6Xl12g",
@@ -809,7 +993,8 @@
       "date": "2026-11-14",
       "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/O_zcc6Xl12g/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/O_zcc6Xl12g/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "oUsXv7ZoYQg",
@@ -818,7 +1003,8 @@
       "date": "2026-11-14",
       "url": "https://www.youtube.com/watch?v=oUsXv7ZoYQg",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/oUsXv7ZoYQg/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/oUsXv7ZoYQg/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "sZg4uJnU9rU",
@@ -827,7 +1013,8 @@
       "date": "2026-11-13",
       "url": "https://www.youtube.com/shorts/sZg4uJnU9rU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/sZg4uJnU9rU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sZg4uJnU9rU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Az2aRR51fDU",
@@ -836,7 +1023,10 @@
       "date": "2026-11-13",
       "url": "https://www.youtube.com/watch?v=Az2aRR51fDU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/Az2aRR51fDU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/Az2aRR51fDU/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "4pjeaeK4S9o",
@@ -845,7 +1035,10 @@
       "date": "2026-11-13",
       "url": "https://www.youtube.com/shorts/4pjeaeK4S9o",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/4pjeaeK4S9o/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/4pjeaeK4S9o/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "ixy-xP2gMnA",
@@ -854,7 +1047,8 @@
       "date": "2026-11-13",
       "url": "https://www.youtube.com/watch?v=ixy-xP2gMnA",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/ixy-xP2gMnA/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ixy-xP2gMnA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "wiMs92u-dk0",
@@ -863,7 +1057,10 @@
       "date": "2026-11-13",
       "url": "https://www.youtube.com/watch?v=wiMs92u-dk0",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wiMs92u-dk0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wiMs92u-dk0/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "hvnPWgfmvyI",
@@ -872,7 +1069,11 @@
       "date": "2026-11-12",
       "url": "https://www.youtube.com/watch?v=hvnPWgfmvyI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hvnPWgfmvyI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hvnPWgfmvyI/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "RAG"
+      ]
     },
     {
       "id": "y9YXhEEwAwc",
@@ -881,7 +1082,8 @@
       "date": "2026-11-12",
       "url": "https://www.youtube.com/watch?v=y9YXhEEwAwc",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/y9YXhEEwAwc/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/y9YXhEEwAwc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "dECG1NNfK80",
@@ -890,7 +1092,10 @@
       "date": "2026-11-12",
       "url": "https://www.youtube.com/watch?v=dECG1NNfK80",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/dECG1NNfK80/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/dECG1NNfK80/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "0EnLxIbAvYk",
@@ -899,7 +1104,10 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=0EnLxIbAvYk",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0EnLxIbAvYk/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0EnLxIbAvYk/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "yzx4IuEh_tU",
@@ -908,7 +1116,8 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=yzx4IuEh_tU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/yzx4IuEh_tU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/yzx4IuEh_tU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "NuL5VFS8Prs",
@@ -917,7 +1126,8 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=NuL5VFS8Prs",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/NuL5VFS8Prs/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NuL5VFS8Prs/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "cWrYEBlWpcY",
@@ -926,7 +1136,10 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=cWrYEBlWpcY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/cWrYEBlWpcY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/cWrYEBlWpcY/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "vlfCjWuv4es",
@@ -935,7 +1148,8 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=vlfCjWuv4es",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/vlfCjWuv4es/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/vlfCjWuv4es/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "TPo53fFYwYY",
@@ -944,7 +1158,10 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=TPo53fFYwYY",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/TPo53fFYwYY/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TPo53fFYwYY/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "oeknLUsN_GE",
@@ -953,7 +1170,10 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=oeknLUsN_GE",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/oeknLUsN_GE/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/oeknLUsN_GE/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "D_4Rn6uLdQM",
@@ -962,7 +1182,10 @@
       "date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=D_4Rn6uLdQM",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/D_4Rn6uLdQM/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/D_4Rn6uLdQM/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "fTUinMqA1XQ",
@@ -971,7 +1194,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=fTUinMqA1XQ",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/fTUinMqA1XQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/fTUinMqA1XQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "DxP5aW4VknQ",
@@ -980,7 +1206,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=DxP5aW4VknQ",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/DxP5aW4VknQ/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/DxP5aW4VknQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "gbeuC0ud1p4",
@@ -989,7 +1218,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=gbeuC0ud1p4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/gbeuC0ud1p4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/gbeuC0ud1p4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "rS36lYuvXQ8",
@@ -998,7 +1228,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=rS36lYuvXQ8",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/rS36lYuvXQ8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/rS36lYuvXQ8/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "hFNbPmzzcEs",
@@ -1007,7 +1240,11 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=hFNbPmzzcEs",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hFNbPmzzcEs/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hFNbPmzzcEs/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "LLMs"
+      ]
     },
     {
       "id": "_7P580m4kPY",
@@ -1016,7 +1253,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=_7P580m4kPY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/_7P580m4kPY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_7P580m4kPY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "4uvq8Cz3A7Y",
@@ -1025,7 +1265,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=4uvq8Cz3A7Y",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "LDcRdpVvmgQ",
@@ -1034,7 +1275,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/shorts/LDcRdpVvmgQ",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/LDcRdpVvmgQ/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/LDcRdpVvmgQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "LDMzI0jGDb0",
@@ -1043,7 +1285,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=LDMzI0jGDb0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/LDMzI0jGDb0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/LDMzI0jGDb0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "OrXKvOjR-vI",
@@ -1052,7 +1295,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=OrXKvOjR-vI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/OrXKvOjR-vI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/OrXKvOjR-vI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "iK9gmxXyBR0",
@@ -1061,7 +1305,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=iK9gmxXyBR0",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iK9gmxXyBR0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iK9gmxXyBR0/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "XK_hz11tmuc",
@@ -1070,7 +1317,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=XK_hz11tmuc",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/XK_hz11tmuc/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/XK_hz11tmuc/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "TlOAhw9t5DA",
@@ -1079,7 +1329,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=TlOAhw9t5DA",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/TlOAhw9t5DA/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TlOAhw9t5DA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "_NBx2NNOuA4",
@@ -1088,7 +1339,8 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=_NBx2NNOuA4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/_NBx2NNOuA4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_NBx2NNOuA4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "vg3JdjGuJwM",
@@ -1097,7 +1349,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=vg3JdjGuJwM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/vg3JdjGuJwM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/vg3JdjGuJwM/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "3Krz7Rdd4JI",
@@ -1106,7 +1361,10 @@
       "date": "2026-11-10",
       "url": "https://www.youtube.com/watch?v=3Krz7Rdd4JI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/3Krz7Rdd4JI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/3Krz7Rdd4JI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "ntVpbyDTYaQ",
@@ -1115,7 +1373,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=ntVpbyDTYaQ",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ntVpbyDTYaQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ntVpbyDTYaQ/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "1NWnSwCB4NM",
@@ -1124,7 +1385,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=1NWnSwCB4NM",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/1NWnSwCB4NM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1NWnSwCB4NM/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "LF8V0RGJU0I",
@@ -1133,7 +1397,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=LF8V0RGJU0I",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/LF8V0RGJU0I/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/LF8V0RGJU0I/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "KdG9OSOtJOA",
@@ -1142,7 +1409,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=KdG9OSOtJOA",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/KdG9OSOtJOA/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/KdG9OSOtJOA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Xw9utONfhIY",
@@ -1151,7 +1419,11 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=Xw9utONfhIY",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/Xw9utONfhIY/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/Xw9utONfhIY/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "3nDMYV-QHLs",
@@ -1160,7 +1432,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=3nDMYV-QHLs",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/3nDMYV-QHLs/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/3nDMYV-QHLs/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "WWIFiQi9U4w",
@@ -1169,7 +1444,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=WWIFiQi9U4w",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/WWIFiQi9U4w/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/WWIFiQi9U4w/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "ktbAVYsAxpk",
@@ -1178,7 +1456,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=ktbAVYsAxpk",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/ktbAVYsAxpk/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/ktbAVYsAxpk/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "YV1x6gCdgQA",
@@ -1187,7 +1468,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=YV1x6gCdgQA",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/YV1x6gCdgQA/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/YV1x6gCdgQA/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "Enn9dVrRXAo",
@@ -1196,7 +1480,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=Enn9dVrRXAo",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/Enn9dVrRXAo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/Enn9dVrRXAo/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "ATMcd9tkhhc",
@@ -1205,7 +1492,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=ATMcd9tkhhc",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/ATMcd9tkhhc/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ATMcd9tkhhc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "GpZ5T51jE4U",
@@ -1214,7 +1502,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=GpZ5T51jE4U",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/GpZ5T51jE4U/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/GpZ5T51jE4U/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "dznCt8xPW7o",
@@ -1223,7 +1514,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=dznCt8xPW7o",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/dznCt8xPW7o/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/dznCt8xPW7o/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Zj8Ktm-nuwc",
@@ -1232,7 +1524,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=Zj8Ktm-nuwc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/Zj8Ktm-nuwc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/Zj8Ktm-nuwc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "PWoc_SfcsAQ",
@@ -1241,7 +1534,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=PWoc_SfcsAQ",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PWoc_SfcsAQ/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PWoc_SfcsAQ/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "nKjPBAw_N_0",
@@ -1250,7 +1546,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=nKjPBAw_N_0",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/nKjPBAw_N_0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/nKjPBAw_N_0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "BTtyguoPvBU",
@@ -1259,7 +1556,11 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=BTtyguoPvBU",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BTtyguoPvBU/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BTtyguoPvBU/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "SE6POOEjh4I",
@@ -1268,7 +1569,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=SE6POOEjh4I",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/SE6POOEjh4I/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/SE6POOEjh4I/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "yH7_SIIgI-Y",
@@ -1277,7 +1581,10 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=yH7_SIIgI-Y",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/yH7_SIIgI-Y/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/yH7_SIIgI-Y/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "Gs4Ho0ub3a4",
@@ -1286,7 +1593,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=Gs4Ho0ub3a4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/Gs4Ho0ub3a4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/Gs4Ho0ub3a4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "MQiojLnK-E0",
@@ -1295,7 +1603,8 @@
       "date": "2026-11-09",
       "url": "https://www.youtube.com/watch?v=MQiojLnK-E0",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MQiojLnK-E0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MQiojLnK-E0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "H_GJapsoLyU",
@@ -1304,7 +1613,8 @@
       "date": "2026-11-08",
       "url": "https://www.youtube.com/watch?v=H_GJapsoLyU",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/H_GJapsoLyU/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/H_GJapsoLyU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "JLs10oOX6NY",
@@ -1313,7 +1623,8 @@
       "date": "2026-11-08",
       "url": "https://www.youtube.com/watch?v=JLs10oOX6NY",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/JLs10oOX6NY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/JLs10oOX6NY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "wWisOHEcMPE",
@@ -1322,7 +1633,8 @@
       "date": "2026-11-08",
       "url": "https://www.youtube.com/watch?v=wWisOHEcMPE",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wWisOHEcMPE/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wWisOHEcMPE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "hX140a5klW0",
@@ -1331,7 +1643,8 @@
       "date": "2026-11-08",
       "url": "https://www.youtube.com/watch?v=hX140a5klW0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hX140a5klW0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hX140a5klW0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "BBdkmPFYnC0",
@@ -1340,7 +1653,8 @@
       "date": "2026-11-07",
       "url": "https://www.youtube.com/shorts/BBdkmPFYnC0",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BBdkmPFYnC0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BBdkmPFYnC0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "F7qf5Mibgu4",
@@ -1349,7 +1663,10 @@
       "date": "2026-11-07",
       "url": "https://www.youtube.com/watch?v=F7qf5Mibgu4",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/F7qf5Mibgu4/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/F7qf5Mibgu4/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "dgJTsBdvgkg",
@@ -1358,7 +1675,11 @@
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=dgJTsBdvgkg",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/dgJTsBdvgkg/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/dgJTsBdvgkg/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "nkb4mfa3S0A",
@@ -1367,7 +1688,10 @@
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=nkb4mfa3S0A",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/nkb4mfa3S0A/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/nkb4mfa3S0A/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "y9JtCCZP2MQ",
@@ -1376,7 +1700,8 @@
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=y9JtCCZP2MQ",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/y9JtCCZP2MQ/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/y9JtCCZP2MQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "ZZ19zhYnDKY",
@@ -1385,7 +1710,8 @@
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=ZZ19zhYnDKY",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ZZ19zhYnDKY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ZZ19zhYnDKY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "x_5JijpzprU",
@@ -1394,7 +1720,8 @@
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=x_5JijpzprU",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/x_5JijpzprU/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/x_5JijpzprU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "k28DlDFGm24",
@@ -1403,7 +1730,8 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/shorts/k28DlDFGm24",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/k28DlDFGm24/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/k28DlDFGm24/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Qv17qmKhL78",
@@ -1412,7 +1740,8 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=Qv17qmKhL78",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/Qv17qmKhL78/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/Qv17qmKhL78/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "x6WqD4qHxSc",
@@ -1421,7 +1750,8 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=x6WqD4qHxSc",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/x6WqD4qHxSc/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/x6WqD4qHxSc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "6UjDw-2s4ik",
@@ -1430,7 +1760,8 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=6UjDw-2s4ik",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/6UjDw-2s4ik/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/6UjDw-2s4ik/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "if1rT16rFW8",
@@ -1439,7 +1770,10 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=if1rT16rFW8",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/if1rT16rFW8/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/if1rT16rFW8/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "rXFV1ivDe6c",
@@ -1448,7 +1782,11 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=rXFV1ivDe6c",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "RAG"
+      ]
     },
     {
       "id": "ZW1Uws11azE",
@@ -1457,7 +1795,10 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=ZW1Uws11azE",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ZW1Uws11azE/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ZW1Uws11azE/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "zHmcVsWDIDI",
@@ -1466,7 +1807,10 @@
       "date": "2026-11-05",
       "url": "https://www.youtube.com/watch?v=zHmcVsWDIDI",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/zHmcVsWDIDI/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/zHmcVsWDIDI/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "oik3S_oDJc4",
@@ -1475,7 +1819,8 @@
       "date": "2026-11-04",
       "url": "https://www.youtube.com/watch?v=oik3S_oDJc4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/oik3S_oDJc4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/oik3S_oDJc4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "tVAJc_nUgf0",
@@ -1484,7 +1829,8 @@
       "date": "2026-11-04",
       "url": "https://www.youtube.com/watch?v=tVAJc_nUgf0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/tVAJc_nUgf0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/tVAJc_nUgf0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "c5n94VqXZAw",
@@ -1493,7 +1839,8 @@
       "date": "2026-11-04",
       "url": "https://www.youtube.com/watch?v=c5n94VqXZAw",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/c5n94VqXZAw/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/c5n94VqXZAw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Z5Ad9HtuY2A",
@@ -1502,7 +1849,8 @@
       "date": "2026-11-03",
       "url": "https://www.youtube.com/shorts/Z5Ad9HtuY2A",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/Z5Ad9HtuY2A/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/Z5Ad9HtuY2A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "hwRu-ehkzCw",
@@ -1511,7 +1859,10 @@
       "date": "2026-11-03",
       "url": "https://www.youtube.com/watch?v=hwRu-ehkzCw",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hwRu-ehkzCw/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hwRu-ehkzCw/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "jnP9AgtX0qo",
@@ -1520,7 +1871,8 @@
       "date": "2026-11-03",
       "url": "https://www.youtube.com/watch?v=jnP9AgtX0qo",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/jnP9AgtX0qo/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jnP9AgtX0qo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "q-UerBrO_2k",
@@ -1529,7 +1881,8 @@
       "date": "2026-11-03",
       "url": "https://www.youtube.com/watch?v=q-UerBrO_2k",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/q-UerBrO_2k/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/q-UerBrO_2k/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "xt-Wc2Nyf1M",
@@ -1538,7 +1891,8 @@
       "date": "2026-11-03",
       "url": "https://www.youtube.com/watch?v=xt-Wc2Nyf1M",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/xt-Wc2Nyf1M/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/xt-Wc2Nyf1M/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "kGbCNx4siEk",
@@ -1547,7 +1901,10 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=kGbCNx4siEk",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kGbCNx4siEk/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kGbCNx4siEk/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "kTmUbRVsamo",
@@ -1556,7 +1913,10 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=kTmUbRVsamo",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kTmUbRVsamo/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kTmUbRVsamo/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "RdexB39ISjg",
@@ -1565,7 +1925,10 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=RdexB39ISjg",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "yTXHZxXXjPI",
@@ -1574,7 +1937,10 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=yTXHZxXXjPI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "EkdIZXDnRK8",
@@ -1583,7 +1949,11 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=EkdIZXDnRK8",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/EkdIZXDnRK8/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/EkdIZXDnRK8/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "0mSe_2J5udw",
@@ -1592,7 +1962,8 @@
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=0mSe_2J5udw",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0mSe_2J5udw/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0mSe_2J5udw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "mED-boddeWI",
@@ -1601,7 +1972,10 @@
       "date": "2026-11-01",
       "url": "https://www.youtube.com/watch?v=mED-boddeWI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/mED-boddeWI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/mED-boddeWI/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "QUZ4KEDxhCM",
@@ -1610,7 +1984,8 @@
       "date": "2026-11-01",
       "url": "https://www.youtube.com/watch?v=QUZ4KEDxhCM",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/QUZ4KEDxhCM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QUZ4KEDxhCM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "mfgSBLGePuA",
@@ -1619,7 +1994,8 @@
       "date": "2026-10-31",
       "url": "https://www.youtube.com/shorts/mfgSBLGePuA",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/mfgSBLGePuA/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/mfgSBLGePuA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0F63pTS8Gt0",
@@ -1628,7 +2004,8 @@
       "date": "2026-10-31",
       "url": "https://www.youtube.com/watch?v=0F63pTS8Gt0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0F63pTS8Gt0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0F63pTS8Gt0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "b3WYldenFUM",
@@ -1637,7 +2014,10 @@
       "date": "2026-10-30",
       "url": "https://www.youtube.com/watch?v=b3WYldenFUM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/b3WYldenFUM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/b3WYldenFUM/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "PfR4S3Zzdoo",
@@ -1646,7 +2026,8 @@
       "date": "2026-10-30",
       "url": "https://www.youtube.com/watch?v=PfR4S3Zzdoo",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PfR4S3Zzdoo/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PfR4S3Zzdoo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "K8NgeOuZmWU",
@@ -1655,7 +2036,8 @@
       "date": "2026-10-30",
       "url": "https://www.youtube.com/watch?v=K8NgeOuZmWU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/K8NgeOuZmWU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/K8NgeOuZmWU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "hOVaubDnu5A",
@@ -1664,7 +2046,8 @@
       "date": "2026-10-30",
       "url": "https://www.youtube.com/shorts/hOVaubDnu5A",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hOVaubDnu5A/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hOVaubDnu5A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "mmns33BsBcY",
@@ -1673,7 +2056,8 @@
       "date": "2026-10-29",
       "url": "https://www.youtube.com/watch?v=mmns33BsBcY",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/mmns33BsBcY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/mmns33BsBcY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "zebPEiQPLyQ",
@@ -1682,7 +2066,8 @@
       "date": "2026-10-29",
       "url": "https://www.youtube.com/watch?v=zebPEiQPLyQ",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/zebPEiQPLyQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/zebPEiQPLyQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "JPHT9AvoPSA",
@@ -1691,7 +2076,8 @@
       "date": "2026-10-29",
       "url": "https://www.youtube.com/watch?v=JPHT9AvoPSA",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/JPHT9AvoPSA/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/JPHT9AvoPSA/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "P0i3vYuJZH8",
@@ -1700,7 +2086,8 @@
       "date": "2026-10-28",
       "url": "https://www.youtube.com/watch?v=P0i3vYuJZH8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/P0i3vYuJZH8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/P0i3vYuJZH8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "VoSQZBguB1A",
@@ -1709,7 +2096,8 @@
       "date": "2026-10-28",
       "url": "https://www.youtube.com/watch?v=VoSQZBguB1A",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/VoSQZBguB1A/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/VoSQZBguB1A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "mQu0zN4IvSI",
@@ -1718,7 +2106,10 @@
       "date": "2026-10-28",
       "url": "https://www.youtube.com/watch?v=mQu0zN4IvSI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/mQu0zN4IvSI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/mQu0zN4IvSI/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "cR_ne8yGcLU",
@@ -1727,7 +2118,10 @@
       "date": "2026-10-28",
       "url": "https://www.youtube.com/watch?v=cR_ne8yGcLU",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/cR_ne8yGcLU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/cR_ne8yGcLU/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "VIm73gaY_hM",
@@ -1736,7 +2130,10 @@
       "date": "2026-10-27",
       "url": "https://www.youtube.com/watch?v=VIm73gaY_hM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/VIm73gaY_hM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/VIm73gaY_hM/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "uE_qBWauKXw",
@@ -1745,7 +2142,8 @@
       "date": "2026-10-27",
       "url": "https://www.youtube.com/watch?v=uE_qBWauKXw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/uE_qBWauKXw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/uE_qBWauKXw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "5WlmyncEcNM",
@@ -1754,7 +2152,8 @@
       "date": "2026-10-27",
       "url": "https://www.youtube.com/watch?v=5WlmyncEcNM",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/5WlmyncEcNM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/5WlmyncEcNM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "PHBtFsGE6HE",
@@ -1763,7 +2162,8 @@
       "date": "2026-10-27",
       "url": "https://www.youtube.com/shorts/PHBtFsGE6HE",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PHBtFsGE6HE/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PHBtFsGE6HE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "SIZsFGvtClM",
@@ -1772,7 +2172,10 @@
       "date": "2026-10-26",
       "url": "https://www.youtube.com/watch?v=SIZsFGvtClM",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/SIZsFGvtClM/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/SIZsFGvtClM/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "wIPr9GmLRaQ",
@@ -1781,7 +2184,10 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=wIPr9GmLRaQ",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wIPr9GmLRaQ/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wIPr9GmLRaQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "ug9el1OGGEw",
@@ -1790,7 +2196,8 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=ug9el1OGGEw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "TZMu0LhTG6k",
@@ -1799,7 +2206,10 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=TZMu0LhTG6k",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/TZMu0LhTG6k/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TZMu0LhTG6k/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "L2hOD5QtAqI",
@@ -1808,7 +2218,8 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/shorts/L2hOD5QtAqI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/L2hOD5QtAqI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/L2hOD5QtAqI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "f6OVURAlYXI",
@@ -1817,7 +2228,8 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=f6OVURAlYXI",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/f6OVURAlYXI/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/f6OVURAlYXI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0cBJ4X1LS1A",
@@ -1826,7 +2238,11 @@
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=0cBJ4X1LS1A",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0cBJ4X1LS1A/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0cBJ4X1LS1A/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Evaluation"
+      ]
     },
     {
       "id": "PkFdtpdDG5c",
@@ -1835,7 +2251,8 @@
       "date": "2026-10-24",
       "url": "https://www.youtube.com/shorts/PkFdtpdDG5c",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PkFdtpdDG5c/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PkFdtpdDG5c/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "lYpWiV9SwC4",
@@ -1844,7 +2261,8 @@
       "date": "2026-10-23",
       "url": "https://www.youtube.com/shorts/lYpWiV9SwC4",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/lYpWiV9SwC4/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/lYpWiV9SwC4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "eB9I4Ixx2wc",
@@ -1853,7 +2271,8 @@
       "date": "2026-10-23",
       "url": "https://www.youtube.com/watch?v=eB9I4Ixx2wc",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/eB9I4Ixx2wc/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/eB9I4Ixx2wc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "iNV5-YkPHW4",
@@ -1862,7 +2281,8 @@
       "date": "2026-10-22",
       "url": "https://www.youtube.com/watch?v=iNV5-YkPHW4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iNV5-YkPHW4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iNV5-YkPHW4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "Prl858_AovM",
@@ -1871,7 +2291,8 @@
       "date": "2026-10-21",
       "url": "https://www.youtube.com/watch?v=Prl858_AovM",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/Prl858_AovM/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/Prl858_AovM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "a7PuFJzgwGg",
@@ -1880,7 +2301,10 @@
       "date": "2026-10-19",
       "url": "https://www.youtube.com/watch?v=a7PuFJzgwGg",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/a7PuFJzgwGg/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/a7PuFJzgwGg/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "WH5MXo75Lfc",
@@ -1889,7 +2313,8 @@
       "date": "2026-10-19",
       "url": "https://www.youtube.com/shorts/WH5MXo75Lfc",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/WH5MXo75Lfc/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/WH5MXo75Lfc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "kwKVe27xnw4",
@@ -1898,7 +2323,10 @@
       "date": "2026-10-19",
       "url": "https://www.youtube.com/watch?v=kwKVe27xnw4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kwKVe27xnw4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kwKVe27xnw4/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "sOVf6s3HSjQ",
@@ -1907,7 +2335,8 @@
       "date": "2026-10-18",
       "url": "https://www.youtube.com/watch?v=sOVf6s3HSjQ",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/sOVf6s3HSjQ/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sOVf6s3HSjQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "g_ZoRnfqRgk",
@@ -1916,7 +2345,8 @@
       "date": "2026-10-17",
       "url": "https://www.youtube.com/watch?v=g_ZoRnfqRgk",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/g_ZoRnfqRgk/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/g_ZoRnfqRgk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "1GkTaxfD2Xg",
@@ -1925,7 +2355,8 @@
       "date": "2026-10-17",
       "url": "https://www.youtube.com/watch?v=1GkTaxfD2Xg",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/1GkTaxfD2Xg/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1GkTaxfD2Xg/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "HDdbU10r7Js",
@@ -1934,7 +2365,11 @@
       "date": "2026-10-16",
       "url": "https://www.youtube.com/watch?v=HDdbU10r7Js",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/HDdbU10r7Js/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/HDdbU10r7Js/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "bybSJb-ZAwc",
@@ -1943,7 +2378,10 @@
       "date": "2026-10-16",
       "url": "https://www.youtube.com/watch?v=bybSJb-ZAwc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/bybSJb-ZAwc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/bybSJb-ZAwc/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "J9sbZUy0Gww",
@@ -1952,7 +2390,8 @@
       "date": "2026-10-15",
       "url": "https://www.youtube.com/watch?v=J9sbZUy0Gww",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/J9sbZUy0Gww/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/J9sbZUy0Gww/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "_35OxmSp5EM",
@@ -1961,7 +2400,8 @@
       "date": "2026-10-15",
       "url": "https://www.youtube.com/watch?v=_35OxmSp5EM",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0PlOtbQIknk",
@@ -1970,7 +2410,8 @@
       "date": "2026-10-15",
       "url": "https://www.youtube.com/shorts/0PlOtbQIknk",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0PlOtbQIknk/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0PlOtbQIknk/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "MDUYSMJmi8A",
@@ -1979,7 +2420,8 @@
       "date": "2026-10-14",
       "url": "https://www.youtube.com/watch?v=MDUYSMJmi8A",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MDUYSMJmi8A/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MDUYSMJmi8A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "61yRuOMSfMc",
@@ -1988,7 +2430,8 @@
       "date": "2026-10-14",
       "url": "https://www.youtube.com/watch?v=61yRuOMSfMc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/61yRuOMSfMc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/61yRuOMSfMc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "DW4Vd1U250g",
@@ -1997,7 +2440,8 @@
       "date": "2026-10-13",
       "url": "https://www.youtube.com/watch?v=DW4Vd1U250g",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/DW4Vd1U250g/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/DW4Vd1U250g/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "19eqJQS1QfY",
@@ -2006,7 +2450,8 @@
       "date": "2026-10-13",
       "url": "https://www.youtube.com/shorts/19eqJQS1QfY",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/19eqJQS1QfY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/19eqJQS1QfY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "ztsuqMpVylM",
@@ -2015,7 +2460,8 @@
       "date": "2026-10-11",
       "url": "https://www.youtube.com/shorts/ztsuqMpVylM",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ztsuqMpVylM/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ztsuqMpVylM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "FxD69bH10WU",
@@ -2024,7 +2470,8 @@
       "date": "2026-10-09",
       "url": "https://www.youtube.com/watch?v=FxD69bH10WU",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/FxD69bH10WU/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/FxD69bH10WU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "XqnYqTKInWI",
@@ -2033,7 +2480,10 @@
       "date": "2026-10-09",
       "url": "https://www.youtube.com/watch?v=XqnYqTKInWI",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/XqnYqTKInWI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/XqnYqTKInWI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "ja_7AF54OtE",
@@ -2042,7 +2492,10 @@
       "date": "2026-10-07",
       "url": "https://www.youtube.com/watch?v=ja_7AF54OtE",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/ja_7AF54OtE/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ja_7AF54OtE/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "jh9LF6Lc3Vs",
@@ -2051,7 +2504,8 @@
       "date": "2026-10-07",
       "url": "https://www.youtube.com/watch?v=jh9LF6Lc3Vs",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/jh9LF6Lc3Vs/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jh9LF6Lc3Vs/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "c9l0CYY1v6w",
@@ -2060,7 +2514,10 @@
       "date": "2026-10-05",
       "url": "https://www.youtube.com/watch?v=c9l0CYY1v6w",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/c9l0CYY1v6w/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/c9l0CYY1v6w/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "BOlf10RUB4s",
@@ -2069,7 +2526,10 @@
       "date": "2026-10-05",
       "url": "https://www.youtube.com/watch?v=BOlf10RUB4s",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BOlf10RUB4s/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BOlf10RUB4s/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "XtM-Y8eHM_A",
@@ -2078,7 +2538,8 @@
       "date": "2026-10-02",
       "url": "https://www.youtube.com/watch?v=XtM-Y8eHM_A",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/XtM-Y8eHM_A/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/XtM-Y8eHM_A/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "y0lykS_IIt4",
@@ -2087,7 +2548,8 @@
       "date": "2026-10-01",
       "url": "https://www.youtube.com/watch?v=y0lykS_IIt4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/y0lykS_IIt4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/y0lykS_IIt4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "V17WkdXCH9U",
@@ -2096,7 +2558,8 @@
       "date": "2026-09-28",
       "url": "https://www.youtube.com/watch?v=V17WkdXCH9U",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/V17WkdXCH9U/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/V17WkdXCH9U/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "iTUNk9XfoGU",
@@ -2105,7 +2568,8 @@
       "date": "2026-09-24",
       "url": "https://www.youtube.com/watch?v=iTUNk9XfoGU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iTUNk9XfoGU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iTUNk9XfoGU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "MZgAj3OZVPo",
@@ -2114,7 +2578,10 @@
       "date": "2026-09-19",
       "url": "https://www.youtube.com/watch?v=MZgAj3OZVPo",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "-dq5PkLdAZ0",
@@ -2123,7 +2590,8 @@
       "date": "2026-09-14",
       "url": "https://www.youtube.com/watch?v=-dq5PkLdAZ0",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "9UAxrdcDjjU",
@@ -2132,7 +2600,11 @@
       "date": "2026-09-09",
       "url": "https://www.youtube.com/watch?v=9UAxrdcDjjU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "B48IB_ndEoc",
@@ -2141,7 +2613,8 @@
       "date": "2026-09-02",
       "url": "https://www.youtube.com/watch?v=B48IB_ndEoc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "c1L12iSM5p8",
@@ -2150,7 +2623,11 @@
       "date": "2026-08-17",
       "url": "https://www.youtube.com/watch?v=c1L12iSM5p8",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/c1L12iSM5p8/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/c1L12iSM5p8/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "rci4wP93I14",
@@ -2159,7 +2636,8 @@
       "date": "2026-08-07",
       "url": "https://www.youtube.com/watch?v=rci4wP93I14",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/rci4wP93I14/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/rci4wP93I14/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "qVy9ngO8vDE",
@@ -2168,7 +2646,10 @@
       "date": "2026-07-27",
       "url": "https://www.youtube.com/shorts/qVy9ngO8vDE",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/qVy9ngO8vDE/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qVy9ngO8vDE/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "kOD9rMhn4f4",
@@ -2177,7 +2658,8 @@
       "date": "2026-07-24",
       "url": "https://www.youtube.com/watch?v=kOD9rMhn4f4",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "_lfpEy_9vf0",
@@ -2186,7 +2668,11 @@
       "date": "2026-07-13",
       "url": "https://www.youtube.com/watch?v=_lfpEy_9vf0",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/_lfpEy_9vf0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_lfpEy_9vf0/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "hyhANozV9Nw",
@@ -2195,7 +2681,8 @@
       "date": "2026-06-22",
       "url": "https://www.youtube.com/watch?v=hyhANozV9Nw",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "QqtW2q9ftu0",
@@ -2204,7 +2691,11 @@
       "date": "2026-06-12",
       "url": "https://www.youtube.com/watch?v=QqtW2q9ftu0",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/QqtW2q9ftu0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QqtW2q9ftu0/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "QpgQnShtBcI",
@@ -2213,7 +2704,8 @@
       "date": "2026-06-11",
       "url": "https://www.youtube.com/watch?v=QpgQnShtBcI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "hzpAKA67dX0",
@@ -2222,7 +2714,8 @@
       "date": "2026-06-11",
       "url": "https://www.youtube.com/watch?v=hzpAKA67dX0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "NVkRkioBXQc",
@@ -2231,7 +2724,10 @@
       "date": "2026-06-08",
       "url": "https://www.youtube.com/watch?v=NVkRkioBXQc",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "MqjvfJTCuqw",
@@ -2240,7 +2736,8 @@
       "date": "2026-05-23",
       "url": "https://www.youtube.com/watch?v=MqjvfJTCuqw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MqjvfJTCuqw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MqjvfJTCuqw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "JM1sIVIZYRg",
@@ -2249,7 +2746,11 @@
       "date": "2026-05-11",
       "url": "https://www.youtube.com/watch?v=JM1sIVIZYRg",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/JM1sIVIZYRg/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/JM1sIVIZYRg/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "CNRHxEZ8yqs",
@@ -2258,7 +2759,10 @@
       "date": "2026-04-21",
       "url": "https://www.youtube.com/watch?v=CNRHxEZ8yqs",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "a6ScblkHEx4",
@@ -2267,7 +2771,10 @@
       "date": "2026-04-16",
       "url": "https://www.youtube.com/watch?v=a6ScblkHEx4",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/a6ScblkHEx4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/a6ScblkHEx4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "3mFNpeJQjmw",
@@ -2276,7 +2783,8 @@
       "date": "2026-04-12",
       "url": "https://www.youtube.com/watch?v=3mFNpeJQjmw",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/3mFNpeJQjmw/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/3mFNpeJQjmw/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "qCpY4K9jtOg",
@@ -2285,7 +2793,11 @@
       "date": "2026-04-10",
       "url": "https://www.youtube.com/watch?v=qCpY4K9jtOg",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/qCpY4K9jtOg/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qCpY4K9jtOg/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "t9gb9KcSzQ8",
@@ -2294,7 +2806,10 @@
       "date": "2026-04-06",
       "url": "https://www.youtube.com/watch?v=t9gb9KcSzQ8",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/t9gb9KcSzQ8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/t9gb9KcSzQ8/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "2XhV3DsGm8Y",
@@ -2303,7 +2818,8 @@
       "date": "2026-03-29",
       "url": "https://www.youtube.com/watch?v=2XhV3DsGm8Y",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/2XhV3DsGm8Y/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/2XhV3DsGm8Y/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "wv8smHIuiyg",
@@ -2312,7 +2828,10 @@
       "date": "2026-03-27",
       "url": "https://www.youtube.com/watch?v=wv8smHIuiyg",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "k78HX_RA9Q0",
@@ -2321,7 +2840,10 @@
       "date": "2026-03-25",
       "url": "https://www.youtube.com/watch?v=k78HX_RA9Q0",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/k78HX_RA9Q0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/k78HX_RA9Q0/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "emCELbzi0LY",
@@ -2330,7 +2852,8 @@
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=emCELbzi0LY",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/emCELbzi0LY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/emCELbzi0LY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "cQ0J3g6jRHc",
@@ -2339,7 +2862,8 @@
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=cQ0J3g6jRHc",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/cQ0J3g6jRHc/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/cQ0J3g6jRHc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "0RLIlNWv1xo",
@@ -2348,7 +2872,8 @@
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=0RLIlNWv1xo",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/0RLIlNWv1xo/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/0RLIlNWv1xo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "R_JSATvB4GQ",
@@ -2357,7 +2882,8 @@
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=R_JSATvB4GQ",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/R_JSATvB4GQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/R_JSATvB4GQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "INswon-oa3A",
@@ -2366,7 +2892,10 @@
       "date": "2026-03-06",
       "url": "https://www.youtube.com/watch?v=INswon-oa3A",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/INswon-oa3A/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/INswon-oa3A/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "BSzhrZOp2x8",
@@ -2375,7 +2904,11 @@
       "date": "2026-03-03",
       "url": "https://www.youtube.com/watch?v=BSzhrZOp2x8",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
     },
     {
       "id": "sLjkORuZFAY",
@@ -2384,7 +2917,10 @@
       "date": "2026-02-27",
       "url": "https://www.youtube.com/watch?v=sLjkORuZFAY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/sLjkORuZFAY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sLjkORuZFAY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "MisM3AWe7iU",
@@ -2393,7 +2929,8 @@
       "date": "2026-02-14",
       "url": "https://www.youtube.com/watch?v=MisM3AWe7iU",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/MisM3AWe7iU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MisM3AWe7iU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "NV7s78yn6DY",
@@ -2402,7 +2939,10 @@
       "date": "2026-02-10",
       "url": "https://www.youtube.com/watch?v=NV7s78yn6DY",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/NV7s78yn6DY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NV7s78yn6DY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "-VGeHZqOk_s",
@@ -2411,7 +2951,10 @@
       "date": "2026-02-09",
       "url": "https://www.youtube.com/watch?v=-VGeHZqOk_s",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "jNPmSjrxGtY",
@@ -2420,7 +2963,8 @@
       "date": "2026-02-03",
       "url": "https://www.youtube.com/watch?v=jNPmSjrxGtY",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "qZC__ndTEf8",
@@ -2429,7 +2973,8 @@
       "date": "2026-01-22",
       "url": "https://www.youtube.com/shorts/qZC__ndTEf8",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/qZC__ndTEf8/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qZC__ndTEf8/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "iLSOujusIes",
@@ -2438,7 +2983,10 @@
       "date": "2026-01-17",
       "url": "https://www.youtube.com/shorts/iLSOujusIes",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/iLSOujusIes/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iLSOujusIes/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "EWvNQjAaOHw",
@@ -2447,7 +2995,10 @@
       "date": "2025-02-27",
       "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/EWvNQjAaOHw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/EWvNQjAaOHw/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "7xTGNNLPyMI",
@@ -2456,7 +3007,10 @@
       "date": "2025-02-05",
       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "l8pRSuU81PU",
@@ -2465,7 +3019,8 @@
       "date": "2024-06-09",
       "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "zduSFxRajkE",
@@ -2474,7 +3029,8 @@
       "date": "2024-02-20",
       "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "zjkBMFhNj_g",
@@ -2483,7 +3039,10 @@
       "date": "2023-11-22",
       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "kCc8FmEb1nY",
@@ -2492,7 +3051,8 @@
       "date": "2023-01-17",
       "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "t3YJ5hKiMQ0",
@@ -2501,7 +3061,8 @@
       "date": "2022-11-20",
       "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/t3YJ5hKiMQ0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/t3YJ5hKiMQ0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "q8SA3rM6ckI",
@@ -2510,7 +3071,8 @@
       "date": "2022-10-11",
       "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
       "description": "",
-      "thumbnail": "https://i2.ytimg.com/vi/q8SA3rM6ckI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/q8SA3rM6ckI/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "P6sfmUTpUmc",
@@ -2519,7 +3081,8 @@
       "date": "2022-10-04",
       "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/P6sfmUTpUmc/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/P6sfmUTpUmc/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "TCH_1BHY58I",
@@ -2528,7 +3091,8 @@
       "date": "2022-09-12",
       "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "PaCmpygFfXo",
@@ -2537,7 +3101,8 @@
       "date": "2022-09-07",
       "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
       "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "kVpDARqZdrQ",
@@ -2546,7 +3111,8 @@
       "date": "2022-08-19",
       "url": "https://www.youtube.com/watch?v=kVpDARqZdrQ",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/kVpDARqZdrQ/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kVpDARqZdrQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "2oKjtvYslMY",
@@ -2555,7 +3121,8 @@
       "date": "2022-08-17",
       "url": "https://www.youtube.com/watch?v=2oKjtvYslMY",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/2oKjtvYslMY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/2oKjtvYslMY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "VMj-3S1tku0",
@@ -2564,7 +3131,8 @@
       "date": "2022-08-16",
       "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
       "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "sM9bozW295Q",
@@ -2573,7 +3141,8 @@
       "date": "2022-08-16",
       "url": "https://www.youtube.com/watch?v=sM9bozW295Q",
       "description": "",
-      "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg",
+      "themes": []
     }
   ]
 }
