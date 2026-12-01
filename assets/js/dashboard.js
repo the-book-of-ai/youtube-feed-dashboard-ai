@@ -477,7 +477,6 @@
     var searchInput = document.getElementById("search-query");
     var searchClear = document.getElementById("search-clear");
     var themeFilter = document.getElementById("theme-filter");
-    var themeFilterLabel = document.querySelector(".dashboard-theme-filter");
     document.querySelectorAll("[data-search-scope]").forEach(function (button) {
       button.addEventListener("click", function () {
         searchScope = button.getAttribute("data-search-scope");
@@ -488,7 +487,7 @@
           scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
         });
         var themeMode = searchScope === "theme";
-        themeFilterLabel.hidden = !themeMode;
+        themeFilter.hidden = !themeMode;
         searchInput.placeholder = themeMode ? "Search themes or titles" : "Title or channel";
         renderSearchResults(searchInput.value);
       });
@@ -515,7 +514,7 @@
         scopeButton.classList.toggle("btn--light-outline", !active);
         scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      themeFilterLabel.hidden = true;
+      themeFilter.hidden = true;
       searchInput.placeholder = "Title or channel";
       showDate(todayISO(), true);
       searchInput.focus();

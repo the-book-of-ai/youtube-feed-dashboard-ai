@@ -42,12 +42,9 @@ classes:
         <button type="button" class="btn btn--light-outline" data-search-scope="theme" aria-pressed="false">Theme</button>
       </div>
       <input id="search-query" type="search" placeholder="Title or channel" autocomplete="off">
-      <label class="dashboard-theme-filter" for="theme-filter" hidden>
-        Theme
-        <select id="theme-filter">
-          <option value="">All themes</option>
-        </select>
-      </label>
+      <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme" hidden>
+        <option value="">All themes</option>
+      </select>
       <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
     </div>
   </form>

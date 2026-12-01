@@ -27,6 +27,7 @@ Entries use these categories, and versions are ordered newest to oldest:
 ### Fixed
 
 - Clearing dashboard search now resets search controls and opens Today instead of preserving the previously selected day.
+- Aligned search controls and hid the theme filter in Title mode; removed its redundant visible label.
 
 ## [0.2.2] - 2026-12-01
 
