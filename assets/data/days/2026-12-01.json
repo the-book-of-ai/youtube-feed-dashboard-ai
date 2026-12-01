@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "yaqm5wg1XXs",
+      "title": "Why Is the M1 Still So Good For Local AI?",
+      "url": "https://www.youtube.com/watch?v=yaqm5wg1XXs",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-01T15:30:16+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/yaqm5wg1XXs/hqdefault.jpg"
+    },
+    {
+      "id": "sMkeP2FQWbc",
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-01T14:00:21+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/sMkeP2FQWbc/hqdefault.jpg"
+    },
+    {
+      "id": "j04HOCQgRrA",
+      "title": "Can You Prove What Data Your AI Is Using?",
+      "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-01T12:00:16+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg"
+    }
+  ]
+}

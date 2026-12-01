@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-01T02:52:21+00:00",
+  "generated_at": "2026-12-01T16:26:03+00:00",
   "videos": [
+    {
+      "id": "yaqm5wg1XXs",
+      "title": "Why Is the M1 Still So Good For Local AI?",
+      "channel": "Kai",
+      "date": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=yaqm5wg1XXs",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/yaqm5wg1XXs/hqdefault.jpg"
+    },
+    {
+      "id": "sMkeP2FQWbc",
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "channel": "AI Engineer",
+      "date": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sMkeP2FQWbc/hqdefault.jpg"
+    },
+    {
+      "id": "j04HOCQgRrA",
+      "title": "Can You Prove What Data Your AI Is Using?",
+      "channel": "IBM Technology",
+      "date": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg"
+    },
     {
       "id": "HlQHw1-5klc",
       "title": "Why China Is Giving Away Billion Dollar AI for FREE",
@@ -65,15 +92,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg"
     },
     {
-      "id": "6zJIyE-Wy_8",
-      "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
-      "channel": "AI Engineer",
-      "date": "2026-11-29",
-      "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
-      "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg"
-    },
-    {
       "id": "HIVVDNNb_24",
       "title": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian",
       "channel": "Agentic AI Foundation",
@@ -117,6 +135,15 @@
       "url": "https://www.youtube.com/watch?v=qgA9xm4GuS4",
       "description": "",
       "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg"
+    },
+    {
+      "id": "6zJIyE-Wy_8",
+      "title": "\"I'm more productive, but I've never felt so tired.\" — Scott Tolinski, @syntaxfm",
+      "channel": "AI Engineer",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg"
     },
     {
       "id": "DQwcuXgAIA0",
