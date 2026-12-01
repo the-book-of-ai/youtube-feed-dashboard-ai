@@ -1,0 +1,2579 @@
+{
+  "generated_at": "2026-12-01T02:52:21+00:00",
+  "videos": [
+    {
+      "id": "HlQHw1-5klc",
+      "title": "Why China Is Giving Away Billion Dollar AI for FREE",
+      "channel": "Kai",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=HlQHw1-5klc",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/HlQHw1-5klc/hqdefault.jpg"
+    },
+    {
+      "id": "sJf0dOU2JJs",
+      "title": "Why \"Fixing\" Vulnerabilities Fails",
+      "channel": "IBM Technology",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/shorts/sJf0dOU2JJs",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg"
+    },
+    {
+      "id": "CPFzXqnxIfk",
+      "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+      "channel": "AI Engineer",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/CPFzXqnxIfk/hqdefault.jpg"
+    },
+    {
+      "id": "cjiIvQqN5eI",
+      "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+      "channel": "AI Engineer",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/cjiIvQqN5eI/hqdefault.jpg"
+    },
+    {
+      "id": "A4mVHSblhXM",
+      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+      "channel": "IBM Technology",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg"
+    },
+    {
+      "id": "iR4Cy-RURbo",
+      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+      "channel": "IBM Technology",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
+    },
+    {
+      "id": "wpla6WXxUbY",
+      "title": "Uncensored AI Just Got Archived. Save These Tonight (Heretic AI)",
+      "channel": "Kai",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=wpla6WXxUbY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg"
+    },
+    {
+      "id": "6zJIyE-Wy_8",
+      "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
+      "channel": "AI Engineer",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg"
+    },
+    {
+      "id": "HIVVDNNb_24",
+      "title": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=HIVVDNNb_24",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg"
+    },
+    {
+      "id": "438fSpJ-FjE",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "channel": "AI Engineer",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg"
+    },
+    {
+      "id": "aHcf51UADUY",
+      "title": "Multi Agent System for 5,000+ Developers",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=aHcf51UADUY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg"
+    },
+    {
+      "id": "y9dJET0EOvI",
+      "title": "Is Your Agent Any Good? Lessons From a Wide and a... - Ethan Lo & Jason Jiang, Adaptive Security",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=y9dJET0EOvI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg"
+    },
+    {
+      "id": "qgA9xm4GuS4",
+      "title": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000... - Joris Bonnefoy, Datadog",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=qgA9xm4GuS4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg"
+    },
+    {
+      "id": "DQwcuXgAIA0",
+      "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+      "channel": "AI Engineer",
+      "date": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/DQwcuXgAIA0/hqdefault.jpg"
+    },
+    {
+      "id": "PWYEp_jmXHI",
+      "title": "Where to Get 24GB+ of VRAM Now That NVIDIA Pulled It?",
+      "channel": "Kai",
+      "date": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=PWYEp_jmXHI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PWYEp_jmXHI/hqdefault.jpg"
+    },
+    {
+      "id": "Hyko7HFOTt8",
+      "title": "What makes a productive engineer now",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-28",
+      "url": "https://www.youtube.com/shorts/Hyko7HFOTt8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/Hyko7HFOTt8/hqdefault.jpg"
+    },
+    {
+      "id": "5hhlNHRVxB4",
+      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "channel": "AI Engineer",
+      "date": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/5hhlNHRVxB4/hqdefault.jpg"
+    },
+    {
+      "id": "cYcYfM9Mvwo",
+      "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+      "channel": "AI Engineer",
+      "date": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/cYcYfM9Mvwo/hqdefault.jpg"
+    },
+    {
+      "id": "K5_ST-kMrvY",
+      "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+      "channel": "AI Engineer",
+      "date": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/K5_ST-kMrvY/hqdefault.jpg"
+    },
+    {
+      "id": "NGS9OUbCpbs",
+      "title": "PolyStrata Runs Qwen at 67 Tokens/s With 1M Context",
+      "channel": "Kai",
+      "date": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=NGS9OUbCpbs",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/NGS9OUbCpbs/hqdefault.jpg"
+    },
+    {
+      "id": "8zo0sFIhTPI",
+      "title": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
+      "channel": "IBM Technology",
+      "date": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg"
+    },
+    {
+      "id": "ff5o3F_SKO0",
+      "title": "Why would I ever Fine-Tune a Model? - Ariel Shulman, Nvidia",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=ff5o3F_SKO0",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ff5o3F_SKO0/hqdefault.jpg"
+    },
+    {
+      "id": "1S4hx3wgvBE",
+      "title": "Stop Building Software Factories — Justin McCarthy, Diffusion",
+      "channel": "AI Engineer",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1S4hx3wgvBE/hqdefault.jpg"
+    },
+    {
+      "id": "tWQDeS3EXxk",
+      "title": "I ran Qwen3.8 27B on single 8GB Card!",
+      "channel": "Kai",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=tWQDeS3EXxk",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg"
+    },
+    {
+      "id": "bFcob2p6u3A",
+      "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
+      "channel": "AI Engineer",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=bFcob2p6u3A",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/bFcob2p6u3A/hqdefault.jpg"
+    },
+    {
+      "id": "gEiM4HBtPAU",
+      "title": "Are We Ready? Dexter Horthy, Allie Howe, Andrew Becherer & Scott Johnston",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=gEiM4HBtPAU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg"
+    },
+    {
+      "id": "QcRXgSNsgb4",
+      "title": "Agent Governance Lives in the OS - Alexander Sklar & Roberth Karman, Microsoft",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=QcRXgSNsgb4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg"
+    },
+    {
+      "id": "_iTbNy5aOR0",
+      "title": "AI Agent Architecture: Where Does Your Agent Actually Run?",
+      "channel": "IBM Technology",
+      "date": "2026-11-26",
+      "url": "https://www.youtube.com/watch?v=_iTbNy5aOR0",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg"
+    },
+    {
+      "id": "51rbs_HA3m4",
+      "title": "OpenAI's $1.2M bug hunt, Grok Bot after dark & Optimizely malware",
+      "channel": "IBM Technology",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=51rbs_HA3m4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg"
+    },
+    {
+      "id": "9oNvKMd7xJo",
+      "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=9oNvKMd7xJo",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg"
+    },
+    {
+      "id": "Xyb1Bn_L2U4",
+      "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
+      "channel": "AI Engineer",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/Xyb1Bn_L2U4/hqdefault.jpg"
+    },
+    {
+      "id": "CSRrqRC9QJA",
+      "title": "10 GPUs You Should Get for Local AI Before Qwen 4's Release!",
+      "channel": "Kai",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=CSRrqRC9QJA",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg"
+    },
+    {
+      "id": "wrfbI5eyLAI",
+      "title": "1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic",
+      "channel": "AI Engineer",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wrfbI5eyLAI/hqdefault.jpg"
+    },
+    {
+      "id": "eqptplRWu2k",
+      "title": "Why new grads arrive afraid of getting it “wrong”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/shorts/eqptplRWu2k",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg"
+    },
+    {
+      "id": "OX9-zSfT4xI",
+      "title": "What Is Sovereign AI? Data, Models & AI Agents Explained",
+      "channel": "IBM Technology",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=OX9-zSfT4xI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg"
+    },
+    {
+      "id": "SRhXgeNluIk",
+      "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
+      "channel": "AI Engineer",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/SRhXgeNluIk/hqdefault.jpg"
+    },
+    {
+      "id": "O7czSnUtZ14",
+      "title": "Should This Be an AI Agent? A Product Framework for Enterprise Adoption - Takeshwari Kamal, Uber",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=O7czSnUtZ14",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/O7czSnUtZ14/hqdefault.jpg"
+    },
+    {
+      "id": "t6OlkpO4leM",
+      "title": "Inkling 2 Mini! Finally a Real Qwen 3.8 27B Killer?",
+      "channel": "Kai",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=t6OlkpO4leM",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/t6OlkpO4leM/hqdefault.jpg"
+    },
+    {
+      "id": "TvsF67C2F54",
+      "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+      "channel": "AI Engineer",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TvsF67C2F54/hqdefault.jpg"
+    },
+    {
+      "id": "btuLWMpzwtI",
+      "title": "How Contexts Fail (and How to Fix Them) - Drew Breunig, cmpnd.ai",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=btuLWMpzwtI",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/btuLWMpzwtI/hqdefault.jpg"
+    },
+    {
+      "id": "u-kn-BEvU5U",
+      "title": "Agent Zero + Neon + Qdrant | Let’s Test It",
+      "channel": "Agent Zero",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=u-kn-BEvU5U",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg"
+    },
+    {
+      "id": "h4tHDFCPmQE",
+      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
+      "channel": "IBM Technology",
+      "date": "2026-11-23",
+      "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg"
+    },
+    {
+      "id": "W9-fXb1lqos",
+      "title": "Radiance Made AMD's 32GB GPU Run LLM 4x Faster!",
+      "channel": "Kai",
+      "date": "2026-11-23",
+      "url": "https://www.youtube.com/watch?v=W9-fXb1lqos",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/W9-fXb1lqos/hqdefault.jpg"
+    },
+    {
+      "id": "-NFMsM2y0Vk",
+      "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
+      "channel": "AI Engineer",
+      "date": "2026-11-23",
+      "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/-NFMsM2y0Vk/hqdefault.jpg"
+    },
+    {
+      "id": "1IxyDY94vLE",
+      "title": "llama.cpp 1.0 Is Out Can It Finally Catch Strata?",
+      "channel": "Kai",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=1IxyDY94vLE",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1IxyDY94vLE/hqdefault.jpg"
+    },
+    {
+      "id": "xDnheQC5GIg",
+      "title": "Multi-Agent SRE: What Happens When Your Agents Want Opposite Things - Aditi Mewada, Apple",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=xDnheQC5GIg",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/xDnheQC5GIg/hqdefault.jpg"
+    },
+    {
+      "id": "vVxujZS4hFA",
+      "title": "Local AI is No Longer an Option. Here is Why",
+      "channel": "Kai",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=vVxujZS4hFA",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/vVxujZS4hFA/hqdefault.jpg"
+    },
+    {
+      "id": "0o93aKBvuYQ",
+      "title": "Data Agents over S3: Build the Missing Semantic Layer for Files - Dmitry Petrov, DataChain",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=0o93aKBvuYQ",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0o93aKBvuYQ/hqdefault.jpg"
+    },
+    {
+      "id": "JNexz3Tbiu8",
+      "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
+      "channel": "AI Engineer",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/JNexz3Tbiu8/hqdefault.jpg"
+    },
+    {
+      "id": "IYVqarjWO2g",
+      "title": "AI Accelerators vs. CPUs: Why They Think Differently",
+      "channel": "IBM Technology",
+      "date": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=IYVqarjWO2g",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/IYVqarjWO2g/hqdefault.jpg"
+    },
+    {
+      "id": "q8I-wmLaMfs",
+      "title": "The lie: as a manager, you’ll never need to make a technical decision again",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-21",
+      "url": "https://www.youtube.com/shorts/q8I-wmLaMfs",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/q8I-wmLaMfs/hqdefault.jpg"
+    },
+    {
+      "id": "c9xCBROqB2E",
+      "title": "The Free 32GB VRAM Server You Didn't Know Existed",
+      "channel": "Kai",
+      "date": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=c9xCBROqB2E",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/c9xCBROqB2E/hqdefault.jpg"
+    },
+    {
+      "id": "BhhEhfJ4ao0",
+      "title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM",
+      "channel": "Kai",
+      "date": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=BhhEhfJ4ao0",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BhhEhfJ4ao0/hqdefault.jpg"
+    },
+    {
+      "id": "GKSQYbELDzw",
+      "title": "What Runs Where? Local AI in Production — Ahmad Osman, Osmantic",
+      "channel": "AI Engineer",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/watch?v=GKSQYbELDzw",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/GKSQYbELDzw/hqdefault.jpg"
+    },
+    {
+      "id": "NqNGIuhxOQg",
+      "title": "LLM Quantization Explained! Which AI Model Should You Download?",
+      "channel": "Kai",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/watch?v=NqNGIuhxOQg",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/NqNGIuhxOQg/hqdefault.jpg"
+    },
+    {
+      "id": "MDI81OaZAD4",
+      "title": "How to build an agent that builds the culture — Zach Bruggeman, Ramp",
+      "channel": "AI Engineer",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/watch?v=MDI81OaZAD4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MDI81OaZAD4/hqdefault.jpg"
+    },
+    {
+      "id": "0LeT996Hz3E",
+      "title": "Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp",
+      "channel": "AI Engineer",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/watch?v=0LeT996Hz3E",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0LeT996Hz3E/hqdefault.jpg"
+    },
+    {
+      "id": "hWQjNS8iP7M",
+      "title": "Drug Design's Hidden Challenge",
+      "channel": "IBM Technology",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/shorts/hWQjNS8iP7M",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hWQjNS8iP7M/hqdefault.jpg"
+    },
+    {
+      "id": "Y6npte_lEKU",
+      "title": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
+      "channel": "IBM Technology",
+      "date": "2026-11-20",
+      "url": "https://www.youtube.com/watch?v=Y6npte_lEKU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg"
+    },
+    {
+      "id": "pZWPq_ZAmM4",
+      "title": "What it takes to set intelligence free — Fabian Hedin, CTO, Lovable",
+      "channel": "AI Engineer",
+      "date": "2026-11-19",
+      "url": "https://www.youtube.com/watch?v=pZWPq_ZAmM4",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/pZWPq_ZAmM4/hqdefault.jpg"
+    },
+    {
+      "id": "OOXETYR3MWU",
+      "title": "We Built AI Agents To Fix Security Findings in Production",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-19",
+      "url": "https://www.youtube.com/watch?v=OOXETYR3MWU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/OOXETYR3MWU/hqdefault.jpg"
+    },
+    {
+      "id": "aRFozqX4Adw",
+      "title": "The Context ft. MCPJam",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-19",
+      "url": "https://www.youtube.com/watch?v=aRFozqX4Adw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/aRFozqX4Adw/hqdefault.jpg"
+    },
+    {
+      "id": "shAxoFnjtRI",
+      "title": "I Checked What Claude & ChatGPT. Are Really Sending Over the Network",
+      "channel": "Kai",
+      "date": "2026-11-19",
+      "url": "https://www.youtube.com/watch?v=shAxoFnjtRI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/shAxoFnjtRI/hqdefault.jpg"
+    },
+    {
+      "id": "4LINhsEZEDI",
+      "title": "4 Types of AI Agent Loops: From Human-Led to Autonomous",
+      "channel": "IBM Technology",
+      "date": "2026-11-19",
+      "url": "https://www.youtube.com/watch?v=4LINhsEZEDI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/4LINhsEZEDI/hqdefault.jpg"
+    },
+    {
+      "id": "6ZtSLtqdBlQ",
+      "title": "Treat AI agents like an insider risk",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/shorts/6ZtSLtqdBlQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg"
+    },
+    {
+      "id": "4Cjb7691GJ8",
+      "title": "Software factories and code reviews with Harjot Gill",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/watch?v=4Cjb7691GJ8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/4Cjb7691GJ8/hqdefault.jpg"
+    },
+    {
+      "id": "w9VqhLZhRks",
+      "title": "Preparing for Service Outages",
+      "channel": "IBM Technology",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/shorts/w9VqhLZhRks",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg"
+    },
+    {
+      "id": "fTHByDwTxGM",
+      "title": "Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/watch?v=fTHByDwTxGM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/fTHByDwTxGM/hqdefault.jpg"
+    },
+    {
+      "id": "Bn8DhYpy-qI",
+      "title": "Grok Build leaks apps and Outlook goes dark worldwide",
+      "channel": "IBM Technology",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/watch?v=Bn8DhYpy-qI",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg"
+    },
+    {
+      "id": "wC6jsOU4jII",
+      "title": "Basalt Runs Qwen 3.8 Flash Next At 224 Token/sec",
+      "channel": "Kai",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/watch?v=wC6jsOU4jII",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wC6jsOU4jII/hqdefault.jpg"
+    },
+    {
+      "id": "U92J5mCDLMc",
+      "title": "40x More Merged PRs With 2.7x the Engineers — Walden Yan, CPO, Cognition",
+      "channel": "AI Engineer",
+      "date": "2026-11-18",
+      "url": "https://www.youtube.com/watch?v=U92J5mCDLMc",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/U92J5mCDLMc/hqdefault.jpg"
+    },
+    {
+      "id": "YFEYYCQIR9A",
+      "title": "Why the CS curriculum needs “burning down”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/shorts/YFEYYCQIR9A",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg"
+    },
+    {
+      "id": "1kP4dQtUT50",
+      "title": "Stop Vibe-Testing: Run Real Agent Evals - Laurie Voss, Arize AI",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=1kP4dQtUT50",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1kP4dQtUT50/hqdefault.jpg"
+    },
+    {
+      "id": "IPh9YsWvDQk",
+      "title": "New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI",
+      "channel": "AI Engineer",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=IPh9YsWvDQk",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/IPh9YsWvDQk/hqdefault.jpg"
+    },
+    {
+      "id": "0MvcuIrects",
+      "title": "Is AI Really Superintelligence? ANI, AGI & ASI Explained",
+      "channel": "IBM Technology",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=0MvcuIrects",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0MvcuIrects/hqdefault.jpg"
+    },
+    {
+      "id": "dXgQ6dO30zA",
+      "title": "I ran Qwen3.8 27B on $78 Card! (Better than expected)",
+      "channel": "Kai",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=dXgQ6dO30zA",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/dXgQ6dO30zA/hqdefault.jpg"
+    },
+    {
+      "id": "BwijQwOVe2E",
+      "title": "Buttons, Charts & Dashboards—Inside Agent Zero’s Open UI",
+      "channel": "Agent Zero",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=BwijQwOVe2E",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg"
+    },
+    {
+      "id": "9RKrSF9d2SE",
+      "title": "2026 in LLMs — Simon Willison",
+      "channel": "AI Engineer",
+      "date": "2026-11-17",
+      "url": "https://www.youtube.com/watch?v=9RKrSF9d2SE",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/9RKrSF9d2SE/hqdefault.jpg"
+    },
+    {
+      "id": "qm6yPw_T8DQ",
+      "title": "What It Really Costs to Run a 1TB AI Model at Home",
+      "channel": "Kai",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=qm6yPw_T8DQ",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qm6yPw_T8DQ/hqdefault.jpg"
+    },
+    {
+      "id": "xRJMiaUoD_8",
+      "title": "The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent",
+      "channel": "AI Engineer",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=xRJMiaUoD_8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/xRJMiaUoD_8/hqdefault.jpg"
+    },
+    {
+      "id": "0NE89Nzfk20",
+      "title": "Software engineering after code becomes cheap with Satya Nadella",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=0NE89Nzfk20",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0NE89Nzfk20/hqdefault.jpg"
+    },
+    {
+      "id": "iv32wI3MBpw",
+      "title": "Software Supply Chain Security: What AI Coding Changes",
+      "channel": "IBM Technology",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=iv32wI3MBpw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iv32wI3MBpw/hqdefault.jpg"
+    },
+    {
+      "id": "b0v2zCLOdcM",
+      "title": "MCP Security, Two Years In - Den Delimarsky, Anthropic",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=b0v2zCLOdcM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/b0v2zCLOdcM/hqdefault.jpg"
+    },
+    {
+      "id": "LElQ0yhTGL8",
+      "title": "The game theory of AI alignment",
+      "channel": "Julia Turc",
+      "date": "2026-11-15",
+      "url": "https://www.youtube.com/watch?v=LElQ0yhTGL8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg"
+    },
+    {
+      "id": "j-VqPVjztJE",
+      "title": "I Tested Every Uncensored Local AI Model (8GB to 32GB VRAM)",
+      "channel": "Kai",
+      "date": "2026-11-15",
+      "url": "https://www.youtube.com/watch?v=j-VqPVjztJE",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/j-VqPVjztJE/hqdefault.jpg"
+    },
+    {
+      "id": "K6ffYKrlPdU",
+      "title": "AI Model Debugging: Find the First Divergence Across AI Accelerators",
+      "channel": "IBM Technology",
+      "date": "2026-11-15",
+      "url": "https://www.youtube.com/watch?v=K6ffYKrlPdU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/K6ffYKrlPdU/hqdefault.jpg"
+    },
+    {
+      "id": "Cyt3LU8TyNc",
+      "title": "\"Where is all the automation?\" — Diogo Almeida, TypeSafe AI",
+      "channel": "AI Engineer",
+      "date": "2026-11-15",
+      "url": "https://www.youtube.com/watch?v=Cyt3LU8TyNc",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/Cyt3LU8TyNc/hqdefault.jpg"
+    },
+    {
+      "id": "BFI2iykN0Yc",
+      "title": "“AI has eaten tactical programming”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-14",
+      "url": "https://www.youtube.com/shorts/BFI2iykN0Yc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BFI2iykN0Yc/hqdefault.jpg"
+    },
+    {
+      "id": "UCL4K36SHp0",
+      "title": "How I cloned Adobe with AI — Brandon Thomas, ArtCraft",
+      "channel": "AI Engineer",
+      "date": "2026-11-14",
+      "url": "https://www.youtube.com/watch?v=UCL4K36SHp0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/UCL4K36SHp0/hqdefault.jpg"
+    },
+    {
+      "id": "O_zcc6Xl12g",
+      "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+      "channel": "AI Engineer",
+      "date": "2026-11-14",
+      "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/O_zcc6Xl12g/hqdefault.jpg"
+    },
+    {
+      "id": "oUsXv7ZoYQg",
+      "title": "54GB VRAM For $35 The Cheapest Local AI Hack?",
+      "channel": "Kai",
+      "date": "2026-11-14",
+      "url": "https://www.youtube.com/watch?v=oUsXv7ZoYQg",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/oUsXv7ZoYQg/hqdefault.jpg"
+    },
+    {
+      "id": "sZg4uJnU9rU",
+      "title": "Security's New Reality Check",
+      "channel": "IBM Technology",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/shorts/sZg4uJnU9rU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sZg4uJnU9rU/hqdefault.jpg"
+    },
+    {
+      "id": "Az2aRR51fDU",
+      "title": "Jensen Huang exits NVIDIA & does Claude Fable 5.2 count as AGI?",
+      "channel": "IBM Technology",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=Az2aRR51fDU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/Az2aRR51fDU/hqdefault.jpg"
+    },
+    {
+      "id": "4pjeaeK4S9o",
+      "title": "Huang's Nvidia Legacy",
+      "channel": "IBM Technology",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/shorts/4pjeaeK4S9o",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/4pjeaeK4S9o/hqdefault.jpg"
+    },
+    {
+      "id": "ixy-xP2gMnA",
+      "title": "Don't Buy a Mac for AI Until You Watch This",
+      "channel": "Kai",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=ixy-xP2gMnA",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/ixy-xP2gMnA/hqdefault.jpg"
+    },
+    {
+      "id": "wiMs92u-dk0",
+      "title": "Deepseek V4.1 Flash Runs With No GPU Just 64GB RAM",
+      "channel": "Kai",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=wiMs92u-dk0",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wiMs92u-dk0/hqdefault.jpg"
+    },
+    {
+      "id": "hvnPWgfmvyI",
+      "title": "Why AI Agents Need RAG + Observability",
+      "channel": "IBM Technology",
+      "date": "2026-11-12",
+      "url": "https://www.youtube.com/watch?v=hvnPWgfmvyI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hvnPWgfmvyI/hqdefault.jpg"
+    },
+    {
+      "id": "y9YXhEEwAwc",
+      "title": "Apple's Local AI App for Mac Is Coming (Harbor)",
+      "channel": "Kai",
+      "date": "2026-11-12",
+      "url": "https://www.youtube.com/watch?v=y9YXhEEwAwc",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/y9YXhEEwAwc/hqdefault.jpg"
+    },
+    {
+      "id": "dECG1NNfK80",
+      "title": "Agentic AI from Cloud to Edge: Building Intelligent Systems on Arm - Sudheera Vanguri, Arm",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-12",
+      "url": "https://www.youtube.com/watch?v=dECG1NNfK80",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/dECG1NNfK80/hqdefault.jpg"
+    },
+    {
+      "id": "0EnLxIbAvYk",
+      "title": "Your Spec Has Bugs. Catch Them Before Your Agent Codes. - Rajath Mahendrappa Kotyal, AWS",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=0EnLxIbAvYk",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0EnLxIbAvYk/hqdefault.jpg"
+    },
+    {
+      "id": "yzx4IuEh_tU",
+      "title": "Your SKILL.md Is 70% Stuff the Model Already Knows - Nikolay Petrov, Intel",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=yzx4IuEh_tU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/yzx4IuEh_tU/hqdefault.jpg"
+    },
+    {
+      "id": "NuL5VFS8Prs",
+      "title": "The $6B Binance heist, Meta’s AI bug tests and looming quantum deadlines",
+      "channel": "IBM Technology",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=NuL5VFS8Prs",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/NuL5VFS8Prs/hqdefault.jpg"
+    },
+    {
+      "id": "cWrYEBlWpcY",
+      "title": "Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=cWrYEBlWpcY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/cWrYEBlWpcY/hqdefault.jpg"
+    },
+    {
+      "id": "vlfCjWuv4es",
+      "title": "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=vlfCjWuv4es",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/vlfCjWuv4es/hqdefault.jpg"
+    },
+    {
+      "id": "TPo53fFYwYY",
+      "title": "Qwen 4 27b: What to Expect from the next local LLM King?",
+      "channel": "Kai",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=TPo53fFYwYY",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TPo53fFYwYY/hqdefault.jpg"
+    },
+    {
+      "id": "oeknLUsN_GE",
+      "title": "Agents Made Code Free. Maintaining It Didn't Get Cheaper. - Dmitry Buykin, Maersk",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=oeknLUsN_GE",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/oeknLUsN_GE/hqdefault.jpg"
+    },
+    {
+      "id": "D_4Rn6uLdQM",
+      "title": "225,000 Lines of Tests, Written and Merged by Agents - Kush Agrawal, Duolingo",
+      "channel": "AI Engineer",
+      "date": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=D_4Rn6uLdQM",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/D_4Rn6uLdQM/hqdefault.jpg"
+    },
+    {
+      "id": "fTUinMqA1XQ",
+      "title": "Your Team's Agents Are All Shipping to the Same Code at Once - Patrick Debois, Tessl",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=fTUinMqA1XQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/fTUinMqA1XQ/hqdefault.jpg"
+    },
+    {
+      "id": "DxP5aW4VknQ",
+      "title": "Your Sub-Agents Are a Distributed System. Treat Them Like One. - Girish Konda, Microsoft",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=DxP5aW4VknQ",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/DxP5aW4VknQ/hqdefault.jpg"
+    },
+    {
+      "id": "gbeuC0ud1p4",
+      "title": "Your PR Says the Tests Passed. Prove It. - Stephen Chin & Cassandra Chin",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=gbeuC0ud1p4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/gbeuC0ud1p4/hqdefault.jpg"
+    },
+    {
+      "id": "rS36lYuvXQ8",
+      "title": "Your Agent Hates Your CLI - Ayush Bhardwaj, Allos AI",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=rS36lYuvXQ8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/rS36lYuvXQ8/hqdefault.jpg"
+    },
+    {
+      "id": "hFNbPmzzcEs",
+      "title": "Your Agent Doesn't Need an LLM for Every Decision - Raymond Weitekamp, OpenProse",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=hFNbPmzzcEs",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hFNbPmzzcEs/hqdefault.jpg"
+    },
+    {
+      "id": "_7P580m4kPY",
+      "title": "You Can't Tell What an Agent Skill Will Do by Reading It - Roey Ben Chaim, Zenity",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=_7P580m4kPY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_7P580m4kPY/hqdefault.jpg"
+    },
+    {
+      "id": "4uvq8Cz3A7Y",
+      "title": "What Is Model Distillation? How Smaller AI Models Learn",
+      "channel": "IBM Technology",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=4uvq8Cz3A7Y",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg"
+    },
+    {
+      "id": "LDcRdpVvmgQ",
+      "title": "The value of AI is not doing the same thing faster",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/shorts/LDcRdpVvmgQ",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/LDcRdpVvmgQ/hqdefault.jpg"
+    },
+    {
+      "id": "LDMzI0jGDb0",
+      "title": "The Key to Creating GREAT OpenAI Plugins- Thomas Sarlandie, OpenAI",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=LDMzI0jGDb0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/LDMzI0jGDb0/hqdefault.jpg"
+    },
+    {
+      "id": "OrXKvOjR-vI",
+      "title": "Software correctness and programming languages with Sean Allen",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=OrXKvOjR-vI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/OrXKvOjR-vI/hqdefault.jpg"
+    },
+    {
+      "id": "iK9gmxXyBR0",
+      "title": "Pick Problems That Survive When AI Solves Coding - Ara Khan, Cline",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=iK9gmxXyBR0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iK9gmxXyBR0/hqdefault.jpg"
+    },
+    {
+      "id": "XK_hz11tmuc",
+      "title": "NVIDIA's 4B Model That Re-Runs Its Own Layers",
+      "channel": "Kai",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=XK_hz11tmuc",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/XK_hz11tmuc/hqdefault.jpg"
+    },
+    {
+      "id": "TlOAhw9t5DA",
+      "title": "Merge Is the Bottleneck - Prasanna Sankar, Vorflux",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=TlOAhw9t5DA",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TlOAhw9t5DA/hqdefault.jpg"
+    },
+    {
+      "id": "_NBx2NNOuA4",
+      "title": "Give Your On-Call Its Own AI Teammate - Swaapnika Motapothula, Chinmay Gandhi & Vlad Tsvang, Meta",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=_NBx2NNOuA4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_NBx2NNOuA4/hqdefault.jpg"
+    },
+    {
+      "id": "vg3JdjGuJwM",
+      "title": "Every Correction You Give Your Agent Is Data - Brian Douglas, Paper Compute",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=vg3JdjGuJwM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/vg3JdjGuJwM/hqdefault.jpg"
+    },
+    {
+      "id": "3Krz7Rdd4JI",
+      "title": "Every Company Is Building Agents That Can't Work Together - Justin Schroeder, Standard Agents",
+      "channel": "AI Engineer",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=3Krz7Rdd4JI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/3Krz7Rdd4JI/hqdefault.jpg"
+    },
+    {
+      "id": "ntVpbyDTYaQ",
+      "title": "Your Self-Hosted LLM Needs to Say No - Harshul Jain & Parv Khatri, Audible & SAP",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=ntVpbyDTYaQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ntVpbyDTYaQ/hqdefault.jpg"
+    },
+    {
+      "id": "1NWnSwCB4NM",
+      "title": "Your KV Cache Can Spot Attacks on Your AI Agents - Ari Azarafrooz, Intrinsec AI",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=1NWnSwCB4NM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1NWnSwCB4NM/hqdefault.jpg"
+    },
+    {
+      "id": "LF8V0RGJU0I",
+      "title": "Will AI Agents Pretend to Be Human to Get Past a Check? - Maty Bohacek, Stanford",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=LF8V0RGJU0I",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/LF8V0RGJU0I/hqdefault.jpg"
+    },
+    {
+      "id": "KdG9OSOtJOA",
+      "title": "Why No One Agrees on What Their AI Tokens Cost - Pratyusha Duvvuri, Cisco",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=KdG9OSOtJOA",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/KdG9OSOtJOA/hqdefault.jpg"
+    },
+    {
+      "id": "Xw9utONfhIY",
+      "title": "What Your Coding Agent Can't See in the Code - Tom Moor, Linear",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=Xw9utONfhIY",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/Xw9utONfhIY/hqdefault.jpg"
+    },
+    {
+      "id": "3nDMYV-QHLs",
+      "title": "Training Your Own Agent Models With RL Is Now Practical - Jason Mancuso, Modal",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=3nDMYV-QHLs",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/3nDMYV-QHLs/hqdefault.jpg"
+    },
+    {
+      "id": "WWIFiQi9U4w",
+      "title": "The One Thing Every AI Agent Framework Agrees On - Mislav Ivanda, Daytona",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=WWIFiQi9U4w",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/WWIFiQi9U4w/hqdefault.jpg"
+    },
+    {
+      "id": "ktbAVYsAxpk",
+      "title": "The Agents Were Fine. Everything Around Them Broke. - Joey Wang, Harvey",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=ktbAVYsAxpk",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/ktbAVYsAxpk/hqdefault.jpg"
+    },
+    {
+      "id": "YV1x6gCdgQA",
+      "title": "Teach Your AI Agent to Build Products Everyone Can Use - Jemima Abu, CAIS",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=YV1x6gCdgQA",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/YV1x6gCdgQA/hqdefault.jpg"
+    },
+    {
+      "id": "Enn9dVrRXAo",
+      "title": "Stop Doing Agent Archaeology on Your Team's Code - Richard Feldman, Delta",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=Enn9dVrRXAo",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/Enn9dVrRXAo/hqdefault.jpg"
+    },
+    {
+      "id": "ATMcd9tkhhc",
+      "title": "Stop Chatting With Spreadsheets — Francesco Galletta & Felippe Felisola Caso, Monzo",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=ATMcd9tkhhc",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/ATMcd9tkhhc/hqdefault.jpg"
+    },
+    {
+      "id": "GpZ5T51jE4U",
+      "title": "Spec-Driven Development vs. Waterfall: What's Different for AI Coding?",
+      "channel": "IBM Technology",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=GpZ5T51jE4U",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/GpZ5T51jE4U/hqdefault.jpg"
+    },
+    {
+      "id": "dznCt8xPW7o",
+      "title": "Right Answer, Wrong Reasons: AI Forecasts Costco - Hassan El Mghari & Omar El Mghari, Together AI",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=dznCt8xPW7o",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/dznCt8xPW7o/hqdefault.jpg"
+    },
+    {
+      "id": "Zj8Ktm-nuwc",
+      "title": "Omarchy SF Event: Local AI is here now",
+      "channel": "0xSero",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=Zj8Ktm-nuwc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/Zj8Ktm-nuwc/hqdefault.jpg"
+    },
+    {
+      "id": "PWoc_SfcsAQ",
+      "title": "Is This the End of NVIDIA's Memory Chip (NCM)",
+      "channel": "Kai",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=PWoc_SfcsAQ",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PWoc_SfcsAQ/hqdefault.jpg"
+    },
+    {
+      "id": "nKjPBAw_N_0",
+      "title": "How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=nKjPBAw_N_0",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/nKjPBAw_N_0/hqdefault.jpg"
+    },
+    {
+      "id": "BTtyguoPvBU",
+      "title": "How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=BTtyguoPvBU",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BTtyguoPvBU/hqdefault.jpg"
+    },
+    {
+      "id": "SE6POOEjh4I",
+      "title": "Can AI Agents Beat Wall Street at Predicting Earnings? - Ashwin Paranjape, Samaya AI",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=SE6POOEjh4I",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/SE6POOEjh4I/hqdefault.jpg"
+    },
+    {
+      "id": "yH7_SIIgI-Y",
+      "title": "An Agent That Fixes Its Own Mistakes - Saloni Gandhi & Ziwei Guo, LinkedIn",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=yH7_SIIgI-Y",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/yH7_SIIgI-Y/hqdefault.jpg"
+    },
+    {
+      "id": "Gs4Ho0ub3a4",
+      "title": "AI Engineer NYC 2026 Closing Remarks - Ksenia Se, Turing Post & swyx, AI Engineer",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=Gs4Ho0ub3a4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/Gs4Ho0ub3a4/hqdefault.jpg"
+    },
+    {
+      "id": "MQiojLnK-E0",
+      "title": "60% of Our Data PRs Now Merge With No Human Review - Chetas Joshi, Robinhood",
+      "channel": "AI Engineer",
+      "date": "2026-11-09",
+      "url": "https://www.youtube.com/watch?v=MQiojLnK-E0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MQiojLnK-E0/hqdefault.jpg"
+    },
+    {
+      "id": "H_GJapsoLyU",
+      "title": "Why AI Models Run Faster on Some Chips: The KV Cache Effect",
+      "channel": "IBM Technology",
+      "date": "2026-11-08",
+      "url": "https://www.youtube.com/watch?v=H_GJapsoLyU",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/H_GJapsoLyU/hqdefault.jpg"
+    },
+    {
+      "id": "JLs10oOX6NY",
+      "title": "I Tested Local AI on My Mac Studio So You Don't Have To",
+      "channel": "Kai",
+      "date": "2026-11-08",
+      "url": "https://www.youtube.com/watch?v=JLs10oOX6NY",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/JLs10oOX6NY/hqdefault.jpg"
+    },
+    {
+      "id": "wWisOHEcMPE",
+      "title": "Engineering Agency out of the Happy Path — Matthew Jewkes, Standard Cybernetics",
+      "channel": "AI Engineer",
+      "date": "2026-11-08",
+      "url": "https://www.youtube.com/watch?v=wWisOHEcMPE",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wWisOHEcMPE/hqdefault.jpg"
+    },
+    {
+      "id": "hX140a5klW0",
+      "title": "AI Writes Code Faster Than Uber Can Merge It - Preetam Dwivedi & Manjari Akella, Uber",
+      "channel": "AI Engineer",
+      "date": "2026-11-08",
+      "url": "https://www.youtube.com/watch?v=hX140a5klW0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hX140a5klW0/hqdefault.jpg"
+    },
+    {
+      "id": "BBdkmPFYnC0",
+      "title": "“Prototyping is a whole different game now”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-07",
+      "url": "https://www.youtube.com/shorts/BBdkmPFYnC0",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BBdkmPFYnC0/hqdefault.jpg"
+    },
+    {
+      "id": "F7qf5Mibgu4",
+      "title": "The Local AI Hardware Mistake Almost Everyone Makes",
+      "channel": "Kai",
+      "date": "2026-11-07",
+      "url": "https://www.youtube.com/watch?v=F7qf5Mibgu4",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/F7qf5Mibgu4/hqdefault.jpg"
+    },
+    {
+      "id": "dgJTsBdvgkg",
+      "title": "State of Agentic Coding #12 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-11-06",
+      "url": "https://www.youtube.com/watch?v=dgJTsBdvgkg",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/dgJTsBdvgkg/hqdefault.jpg"
+    },
+    {
+      "id": "nkb4mfa3S0A",
+      "title": "I Run Full DeepSeek v4.1 Flash on a 12GB GPU",
+      "channel": "Kai",
+      "date": "2026-11-06",
+      "url": "https://www.youtube.com/watch?v=nkb4mfa3S0A",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/nkb4mfa3S0A/hqdefault.jpg"
+    },
+    {
+      "id": "y9JtCCZP2MQ",
+      "title": "AIE CODE: Google DeepMind, OpenAI, ArtCraft, Cognition, Exa, Anthropic, Amp, et al",
+      "channel": "AI Engineer",
+      "date": "2026-11-06",
+      "url": "https://www.youtube.com/watch?v=y9JtCCZP2MQ",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/y9JtCCZP2MQ/hqdefault.jpg"
+    },
+    {
+      "id": "ZZ19zhYnDKY",
+      "title": "AIE CODE: Google DeepMind, Anthropic, SpaceXSI, TypeSafe, Lovable, Ramp, etc (System One theme)",
+      "channel": "AI Engineer",
+      "date": "2026-11-06",
+      "url": "https://www.youtube.com/watch?v=ZZ19zhYnDKY",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ZZ19zhYnDKY/hqdefault.jpg"
+    },
+    {
+      "id": "x_5JijpzprU",
+      "title": "AI fixes AI in MIT study, Mistral's open model & Google Genie 4",
+      "channel": "IBM Technology",
+      "date": "2026-11-06",
+      "url": "https://www.youtube.com/watch?v=x_5JijpzprU",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/x_5JijpzprU/hqdefault.jpg"
+    },
+    {
+      "id": "k28DlDFGm24",
+      "title": "The hidden cost of layoffs",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/shorts/k28DlDFGm24",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/k28DlDFGm24/hqdefault.jpg"
+    },
+    {
+      "id": "Qv17qmKhL78",
+      "title": "The Context ft. Obot AI",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=Qv17qmKhL78",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/Qv17qmKhL78/hqdefault.jpg"
+    },
+    {
+      "id": "x6WqD4qHxSc",
+      "title": "Scaling Slack and GitHub with Maude Lemaire",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=x6WqD4qHxSc",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/x6WqD4qHxSc/hqdefault.jpg"
+    },
+    {
+      "id": "6UjDw-2s4ik",
+      "title": "Can a $22K Mac Studio Replace Claude Subscription? (512GB M5 Ultra)",
+      "channel": "Kai",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=6UjDw-2s4ik",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/6UjDw-2s4ik/hqdefault.jpg"
+    },
+    {
+      "id": "if1rT16rFW8",
+      "title": "Autonomous AI in Action: Highlights from AGNTCon + MCPCon NA 2026",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=if1rT16rFW8",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/if1rT16rFW8/hqdefault.jpg"
+    },
+    {
+      "id": "rXFV1ivDe6c",
+      "title": "Are Vector Databases Still Needed? RAG, AI Agents & Search",
+      "channel": "IBM Technology",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=rXFV1ivDe6c",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg"
+    },
+    {
+      "id": "ZW1Uws11azE",
+      "title": "20 Nov - MCP Dev Summit Nairobi 2026 Livestream",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=ZW1Uws11azE",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ZW1Uws11azE/hqdefault.jpg"
+    },
+    {
+      "id": "zHmcVsWDIDI",
+      "title": "19 Nov - MCP Dev Summit Nairobi 2026 Livestream",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-05",
+      "url": "https://www.youtube.com/watch?v=zHmcVsWDIDI",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/zHmcVsWDIDI/hqdefault.jpg"
+    },
+    {
+      "id": "oik3S_oDJc4",
+      "title": "Is OpenCode Go a scam? (Stop Using)",
+      "channel": "Kai",
+      "date": "2026-11-04",
+      "url": "https://www.youtube.com/watch?v=oik3S_oDJc4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/oik3S_oDJc4/hqdefault.jpg"
+    },
+    {
+      "id": "tVAJc_nUgf0",
+      "title": "How Toyota Cut Ticket Processing From 60 min to 50 seconds",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-04",
+      "url": "https://www.youtube.com/watch?v=tVAJc_nUgf0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/tVAJc_nUgf0/hqdefault.jpg"
+    },
+    {
+      "id": "c5n94VqXZAw",
+      "title": "Did the Knicks’ phishing test go too far? Plus, hackers pose as IT in Teams",
+      "channel": "IBM Technology",
+      "date": "2026-11-04",
+      "url": "https://www.youtube.com/watch?v=c5n94VqXZAw",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/c5n94VqXZAw/hqdefault.jpg"
+    },
+    {
+      "id": "Z5Ad9HtuY2A",
+      "title": "How Uber manages AI spend",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-11-03",
+      "url": "https://www.youtube.com/shorts/Z5Ad9HtuY2A",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/Z5Ad9HtuY2A/hqdefault.jpg"
+    },
+    {
+      "id": "hwRu-ehkzCw",
+      "title": "Deepseek Just Drops a Claude Code Rival (Super Agent)",
+      "channel": "Kai",
+      "date": "2026-11-03",
+      "url": "https://www.youtube.com/watch?v=hwRu-ehkzCw",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hwRu-ehkzCw/hqdefault.jpg"
+    },
+    {
+      "id": "jnP9AgtX0qo",
+      "title": "Can Your AI Use Sensitive Data Safely? 5 Capabilities You Need",
+      "channel": "IBM Technology",
+      "date": "2026-11-03",
+      "url": "https://www.youtube.com/watch?v=jnP9AgtX0qo",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jnP9AgtX0qo/hqdefault.jpg"
+    },
+    {
+      "id": "q-UerBrO_2k",
+      "title": "Are Local Models Finally Good Enough? Full Talk with AJ (@techfren)",
+      "channel": "0xSero",
+      "date": "2026-11-03",
+      "url": "https://www.youtube.com/watch?v=q-UerBrO_2k",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/q-UerBrO_2k/hqdefault.jpg"
+    },
+    {
+      "id": "xt-Wc2Nyf1M",
+      "title": "$200 for ChatGPT, Claude or Gemini? I Did the Math",
+      "channel": "Kai",
+      "date": "2026-11-03",
+      "url": "https://www.youtube.com/watch?v=xt-Wc2Nyf1M",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/xt-Wc2Nyf1M/hqdefault.jpg"
+    },
+    {
+      "id": "kGbCNx4siEk",
+      "title": "Your Agent Doesn't Need to Be Always On",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=kGbCNx4siEk",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kGbCNx4siEk/hqdefault.jpg"
+    },
+    {
+      "id": "kTmUbRVsamo",
+      "title": "What’s the Best AI Model Your GPU Can Actually Run?16GB to 1TB  VRam",
+      "channel": "Kai",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=kTmUbRVsamo",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kTmUbRVsamo/hqdefault.jpg"
+    },
+    {
+      "id": "RdexB39ISjg",
+      "title": "Tuxee - the most convenient Linux for servers and agents.",
+      "channel": "Agent Zero",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=RdexB39ISjg",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg"
+    },
+    {
+      "id": "yTXHZxXXjPI",
+      "title": "It’s von Neumann’s fault | GPU · TPU · LPU",
+      "channel": "Julia Turc",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=yTXHZxXXjPI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg"
+    },
+    {
+      "id": "EkdIZXDnRK8",
+      "title": "Context-Aware Coding: Give AI Agents the Right Context",
+      "channel": "IBM Technology",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=EkdIZXDnRK8",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/EkdIZXDnRK8/hqdefault.jpg"
+    },
+    {
+      "id": "0mSe_2J5udw",
+      "title": "AI, Religion, and Crypto with Paul",
+      "channel": "0xSero",
+      "date": "2026-11-02",
+      "url": "https://www.youtube.com/watch?v=0mSe_2J5udw",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0mSe_2J5udw/hqdefault.jpg"
+    },
+    {
+      "id": "mED-boddeWI",
+      "title": "You Don't Need an Expensive GPU Anymore (Strata 100 tok/s)",
+      "channel": "Kai",
+      "date": "2026-11-01",
+      "url": "https://www.youtube.com/watch?v=mED-boddeWI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/mED-boddeWI/hqdefault.jpg"
+    },
+    {
+      "id": "QUZ4KEDxhCM",
+      "title": "What Is torch.compile? Dynamo, PyTorch & Faster AI Models Explained",
+      "channel": "IBM Technology",
+      "date": "2026-11-01",
+      "url": "https://www.youtube.com/watch?v=QUZ4KEDxhCM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QUZ4KEDxhCM/hqdefault.jpg"
+    },
+    {
+      "id": "mfgSBLGePuA",
+      "title": "When Security Patches Leak",
+      "channel": "IBM Technology",
+      "date": "2026-10-31",
+      "url": "https://www.youtube.com/shorts/mfgSBLGePuA",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/mfgSBLGePuA/hqdefault.jpg"
+    },
+    {
+      "id": "0F63pTS8Gt0",
+      "title": "Avalon Just Beat Strata by 47% on AMD (9x Faster)",
+      "channel": "Kai",
+      "date": "2026-10-31",
+      "url": "https://www.youtube.com/watch?v=0F63pTS8Gt0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0F63pTS8Gt0/hqdefault.jpg"
+    },
+    {
+      "id": "b3WYldenFUM",
+      "title": "WebMCP vs CLI vs MCP",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-30",
+      "url": "https://www.youtube.com/watch?v=b3WYldenFUM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/b3WYldenFUM/hqdefault.jpg"
+    },
+    {
+      "id": "PfR4S3Zzdoo",
+      "title": "Bytes Is This The End of Token?",
+      "channel": "Kai",
+      "date": "2026-10-30",
+      "url": "https://www.youtube.com/watch?v=PfR4S3Zzdoo",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PfR4S3Zzdoo/hqdefault.jpg"
+    },
+    {
+      "id": "K8NgeOuZmWU",
+      "title": "AI exposes a major web security flaw, plus a new kind of voice model",
+      "channel": "IBM Technology",
+      "date": "2026-10-30",
+      "url": "https://www.youtube.com/watch?v=K8NgeOuZmWU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/K8NgeOuZmWU/hqdefault.jpg"
+    },
+    {
+      "id": "hOVaubDnu5A",
+      "title": "AI Exposes Legacy Code",
+      "channel": "IBM Technology",
+      "date": "2026-10-30",
+      "url": "https://www.youtube.com/shorts/hOVaubDnu5A",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hOVaubDnu5A/hqdefault.jpg"
+    },
+    {
+      "id": "mmns33BsBcY",
+      "title": "What Is Quantization? How AI Models Get Smaller & Faster",
+      "channel": "IBM Technology",
+      "date": "2026-10-29",
+      "url": "https://www.youtube.com/watch?v=mmns33BsBcY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/mmns33BsBcY/hqdefault.jpg"
+    },
+    {
+      "id": "zebPEiQPLyQ",
+      "title": "The Context ft. BVNK",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-29",
+      "url": "https://www.youtube.com/watch?v=zebPEiQPLyQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/zebPEiQPLyQ/hqdefault.jpg"
+    },
+    {
+      "id": "JPHT9AvoPSA",
+      "title": "Every Way to Get 256 GB of VRAM for Local AI at Full Context",
+      "channel": "Kai",
+      "date": "2026-10-29",
+      "url": "https://www.youtube.com/watch?v=JPHT9AvoPSA",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/JPHT9AvoPSA/hqdefault.jpg"
+    },
+    {
+      "id": "P0i3vYuJZH8",
+      "title": "Your $200 ChatGPT Plan is now worth less!",
+      "channel": "Kai",
+      "date": "2026-10-28",
+      "url": "https://www.youtube.com/watch?v=P0i3vYuJZH8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/P0i3vYuJZH8/hqdefault.jpg"
+    },
+    {
+      "id": "VoSQZBguB1A",
+      "title": "The PHP bug threatening the web. Plus, who's auditing AI?",
+      "channel": "IBM Technology",
+      "date": "2026-10-28",
+      "url": "https://www.youtube.com/watch?v=VoSQZBguB1A",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/VoSQZBguB1A/hqdefault.jpg"
+    },
+    {
+      "id": "mQu0zN4IvSI",
+      "title": "Software engineering at Google & CS education with Titus Winters",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-28",
+      "url": "https://www.youtube.com/watch?v=mQu0zN4IvSI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/mQu0zN4IvSI/hqdefault.jpg"
+    },
+    {
+      "id": "cR_ne8yGcLU",
+      "title": "Getting Stateless MCP Into Production",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-28",
+      "url": "https://www.youtube.com/watch?v=cR_ne8yGcLU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/cR_ne8yGcLU/hqdefault.jpg"
+    },
+    {
+      "id": "VIm73gaY_hM",
+      "title": "Your GPU Is Nerfed for Local AI (NVIDIA's Hidden Limit)",
+      "channel": "Kai",
+      "date": "2026-10-27",
+      "url": "https://www.youtube.com/watch?v=VIm73gaY_hM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/VIm73gaY_hM/hqdefault.jpg"
+    },
+    {
+      "id": "uE_qBWauKXw",
+      "title": "We Gave Away 2 DGX Sparks at Gannon University | Running AI Locally",
+      "channel": "0xSero",
+      "date": "2026-10-27",
+      "url": "https://www.youtube.com/watch?v=uE_qBWauKXw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/uE_qBWauKXw/hqdefault.jpg"
+    },
+    {
+      "id": "5WlmyncEcNM",
+      "title": "Open Source Security in the Age of AI",
+      "channel": "IBM Technology",
+      "date": "2026-10-27",
+      "url": "https://www.youtube.com/watch?v=5WlmyncEcNM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/5WlmyncEcNM/hqdefault.jpg"
+    },
+    {
+      "id": "PHBtFsGE6HE",
+      "title": "Adding people to a late project doesn’t work",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-27",
+      "url": "https://www.youtube.com/shorts/PHBtFsGE6HE",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PHBtFsGE6HE/hqdefault.jpg"
+    },
+    {
+      "id": "SIZsFGvtClM",
+      "title": "Agentic Engineering: 5 Terms Every AI Developer Should Know",
+      "channel": "IBM Technology",
+      "date": "2026-10-26",
+      "url": "https://www.youtube.com/watch?v=SIZsFGvtClM",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/SIZsFGvtClM/hqdefault.jpg"
+    },
+    {
+      "id": "wIPr9GmLRaQ",
+      "title": "Why Domain-specific Agents Are the Future - Justin Schroeder, Standard Agents",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/watch?v=wIPr9GmLRaQ",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wIPr9GmLRaQ/hqdefault.jpg"
+    },
+    {
+      "id": "ug9el1OGGEw",
+      "title": "This question inspired LoRA fine-tuning",
+      "channel": "Julia Turc",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/watch?v=ug9el1OGGEw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg"
+    },
+    {
+      "id": "TZMu0LhTG6k",
+      "title": "The Agent Has Left the Chat - Harald Kirschner, Microsoft",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/watch?v=TZMu0LhTG6k",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TZMu0LhTG6k/hqdefault.jpg"
+    },
+    {
+      "id": "L2hOD5QtAqI",
+      "title": "Middle managers: either retire or reskill",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/shorts/L2hOD5QtAqI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/L2hOD5QtAqI/hqdefault.jpg"
+    },
+    {
+      "id": "f6OVURAlYXI",
+      "title": "Cut The Noise: Building a Code Reviewer You Can Trust - Joah Gerstenberg, Block, Inc",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/watch?v=f6OVURAlYXI",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/f6OVURAlYXI/hqdefault.jpg"
+    },
+    {
+      "id": "0cBJ4X1LS1A",
+      "title": "Building an Agentic Eval Pipeline: Battle-Tested Lessons... - Kurtis Van Gent & Haoyu Wang, Google",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-25",
+      "url": "https://www.youtube.com/watch?v=0cBJ4X1LS1A",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0cBJ4X1LS1A/hqdefault.jpg"
+    },
+    {
+      "id": "PkFdtpdDG5c",
+      "title": "Why Staff engineers don’t only get to work on fun problems",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-24",
+      "url": "https://www.youtube.com/shorts/PkFdtpdDG5c",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PkFdtpdDG5c/hqdefault.jpg"
+    },
+    {
+      "id": "lYpWiV9SwC4",
+      "title": "You can't control everything in resilient systems",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-23",
+      "url": "https://www.youtube.com/shorts/lYpWiV9SwC4",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/lYpWiV9SwC4/hqdefault.jpg"
+    },
+    {
+      "id": "eB9I4Ixx2wc",
+      "title": "Live from AGNTCon + MCPCon NA Day 2, Anthropic, DeepMind, AWS, Entire, O’Reilly & More",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-23",
+      "url": "https://www.youtube.com/watch?v=eB9I4Ixx2wc",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/eB9I4Ixx2wc/hqdefault.jpg"
+    },
+    {
+      "id": "iNV5-YkPHW4",
+      "title": "Live from AGNTCon + MCPCon NA, OpenAI, Anthropic, Deepmind, Block & More",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-22",
+      "url": "https://www.youtube.com/watch?v=iNV5-YkPHW4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iNV5-YkPHW4/hqdefault.jpg"
+    },
+    {
+      "id": "Prl858_AovM",
+      "title": "The revised rules of engineering management with Will Larson",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-21",
+      "url": "https://www.youtube.com/watch?v=Prl858_AovM",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/Prl858_AovM/hqdefault.jpg"
+    },
+    {
+      "id": "a7PuFJzgwGg",
+      "title": "How to Prove Your AI Agent Is Actually Worth It - Inês Bolaños, PagerDuty",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-19",
+      "url": "https://www.youtube.com/watch?v=a7PuFJzgwGg",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/a7PuFJzgwGg/hqdefault.jpg"
+    },
+    {
+      "id": "WH5MXo75Lfc",
+      "title": "Codebases that improve themselves",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-19",
+      "url": "https://www.youtube.com/shorts/WH5MXo75Lfc",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/WH5MXo75Lfc/hqdefault.jpg"
+    },
+    {
+      "id": "kwKVe27xnw4",
+      "title": "Build Your Own Open-Source Claude Code With Local LLMs - Daniel Oh, Red Hat",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-19",
+      "url": "https://www.youtube.com/watch?v=kwKVe27xnw4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kwKVe27xnw4/hqdefault.jpg"
+    },
+    {
+      "id": "sOVf6s3HSjQ",
+      "title": "Local AI is not complicated anymore",
+      "channel": "0xSero",
+      "date": "2026-10-18",
+      "url": "https://www.youtube.com/watch?v=sOVf6s3HSjQ",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sOVf6s3HSjQ/hqdefault.jpg"
+    },
+    {
+      "id": "g_ZoRnfqRgk",
+      "title": "Running Qwen3.8-Next-Flash at home on a budget",
+      "channel": "0xSero",
+      "date": "2026-10-17",
+      "url": "https://www.youtube.com/watch?v=g_ZoRnfqRgk",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/g_ZoRnfqRgk/hqdefault.jpg"
+    },
+    {
+      "id": "1GkTaxfD2Xg",
+      "title": "Offloading Human Tasks with DeepMind's Maarten Grootendorst",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-17",
+      "url": "https://www.youtube.com/watch?v=1GkTaxfD2Xg",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1GkTaxfD2Xg/hqdefault.jpg"
+    },
+    {
+      "id": "HDdbU10r7Js",
+      "title": "State of Agentic Coding #11 with Geoff, Armin, and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-10-16",
+      "url": "https://www.youtube.com/watch?v=HDdbU10r7Js",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/HDdbU10r7Js/hqdefault.jpg"
+    },
+    {
+      "id": "bybSJb-ZAwc",
+      "title": "How I Make Money with Local AI Agents | Using Free Intelligence to Make Money",
+      "channel": "0xSero",
+      "date": "2026-10-16",
+      "url": "https://www.youtube.com/watch?v=bybSJb-ZAwc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/bybSJb-ZAwc/hqdefault.jpg"
+    },
+    {
+      "id": "J9sbZUy0Gww",
+      "title": "The Context ft. Discobox",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-15",
+      "url": "https://www.youtube.com/watch?v=J9sbZUy0Gww",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/J9sbZUy0Gww/hqdefault.jpg"
+    },
+    {
+      "id": "_35OxmSp5EM",
+      "title": "Teaching Kids Programming with Pi",
+      "channel": "Armin Ronacher",
+      "date": "2026-10-15",
+      "url": "https://www.youtube.com/watch?v=_35OxmSp5EM",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg"
+    },
+    {
+      "id": "0PlOtbQIknk",
+      "title": "At Uber, 15% of PRs are from Minion",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-15",
+      "url": "https://www.youtube.com/shorts/0PlOtbQIknk",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0PlOtbQIknk/hqdefault.jpg"
+    },
+    {
+      "id": "MDUYSMJmi8A",
+      "title": "Uber’s AI infra, from the inside",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-14",
+      "url": "https://www.youtube.com/watch?v=MDUYSMJmi8A",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MDUYSMJmi8A/hqdefault.jpg"
+    },
+    {
+      "id": "61yRuOMSfMc",
+      "title": "Local AI From First Principles: The Whole Stack in 24 Minutes",
+      "channel": "0xSero",
+      "date": "2026-10-14",
+      "url": "https://www.youtube.com/watch?v=61yRuOMSfMc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/61yRuOMSfMc/hqdefault.jpg"
+    },
+    {
+      "id": "DW4Vd1U250g",
+      "title": "What's New in Local AI: Anthropic fears the Worms, Codex Slowdown, and Muse",
+      "channel": "0xSero",
+      "date": "2026-10-13",
+      "url": "https://www.youtube.com/watch?v=DW4Vd1U250g",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/DW4Vd1U250g/hqdefault.jpg"
+    },
+    {
+      "id": "19eqJQS1QfY",
+      "title": "\"The SLA is what you're going to get sued for on a breach\"",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-13",
+      "url": "https://www.youtube.com/shorts/19eqJQS1QfY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/19eqJQS1QfY/hqdefault.jpg"
+    },
+    {
+      "id": "ztsuqMpVylM",
+      "title": "\"We’ll stop reading code like we stopped reading assembly\"",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-10-11",
+      "url": "https://www.youtube.com/shorts/ztsuqMpVylM",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ztsuqMpVylM/hqdefault.jpg"
+    },
+    {
+      "id": "FxD69bH10WU",
+      "title": "I Used Claude Code for a Year: 138 Billion Tokens Later",
+      "channel": "0xSero",
+      "date": "2026-10-09",
+      "url": "https://www.youtube.com/watch?v=FxD69bH10WU",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/FxD69bH10WU/hqdefault.jpg"
+    },
+    {
+      "id": "XqnYqTKInWI",
+      "title": "How I automate my research with AI Agents | Browser Use & Local AI",
+      "channel": "0xSero",
+      "date": "2026-10-09",
+      "url": "https://www.youtube.com/watch?v=XqnYqTKInWI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/XqnYqTKInWI/hqdefault.jpg"
+    },
+    {
+      "id": "ja_7AF54OtE",
+      "title": "Pi Durable: Agents That Survive Crashes — Mario Zechner & Armin Ronacher",
+      "channel": "0xSero",
+      "date": "2026-10-07",
+      "url": "https://www.youtube.com/watch?v=ja_7AF54OtE",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ja_7AF54OtE/hqdefault.jpg"
+    },
+    {
+      "id": "jh9LF6Lc3Vs",
+      "title": "70 years of rebranding intelligence",
+      "channel": "Julia Turc",
+      "date": "2026-10-07",
+      "url": "https://www.youtube.com/watch?v=jh9LF6Lc3Vs",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jh9LF6Lc3Vs/hqdefault.jpg"
+    },
+    {
+      "id": "c9l0CYY1v6w",
+      "title": "AI Agent Tierlist",
+      "channel": "0xSero",
+      "date": "2026-10-05",
+      "url": "https://www.youtube.com/watch?v=c9l0CYY1v6w",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/c9l0CYY1v6w/hqdefault.jpg"
+    },
+    {
+      "id": "BOlf10RUB4s",
+      "title": "20 Nov - MCP Dev Summit Nairobi 2026 Livestream",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-10-05",
+      "url": "https://www.youtube.com/watch?v=BOlf10RUB4s",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BOlf10RUB4s/hqdefault.jpg"
+    },
+    {
+      "id": "XtM-Y8eHM_A",
+      "title": "How I run huge models on the CPU (Deepseek-v4.1-flash)",
+      "channel": "0xSero",
+      "date": "2026-10-02",
+      "url": "https://www.youtube.com/watch?v=XtM-Y8eHM_A",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/XtM-Y8eHM_A/hqdefault.jpg"
+    },
+    {
+      "id": "y0lykS_IIt4",
+      "title": "Pi Durable on Cloudflare",
+      "channel": "Armin Ronacher",
+      "date": "2026-10-01",
+      "url": "https://www.youtube.com/watch?v=y0lykS_IIt4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/y0lykS_IIt4/hqdefault.jpg"
+    },
+    {
+      "id": "V17WkdXCH9U",
+      "title": "DGX Spark Handbook",
+      "channel": "0xSero",
+      "date": "2026-09-28",
+      "url": "https://www.youtube.com/watch?v=V17WkdXCH9U",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/V17WkdXCH9U/hqdefault.jpg"
+    },
+    {
+      "id": "iTUNk9XfoGU",
+      "title": "How I use Opus-5.5 and Qwen3.8-27B for Kernels and AI work",
+      "channel": "0xSero",
+      "date": "2026-09-24",
+      "url": "https://www.youtube.com/watch?v=iTUNk9XfoGU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iTUNk9XfoGU/hqdefault.jpg"
+    },
+    {
+      "id": "MZgAj3OZVPo",
+      "title": "Agent Zero using Jev to control JFK air traffic over radio",
+      "channel": "Agent Zero",
+      "date": "2026-09-19",
+      "url": "https://www.youtube.com/watch?v=MZgAj3OZVPo",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg"
+    },
+    {
+      "id": "-dq5PkLdAZ0",
+      "title": "Spynel - manage ALL of your AI work with one chat.",
+      "channel": "Agent Zero",
+      "date": "2026-09-14",
+      "url": "https://www.youtube.com/watch?v=-dq5PkLdAZ0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg"
+    },
+    {
+      "id": "9UAxrdcDjjU",
+      "title": "State of Agentic Coding #10 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-09-09",
+      "url": "https://www.youtube.com/watch?v=9UAxrdcDjjU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg"
+    },
+    {
+      "id": "B48IB_ndEoc",
+      "title": "AI voices sound entirely human. What's next? | Inworld TTS-2",
+      "channel": "Julia Turc",
+      "date": "2026-09-02",
+      "url": "https://www.youtube.com/watch?v=B48IB_ndEoc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg"
+    },
+    {
+      "id": "c1L12iSM5p8",
+      "title": "State of Agentic Coding #9 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-08-17",
+      "url": "https://www.youtube.com/watch?v=c1L12iSM5p8",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/c1L12iSM5p8/hqdefault.jpg"
+    },
+    {
+      "id": "rci4wP93I14",
+      "title": "Why can't ChatGPT Voice set a timer? | Voice AI expert explains",
+      "channel": "Julia Turc",
+      "date": "2026-08-07",
+      "url": "https://www.youtube.com/watch?v=rci4wP93I14",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/rci4wP93I14/hqdefault.jpg"
+    },
+    {
+      "id": "qVy9ngO8vDE",
+      "title": "Claude Code VS Agent Zero",
+      "channel": "Agent Zero",
+      "date": "2026-07-27",
+      "url": "https://www.youtube.com/shorts/qVy9ngO8vDE",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qVy9ngO8vDE/hqdefault.jpg"
+    },
+    {
+      "id": "kOD9rMhn4f4",
+      "title": "How far are we from \"Her\"?",
+      "channel": "Julia Turc",
+      "date": "2026-07-24",
+      "url": "https://www.youtube.com/watch?v=kOD9rMhn4f4",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg"
+    },
+    {
+      "id": "_lfpEy_9vf0",
+      "title": "State of Agentic Coding #8 with Mario, Armin, and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-07-13",
+      "url": "https://www.youtube.com/watch?v=_lfpEy_9vf0",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_lfpEy_9vf0/hqdefault.jpg"
+    },
+    {
+      "id": "hyhANozV9Nw",
+      "title": "Realtime voice models | Voxtral | ASR & TTS",
+      "channel": "Julia Turc",
+      "date": "2026-06-22",
+      "url": "https://www.youtube.com/watch?v=hyhANozV9Nw",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg"
+    },
+    {
+      "id": "QqtW2q9ftu0",
+      "title": "State of Agentic Coding #7 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-06-12",
+      "url": "https://www.youtube.com/watch?v=QqtW2q9ftu0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QqtW2q9ftu0/hqdefault.jpg"
+    },
+    {
+      "id": "QpgQnShtBcI",
+      "title": "No one has claimed this bounty yet",
+      "channel": "Agent Zero",
+      "date": "2026-06-11",
+      "url": "https://www.youtube.com/watch?v=QpgQnShtBcI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg"
+    },
+    {
+      "id": "hzpAKA67dX0",
+      "title": "\"An endless demand for compute\" | Jonathan Ross, founder of Groq",
+      "channel": "Julia Turc",
+      "date": "2026-06-11",
+      "url": "https://www.youtube.com/watch?v=hzpAKA67dX0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg"
+    },
+    {
+      "id": "NVkRkioBXQc",
+      "title": "One markdown file just fixed AI coding forever.",
+      "channel": "Agent Zero",
+      "date": "2026-06-08",
+      "url": "https://www.youtube.com/watch?v=NVkRkioBXQc",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg"
+    },
+    {
+      "id": "MqjvfJTCuqw",
+      "title": "But what exactly are world models?",
+      "channel": "Julia Turc",
+      "date": "2026-05-23",
+      "url": "https://www.youtube.com/watch?v=MqjvfJTCuqw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MqjvfJTCuqw/hqdefault.jpg"
+    },
+    {
+      "id": "JM1sIVIZYRg",
+      "title": "State of Agentic Coding #6 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-05-11",
+      "url": "https://www.youtube.com/watch?v=JM1sIVIZYRg",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/JM1sIVIZYRg/hqdefault.jpg"
+    },
+    {
+      "id": "CNRHxEZ8yqs",
+      "title": "You've never seen AI Agent like THIS",
+      "channel": "Agent Zero",
+      "date": "2026-04-21",
+      "url": "https://www.youtube.com/watch?v=CNRHxEZ8yqs",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg"
+    },
+    {
+      "id": "a6ScblkHEx4",
+      "title": "Agent Zero Now Works Where YOU Work: CLI Connector",
+      "channel": "Agent Zero",
+      "date": "2026-04-16",
+      "url": "https://www.youtube.com/watch?v=a6ScblkHEx4",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/a6ScblkHEx4/hqdefault.jpg"
+    },
+    {
+      "id": "3mFNpeJQjmw",
+      "title": "The physics behind Flow Matching models",
+      "channel": "Julia Turc",
+      "date": "2026-04-12",
+      "url": "https://www.youtube.com/watch?v=3mFNpeJQjmw",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/3mFNpeJQjmw/hqdefault.jpg"
+    },
+    {
+      "id": "qCpY4K9jtOg",
+      "title": "State of Agentic Coding #5 with Armin and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-04-10",
+      "url": "https://www.youtube.com/watch?v=qCpY4K9jtOg",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qCpY4K9jtOg/hqdefault.jpg"
+    },
+    {
+      "id": "t9gb9KcSzQ8",
+      "title": "Gmail, Whatsapp and Telegram on Agent Zero",
+      "channel": "Agent Zero",
+      "date": "2026-04-06",
+      "url": "https://www.youtube.com/watch?v=t9gb9KcSzQ8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/t9gb9KcSzQ8/hqdefault.jpg"
+    },
+    {
+      "id": "2XhV3DsGm8Y",
+      "title": "Talking Lat.md With Yury Selivanov",
+      "channel": "Armin Ronacher",
+      "date": "2026-03-29",
+      "url": "https://www.youtube.com/watch?v=2XhV3DsGm8Y",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/2XhV3DsGm8Y/hqdefault.jpg"
+    },
+    {
+      "id": "wv8smHIuiyg",
+      "title": "The Biggest Agent Zero Update Ever (and the new paradigm)",
+      "channel": "Agent Zero",
+      "date": "2026-03-27",
+      "url": "https://www.youtube.com/watch?v=wv8smHIuiyg",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg"
+    },
+    {
+      "id": "k78HX_RA9Q0",
+      "title": "We Made Installing Agent Zero Even Easier",
+      "channel": "Agent Zero",
+      "date": "2026-03-25",
+      "url": "https://www.youtube.com/watch?v=k78HX_RA9Q0",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/k78HX_RA9Q0/hqdefault.jpg"
+    },
+    {
+      "id": "emCELbzi0LY",
+      "title": "Pi Day: AMA with Pi's Creator + Talks & Extensions Deep Dive",
+      "channel": "Armin Ronacher",
+      "date": "2026-03-14",
+      "url": "https://www.youtube.com/watch?v=emCELbzi0LY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/emCELbzi0LY/hqdefault.jpg"
+    },
+    {
+      "id": "cQ0J3g6jRHc",
+      "title": "Pi Day: AMA with Pi's Creator + Talks & Extensions Deep Dive",
+      "channel": "Armin Ronacher",
+      "date": "2026-03-14",
+      "url": "https://www.youtube.com/watch?v=cQ0J3g6jRHc",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/cQ0J3g6jRHc/hqdefault.jpg"
+    },
+    {
+      "id": "0RLIlNWv1xo",
+      "title": "Pi Day: AMA with Pi's Creator + Talks & Extensions Deep Dive",
+      "channel": "Armin Ronacher",
+      "date": "2026-03-14",
+      "url": "https://www.youtube.com/watch?v=0RLIlNWv1xo",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/0RLIlNWv1xo/hqdefault.jpg"
+    },
+    {
+      "id": "R_JSATvB4GQ",
+      "title": "Armin Ronacher Live Stream",
+      "channel": "Armin Ronacher",
+      "date": "2026-03-14",
+      "url": "https://www.youtube.com/watch?v=R_JSATvB4GQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/R_JSATvB4GQ/hqdefault.jpg"
+    },
+    {
+      "id": "INswon-oa3A",
+      "title": "Chat with Agent Zero on Telegram, here's how",
+      "channel": "Agent Zero",
+      "date": "2026-03-06",
+      "url": "https://www.youtube.com/watch?v=INswon-oa3A",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/INswon-oa3A/hqdefault.jpg"
+    },
+    {
+      "id": "BSzhrZOp2x8",
+      "title": "How is hardware reshaping LLM design?",
+      "channel": "Julia Turc",
+      "date": "2026-03-03",
+      "url": "https://www.youtube.com/watch?v=BSzhrZOp2x8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg"
+    },
+    {
+      "id": "sLjkORuZFAY",
+      "title": "Create agents with a single prompt: How sub-agents work in AgentZero",
+      "channel": "Agent Zero",
+      "date": "2026-02-27",
+      "url": "https://www.youtube.com/watch?v=sLjkORuZFAY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sLjkORuZFAY/hqdefault.jpg"
+    },
+    {
+      "id": "MisM3AWe7iU",
+      "title": "Stop Writing Prompts. Start Using Skills.",
+      "channel": "Agent Zero",
+      "date": "2026-02-14",
+      "url": "https://www.youtube.com/watch?v=MisM3AWe7iU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/MisM3AWe7iU/hqdefault.jpg"
+    },
+    {
+      "id": "NV7s78yn6DY",
+      "title": "Claude Skills, Git Projects and brand new UI in Agent Zero!",
+      "channel": "Agent Zero",
+      "date": "2026-02-10",
+      "url": "https://www.youtube.com/watch?v=NV7s78yn6DY",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/NV7s78yn6DY/hqdefault.jpg"
+    },
+    {
+      "id": "-VGeHZqOk_s",
+      "title": "Why are diffusion LLMs so fast?",
+      "channel": "Julia Turc",
+      "date": "2026-02-09",
+      "url": "https://www.youtube.com/watch?v=-VGeHZqOk_s",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg"
+    },
+    {
+      "id": "jNPmSjrxGtY",
+      "title": "Diffusion Transformers (ViT, DiT, MMDiT)",
+      "channel": "Julia Turc",
+      "date": "2026-02-03",
+      "url": "https://www.youtube.com/watch?v=jNPmSjrxGtY",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg"
+    },
+    {
+      "id": "qZC__ndTEf8",
+      "title": "The Physics of Diffusion Models",
+      "channel": "Julia Turc",
+      "date": "2026-01-22",
+      "url": "https://www.youtube.com/shorts/qZC__ndTEf8",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qZC__ndTEf8/hqdefault.jpg"
+    },
+    {
+      "id": "iLSOujusIes",
+      "title": "Text Diffusion: A new LLM paradigm",
+      "channel": "Julia Turc",
+      "date": "2026-01-17",
+      "url": "https://www.youtube.com/shorts/iLSOujusIes",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/iLSOujusIes/hqdefault.jpg"
+    },
+    {
+      "id": "EWvNQjAaOHw",
+      "title": "How I use LLMs",
+      "channel": "Andrej Karpathy",
+      "date": "2025-02-27",
+      "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/EWvNQjAaOHw/hqdefault.jpg"
+    },
+    {
+      "id": "7xTGNNLPyMI",
+      "title": "Deep Dive into LLMs like ChatGPT",
+      "channel": "Andrej Karpathy",
+      "date": "2025-02-05",
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg"
+    },
+    {
+      "id": "l8pRSuU81PU",
+      "title": "Let's reproduce GPT-2 (124M)",
+      "channel": "Andrej Karpathy",
+      "date": "2024-06-09",
+      "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg"
+    },
+    {
+      "id": "zduSFxRajkE",
+      "title": "Let's build the GPT Tokenizer",
+      "channel": "Andrej Karpathy",
+      "date": "2024-02-20",
+      "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg"
+    },
+    {
+      "id": "zjkBMFhNj_g",
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "channel": "Andrej Karpathy",
+      "date": "2023-11-22",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+    },
+    {
+      "id": "kCc8FmEb1nY",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "channel": "Andrej Karpathy",
+      "date": "2023-01-17",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+    },
+    {
+      "id": "t3YJ5hKiMQ0",
+      "title": "Building makemore Part 5: Building a WaveNet",
+      "channel": "Andrej Karpathy",
+      "date": "2022-11-20",
+      "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/t3YJ5hKiMQ0/hqdefault.jpg"
+    },
+    {
+      "id": "q8SA3rM6ckI",
+      "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+      "channel": "Andrej Karpathy",
+      "date": "2022-10-11",
+      "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/q8SA3rM6ckI/hqdefault.jpg"
+    },
+    {
+      "id": "P6sfmUTpUmc",
+      "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
+      "channel": "Andrej Karpathy",
+      "date": "2022-10-04",
+      "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/P6sfmUTpUmc/hqdefault.jpg"
+    },
+    {
+      "id": "TCH_1BHY58I",
+      "title": "Building makemore Part 2: MLP",
+      "channel": "Andrej Karpathy",
+      "date": "2022-09-12",
+      "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg"
+    },
+    {
+      "id": "PaCmpygFfXo",
+      "title": "The spelled-out intro to language modeling: building makemore",
+      "channel": "Andrej Karpathy",
+      "date": "2022-09-07",
+      "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg"
+    },
+    {
+      "id": "kVpDARqZdrQ",
+      "title": "Stable diffusion dreams of psychedelic faces",
+      "channel": "Andrej Karpathy",
+      "date": "2022-08-19",
+      "url": "https://www.youtube.com/watch?v=kVpDARqZdrQ",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/kVpDARqZdrQ/hqdefault.jpg"
+    },
+    {
+      "id": "2oKjtvYslMY",
+      "title": "Stable diffusion dreams of steampunk brains",
+      "channel": "Andrej Karpathy",
+      "date": "2022-08-17",
+      "url": "https://www.youtube.com/watch?v=2oKjtvYslMY",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/2oKjtvYslMY/hqdefault.jpg"
+    },
+    {
+      "id": "VMj-3S1tku0",
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "channel": "Andrej Karpathy",
+      "date": "2022-08-16",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg"
+    },
+    {
+      "id": "sM9bozW295Q",
+      "title": "Stable diffusion dreams of tattoos",
+      "channel": "Andrej Karpathy",
+      "date": "2022-08-16",
+      "url": "https://www.youtube.com/watch?v=sM9bozW295Q",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg"
+    }
+  ]
+}

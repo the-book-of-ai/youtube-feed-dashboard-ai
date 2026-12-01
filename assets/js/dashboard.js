@@ -6,6 +6,7 @@
   if (!dashboard) return;
 
   var indexData = null;
+  var searchData = null;
   var currentDate = null;
   var requestToken = 0;
 
@@ -283,6 +284,79 @@
     grid.append(list);
   }
 
+  function normalizeSearchText(value) {
+    return String(value || "")
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function renderSearchResults(query) {
+    var grid = document.getElementById("video-grid");
+    var summary = document.getElementById("day-summary");
+    var normalized = normalizeSearchText(query);
+    if (!normalized) {
+      summary.textContent = "";
+      if (currentDate) showDate(currentDate, false);
+      return;
+    }
+    var terms = normalized.split(" ");
+    var videos = ((searchData && searchData.videos) || []).filter(function (video) {
+      var haystack = normalizeSearchText(
+        video.title + " " + video.channel + " " + (video.description || "")
+      );
+      return terms.every(function (term) {
+        return haystack.indexOf(term) !== -1;
+      });
+    });
+    summary.textContent = videos.length
+      ? videos.length + (videos.length === 1 ? " search result." : " search results.")
+      : "No matching videos.";
+    grid.replaceChildren();
+    if (!videos.length) return;
+
+    var list = document.createElement("ul");
+    list.className = "video-grid";
+    videos.forEach(function (video) {
+      var watch = safeHttps(video.url, "video");
+      if (!watch && video.id) watch = "https://www.youtube.com/watch?v=" + encodeURIComponent(video.id);
+      var thumb = safeHttps(video.thumbnail, "image");
+      var item = document.createElement("li");
+      item.className = "video-card";
+      var link = document.createElement("a");
+      link.className = "video-card__link";
+      link.href = watch || "https://www.youtube.com/";
+      var frame = document.createElement("span");
+      frame.className = "video-card__thumb";
+      if (thumb) {
+        var img = document.createElement("img");
+        img.src = thumb;
+        img.alt = "";
+        img.loading = "lazy";
+        img.decoding = "async";
+        frame.append(img);
+      }
+      var body = document.createElement("span");
+      body.className = "video-card__body";
+      var title = document.createElement("h3");
+      title.className = "video-card__title";
+      title.textContent = video.title || "Untitled video";
+      var channel = document.createElement("p");
+      channel.className = "video-card__channel";
+      channel.textContent = video.channel || "Unknown channel";
+      var date = document.createElement("p");
+      date.className = "video-card__time";
+      date.textContent = video.date ? formatLong(video.date) : "";
+      body.append(title, channel, date);
+      link.append(frame, body);
+      item.append(link);
+      list.append(item);
+    });
+    grid.append(list);
+  }
+
   function renderChannels() {
     var channels = (indexData && indexData.channels) || [];
     var failed = channels.filter(function (channel) {
@@ -385,6 +459,23 @@
   }
 
   function bind() {
+    var searchForm = document.getElementById("dashboard-search");
+    var searchInput = document.getElementById("search-query");
+    var searchClear = document.getElementById("search-clear");
+    searchForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      renderSearchResults(searchInput.value);
+    });
+    searchInput.addEventListener("input", function () {
+      searchClear.hidden = !searchInput.value;
+      renderSearchResults(searchInput.value);
+    });
+    searchClear.addEventListener("click", function () {
+      searchInput.value = "";
+      searchClear.hidden = true;
+      renderSearchResults("");
+      searchInput.focus();
+    });
     document.getElementById("prev-day").addEventListener("click", function () {
       step(-1);
     });
@@ -424,6 +515,12 @@
         "warning"
       );
       return;
+    }
+    try {
+      var searchResponse = await fetch(dataUrl("search-index.json"), { cache: "no-cache" });
+      if (searchResponse.ok) searchData = await searchResponse.json();
+    } catch (error) {
+      searchData = null;
     }
     try {
       renderChannels();

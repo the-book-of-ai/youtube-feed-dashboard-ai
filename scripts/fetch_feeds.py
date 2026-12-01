@@ -449,6 +449,30 @@ def write_json(path: Path, payload: dict) -> bool:
     return True
 
 
+def build_search_index(merged: dict[str, list[dict]]) -> dict:
+    """Build the small title/channel search payload from stored feed data."""
+    records = {}
+    for date in sorted(merged, reverse=True):
+        for video in merged[date]:
+            video_id = str(video.get("id") or "").strip()
+            if not video_id:
+                continue
+            if video_id in records:
+                continue
+            record = {
+                "id": video_id,
+                "title": str(video.get("title") or "(untitled)"),
+                "channel": str(video.get("channel") or ""),
+                "date": date,
+                "url": str(video.get("url") or f"https://www.youtube.com/watch?v={video_id}"),
+                "description": "",
+                "thumbnail": str(video.get("thumbnail") or ""),
+            }
+            records[video_id] = record
+    videos = sorted(records.values(), key=lambda item: (item["date"], item["title"]), reverse=True)
+    return {"generated_at": "", "videos": videos}
+
+
 def _http_status(message: str) -> int | None:
     parts = message.split()
     if len(parts) < 2 or parts[0] != "HTTP":
@@ -683,6 +707,9 @@ def update_dashboard(
         "days": day_names,
     }
     write_json(data_dir / "index.json", index_payload)
+    search_index = build_search_index(merged)
+    search_index["generated_at"] = index_payload["generated_at"]
+    write_json(data_dir / "search-index.json", search_index)
     today_count = len(merged.get(today, []))
     errors = sum(1 for report in reports if report["status"] == "error")
     return {

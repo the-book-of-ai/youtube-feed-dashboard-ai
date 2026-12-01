@@ -70,6 +70,40 @@ KAI_FEED = b"""<?xml version="1.0" encoding="UTF-8"?>
 
 
 class ParseTests(unittest.TestCase):
+    def test_build_search_index_dedupes_and_normalizes_records(self):
+        merged = {
+            "2026-11-09": [
+                {
+                    "id": "video1",
+                    "title": "Agents and tools",
+                    "channel": "AI Engineer",
+                    "url": "https://www.youtube.com/watch?v=video1",
+                    "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+                },
+                {
+                    "id": "video1",
+                    "title": "Duplicate",
+                    "channel": "Wrong",
+                },
+            ],
+            "2026-11-10": [
+                {
+                    "id": "video2",
+                    "title": "Hardware for LLMs",
+                    "channel": "Julia Turc",
+                    "url": "",
+                }
+            ],
+        }
+        index = fetch_feeds.build_search_index(merged)
+        records = {record["id"]: record for record in index["videos"]}
+        self.assertEqual(set(records), {"video1", "video2"})
+        self.assertEqual(records["video1"]["title"], "Agents and tools")
+        self.assertEqual(records["video1"]["channel"], "AI Engineer")
+        self.assertEqual(records["video1"]["date"], "2026-11-09")
+        self.assertEqual(records["video2"]["url"], "https://www.youtube.com/watch?v=video2")
+        self.assertEqual(records["video2"]["description"], "")
+
     def test_real_section_lists_nine_channels_in_order(self):
         parsed = fetch_feeds.parse_channel_list(QMD_CHANNEL_LIST)
         self.assertTrue(parsed.section_found)
@@ -291,6 +325,9 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(fresh["videos"][0]["channel"], "Kai")
             index = json.loads((data / "index.json").read_text(encoding="utf-8"))
             self.assertEqual(index["timezone"], "America/Los_Angeles")
+            search_index = json.loads((data / "search-index.json").read_text(encoding="utf-8"))
+            search_ids = {record["id"] for record in search_index["videos"]}
+            self.assertIn("PWoc_SfcsAQ", search_ids)
             broken = [channel for channel in index["channels"] if channel["name"] == "Broken"][0]
             self.assertEqual(broken["status"], "error")
             self.assertIn("2026-10-01", index["days"])

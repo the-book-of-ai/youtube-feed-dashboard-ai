@@ -12,6 +12,16 @@ Entries use these categories, and versions are ordered newest to oldest:
 - `Security` in case of vulnerabilities.
 - `Deprecated` for soon-to-be removed features.
 
+## [0.3.0] - 2026-12-01
+
+### Added
+
+- A static Title search scope that searches stored video titles and channel names. The hourly workflow writes `assets/data/search-index.json` for browser-side search.
+
+### Changed
+
+- Moved the America/Los_Angeles timezone notice below the feed update timestamp.
+
 ## [0.2.2] - 2026-12-01
 
 ### Changed

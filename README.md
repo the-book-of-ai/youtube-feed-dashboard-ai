@@ -74,6 +74,8 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 
 `assets/data/days/YYYY-MM-DD.json` holds that day's videos: id, title, YouTube URL, channel name, channel id, UTC publish time, and thumbnail.
 
+`assets/data/search-index.json` holds the deduplicated stored-catalog records used by the dashboard's browser-side Title search: id, title, channel, date, YouTube URL, description, and thumbnail.
+
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE).
