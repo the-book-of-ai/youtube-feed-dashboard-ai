@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:46:47+00:00",
+  "generated_at": "2026-12-02T17:42:20+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,58 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "L7hEflQAQeg",
+      "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
+      "channel": "AI Engineer",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=L7hEflQAQeg",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/L7hEflQAQeg/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "wFj0jbgSJmU",
+      "title": "How Ramp builds with AI",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "3xAs2koqpbA",
+      "title": "Google Just Cracked Recursive Self Improvement (RSI)",
+      "channel": "Kai",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=3xAs2koqpbA",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "RftbME3RVM4",
+      "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+      "channel": "IBM Technology",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "z154n4aT5bw",
+      "title": "Agent Capability vs Permission",
+      "channel": "IBM Technology",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/z154n4aT5bw",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "yaqm5wg1XXs",
       "title": "Why Is the M1 Still So Good For Local AI?",

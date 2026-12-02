@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "z154n4aT5bw",
+      "title": "Agent Capability vs Permission",
+      "url": "https://www.youtube.com/shorts/z154n4aT5bw",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-02T17:00:13+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg"
+    },
+    {
+      "id": "wFj0jbgSJmU",
+      "title": "How Ramp builds with AI",
+      "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-02T16:54:43+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg"
+    },
+    {
+      "id": "3xAs2koqpbA",
+      "title": "Google Just Cracked Recursive Self Improvement (RSI)",
+      "url": "https://www.youtube.com/watch?v=3xAs2koqpbA",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-02T15:30:22+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg"
+    },
+    {
+      "id": "L7hEflQAQeg",
+      "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
+      "url": "https://www.youtube.com/watch?v=L7hEflQAQeg",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-02T14:00:24+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/L7hEflQAQeg/hqdefault.jpg"
+    },
+    {
+      "id": "RftbME3RVM4",
+      "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+      "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-02T09:30:39+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg"
+    }
+  ]
+}
