@@ -30,27 +30,19 @@ classes:
     </div>
   </div>
 
-  <ul class="dashboard-capabilities" aria-label="Ways to explore videos">
-    <li>
-      <strong>Browse by day</strong>
-      <span>Jump to a date in the feed.</span>
-    </li>
-    <li>
-      <strong>Search titles</strong>
-      <span>Find a title or channel.</span>
-    </li>
-    <li>
-      <strong>Filter by theme</strong>
-      <span>Discover videos by topic.</span>
-    </li>
-    <li>
-      <strong>Search with regex</strong>
-      <span>Match patterns in titles or transcripts.</span>
-    </li>
-  </ul>
-
   <form id="dashboard-search" class="dashboard-search" role="search">
-    <label for="search-query">Search dashboard</label>
+    <div class="dashboard-search__heading">
+      <label for="search-query">Search dashboard</label>
+      <details class="dashboard-search__help">
+        <summary><span aria-hidden="true">?</span> Search help</summary>
+        <ul>
+          <li><strong>Browse by day:</strong> Choose a stored day or use the day buttons.</li>
+          <li><strong>Search:</strong> Choose All, Titles, or Transcripts and enter keywords.</li>
+          <li><strong>Filter by theme:</strong> Select a topic to narrow results.</li>
+          <li><strong>Regex:</strong> Enable <code>.*</code> and try <code>/memory.*wall/i</code>.</li>
+        </ul>
+      </details>
+    </div>
     <div class="dashboard-search__controls">
       <div class="dashboard-search__scope" role="group" aria-label="Search scope">
         <button type="button" class="btn btn--primary" data-search-scope="all" aria-pressed="true">All</button>

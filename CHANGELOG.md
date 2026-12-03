@@ -16,6 +16,7 @@ Entries use these categories, and versions are ordered newest to oldest:
 
 ### Changed
 
+- Replaced the feature cards with a collapsible search help menu.
 - Moved the System, Light, and Dark appearance controls to the top-right of the page header.
 - Separated the All, Titles, and Transcripts search scopes from the regular-expression toggle, and kept themes as a filter.
 - Added loading skeletons and actionable empty states for day browsing and search.
