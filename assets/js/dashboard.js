@@ -5,6 +5,14 @@
   var dashboard = document.getElementById("dashboard");
   if (!dashboard) return;
 
+  var masthead = document.querySelector(".masthead");
+  var mastheadInner = masthead && masthead.querySelector(".masthead__inner-wrap");
+  var appearance = dashboard.querySelector(".dashboard-appearance");
+  if (mastheadInner && appearance) {
+    masthead.classList.add("masthead--dashboard");
+    mastheadInner.append(appearance);
+  }
+
   var indexData = null;
   var searchData = null;
   var pagefindApi = null;

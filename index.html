@@ -8,16 +8,14 @@ classes:
 ---
 
 <div id="dashboard" data-baseurl="{{ site.baseurl }}" data-timezone="America/Los_Angeles">
+  <div class="dashboard-appearance" role="group" aria-label="Appearance">
+    <button type="button" class="btn btn--light-outline" data-theme="system">System</button>
+    <button type="button" class="btn btn--light-outline" data-theme="light">Light</button>
+    <button type="button" class="btn btn--light-outline" data-theme="dark">Dark</button>
+  </div>
   <div class="dashboard-toolbar">
     <div class="dashboard-day">
-      <div class="dashboard-day-top">
-        <p id="day-kicker" class="dashboard-kicker">Today</p>
-        <div class="dashboard-appearance" role="group" aria-label="Appearance">
-          <button type="button" class="btn btn--light-outline" data-theme="system">System</button>
-          <button type="button" class="btn btn--light-outline" data-theme="light">Light</button>
-          <button type="button" class="btn btn--light-outline" data-theme="dark">Dark</button>
-        </div>
-      </div>
+      <p id="day-kicker" class="dashboard-kicker">Today</p>
       <div class="dashboard-nav-buttons" role="group" aria-label="Choose a day">
         <button type="button" class="btn btn--primary" id="prev-day">← Yesterday</button>
         <button type="button" class="btn btn--primary" id="today-day" disabled aria-current="date">Today</button>

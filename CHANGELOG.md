@@ -12,6 +12,12 @@ Entries use these categories, and versions are ordered newest to oldest:
 - `Security` in case of vulnerabilities.
 - `Deprecated` for soon-to-be removed features.
 
+## [Unreleased]
+
+### Changed
+
+- Moved the System, Light, and Dark appearance controls to the top-right of the page header.
+
 ## [0.5.0] - 2026-12-03
 
 ### Added
