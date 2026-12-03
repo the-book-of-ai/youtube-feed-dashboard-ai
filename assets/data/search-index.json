@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:04:01+00:00",
+  "generated_at": "2026-12-03T19:48:36+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -74,6 +74,18 @@
       "description": "",
       "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "sA_DwJE0SM0",
+      "title": "20 Nov - MCP Dev Summit Nairobi 2026 Livestream",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=sA_DwJE0SM0",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/sA_DwJE0SM0/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
     },
     {
       "id": "L7hEflQAQeg",
@@ -308,7 +320,7 @@
     },
     {
       "id": "y9dJET0EOvI",
-      "title": "Is Your Agent Any Good? Lessons From a Wide and a... - Ethan Lo & Jason Jiang, Adaptive Security",
+      "title": "Is Your Agent Any Good? - Ethan Lo & Jason Jiang, Adaptive Security",
       "channel": "Agentic AI Foundation",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=y9dJET0EOvI",
