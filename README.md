@@ -81,11 +81,11 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 
 `assets/data/search-index.json` holds the deduplicated stored-catalog records used by the dashboard's browser-side Title search: id, title, channel, date, YouTube URL, description, and thumbnail.
 
-Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`; the dashboard Title/Theme scope uses the resulting `themes` field.
+Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`. The theme filter applies to stored videos and their transcripts; catalog-only videos without a stored theme tag are excluded when a theme is selected.
 
-The All scope searches transcript files linked from the Book of AI source catalog. It includes only transcripts available at build time; missing transcripts do not block the site build.
+Choose All to search stored titles, channels, descriptions, and available transcripts, Titles to search the stored video catalog, or Transcripts to search transcript passages. Transcript coverage depends on files available in the Book of AI source catalog at build time; missing transcripts do not block the site build.
 
-The Regex scope searches the available transcript passages using JavaScript regular-expression syntax. Enter a bare pattern or a slash-delimited pattern with flags, for example `/memory.{0,10}wall/i`. It supports the common PHP/PCRE-compatible constructs that JavaScript regular expressions share; PHP-only features are not supported. Patterns are limited to 200 characters, searches run in a Web Worker with a 1.5-second execution limit after the index loads, and at most 50 passages are shown.
+The `.*` toggle enables JavaScript regular expressions for the selected scope. Enter a bare pattern or a slash-delimited pattern with flags, for example `/memory.{0,10}wall/i`. It supports the common PHP/PCRE-compatible constructs that JavaScript regular expressions share; PHP-only features are not supported. Patterns are limited to 200 characters, searches run in a Web Worker with a 1.5-second execution limit after the index loads, and at most 50 transcript passages are shown.
 
 ## License
 

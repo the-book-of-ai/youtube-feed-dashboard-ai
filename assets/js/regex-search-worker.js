@@ -31,16 +31,35 @@ self.onmessage = async function (event) {
   }
 
   try {
-    var response = await fetch(event.data.indexUrl, { cache: "force-cache" });
-    if (!response.ok) throw new Error("Transcript index returned HTTP " + response.status);
-    var payload = await response.json();
-    var segments = Array.isArray(payload.segments) ? payload.segments : [];
+    var scope = event.data.scope || "transcripts";
+    var segments = [];
+    if (scope !== "title") {
+      var response = await fetch(event.data.indexUrl, { cache: "force-cache" });
+      if (!response.ok) throw new Error("Transcript index returned HTTP " + response.status);
+      var payload = await response.json();
+      if (!Array.isArray(payload.segments)) throw new Error("Invalid transcript index.");
+      segments = payload.segments;
+    }
+    var videos = event.data.videos || [];
+    var allowedIds = event.data.allowedIds ? new Set(event.data.allowedIds) : null;
+    var titles = [];
     var results = [];
     var truncated = false;
     self.postMessage({ ready: true });
 
+    if (scope !== "transcripts") {
+      for (var videoIndex = 0; videoIndex < videos.length; videoIndex += 1) {
+        var video = videos[videoIndex];
+        expression.lastIndex = 0;
+        if (expression.test([video.title, video.channel, video.description].join(" "))) {
+          titles.push(video);
+        }
+      }
+    }
+
     for (var index = 0; index < segments.length; index += 1) {
       var segment = segments[index];
+      if (allowedIds && !allowedIds.has(segment.video_id)) continue;
       expression.lastIndex = 0;
       var match = expression.exec(segment.text);
       if (!match) continue;
@@ -59,7 +78,7 @@ self.onmessage = async function (event) {
       });
     }
 
-    self.postMessage({ results: results, truncated: truncated });
+    self.postMessage({ titles: titles, results: results, truncated: truncated });
   } catch (error) {
     self.postMessage({ error: error.message || "Transcript regex search failed." });
   }

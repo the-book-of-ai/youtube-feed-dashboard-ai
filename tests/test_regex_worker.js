@@ -25,14 +25,17 @@ const segments = [
   },
 ];
 
-async function search(query, searchSegments = segments) {
+async function search(query, searchSegments = segments, options = {}) {
   const messages = [];
   const context = {
     self: { postMessage: (message) => messages.push(message) },
-    fetch: async () => ({ ok: true, json: async () => ({ segments: searchSegments }) }),
+    fetch: async () => {
+      if (options.noFetch) throw new Error("Unexpected transcript fetch");
+      return { ok: true, json: async () => ({ segments: searchSegments }) };
+    },
   };
   vm.runInNewContext(source, context);
-  await context.self.onmessage({ data: { query, indexUrl: "/regex-index.json" } });
+  await context.self.onmessage({ data: { query, indexUrl: "/regex-index.json", ...options } });
   return messages[messages.length - 1];
 }
 
@@ -85,4 +88,33 @@ test("does not mark exactly 50 results as truncated", async () => {
   const result = await search("matches", fiftySegments);
   assert.equal(result.results.length, 50);
   assert.equal(result.truncated, false);
+});
+
+test("searches titles without fetching transcripts", async () => {
+  const result = await search("/agent/i", segments, {
+    scope: "title",
+    noFetch: true,
+    videos: [
+      { id: "one", title: "Agent workflows", channel: "Example" },
+      { id: "two", title: "Hardware", channel: "Example" },
+    ],
+  });
+  assert.deepEqual(Array.from(result.titles, (video) => video.id), ["one"]);
+  assert.equal(result.results.length, 0);
+});
+
+test("all scope searches titles and only theme-eligible transcripts", async () => {
+  const result = await search("/memory/i", segments, {
+    scope: "all",
+    videos: [{ id: "video1", title: "Memory guide", channel: "Example" }],
+    allowedIds: ["video1"],
+  });
+  assert.equal(result.titles[0].id, "video1");
+  assert.equal(result.results.length, 1);
+  assert.equal(result.results[0].videoId, "video1");
+  const excluded = await search("/memory/i", segments, {
+    scope: "transcripts",
+    allowedIds: ["video2"],
+  });
+  assert.equal(excluded.results.length, 0);
 });

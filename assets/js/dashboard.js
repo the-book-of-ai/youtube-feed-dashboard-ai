@@ -20,7 +20,8 @@
   var regexWorker = null;
   var regexDebounceTimer = null;
   var regexRequestTimer = null;
-  var searchScope = "title";
+  var searchScope = "all";
+  var regexMode = false;
   var currentDate = null;
   var requestToken = 0;
   var searchRequestToken = 0;
@@ -200,6 +201,58 @@
     box.append(note);
   }
 
+  function showSkeletons(message) {
+    var grid = document.getElementById("video-grid");
+    document.getElementById("day-summary").textContent = message;
+    grid.setAttribute("aria-busy", "true");
+    grid.replaceChildren();
+    var list = document.createElement("ul");
+    list.className = "video-grid dashboard-skeletons";
+    list.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < 4; i++) {
+      var item = document.createElement("li");
+      item.className = "video-card dashboard-skeleton";
+      var thumb = document.createElement("span");
+      thumb.className = "video-card__thumb";
+      var body = document.createElement("span");
+      body.className = "video-card__body";
+      var line = document.createElement("span");
+      line.className = "dashboard-skeleton__line";
+      var shortLine = document.createElement("span");
+      shortLine.className = "dashboard-skeleton__line dashboard-skeleton__line--short";
+      body.append(line, shortLine);
+      item.append(thumb, body);
+      list.append(item);
+    }
+    grid.append(list);
+  }
+
+  function showEmpty(message, actionLabel, action) {
+    var grid = document.getElementById("video-grid");
+    grid.setAttribute("aria-busy", "false");
+    grid.replaceChildren();
+    document.getElementById("day-summary").textContent = message;
+    if (!actionLabel) return;
+    var container = document.createElement("div");
+    container.className = "dashboard-empty";
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "btn btn--light-outline";
+    button.textContent = actionLabel;
+    button.addEventListener("click", action);
+    container.append(button);
+    grid.append(container);
+  }
+
+  function showSearchEmpty() {
+    var message = searchScope === "title" ? "No matching videos." :
+      searchScope === "transcripts" ? "No matching transcript passages." :
+      "No matching videos or transcript passages.";
+    showEmpty(message, "Clear filters", function () {
+      document.getElementById("search-clear").click();
+    });
+  }
+
   function fillSelect(date) {
     var select = document.getElementById("day-jump");
     var days = navDays();
@@ -333,7 +386,7 @@
     regexWorker = null;
   }
 
-  function renderTranscriptResults(query, token) {
+  function renderTranscriptResults(query, token, titles, allowedIds) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     if (!query) {
@@ -341,8 +394,7 @@
       if (currentDate) showDate(currentDate, false);
       return;
     }
-    summary.textContent = "Searching transcripts…";
-    grid.replaceChildren();
+    showSkeletons("Searching transcripts…");
     showMessage("");
 
     loadPagefind()
@@ -351,15 +403,16 @@
       })
       .then(function (search) {
         return Promise.all(
-          search.results.slice(0, 20).map(function (result) {
+          search.results.slice(0, allowedIds ? search.results.length : 20).map(function (result) {
             return result.data();
           })
         );
       })
       .then(function (documents) {
-        if (token !== searchRequestToken || searchScope !== "all") return;
+        if (token !== searchRequestToken || regexMode || searchScope === "title") return;
         var matches = [];
         documents.forEach(function (document) {
+          if (allowedIds && !allowedIds.has(document.meta && document.meta.video_id)) return;
           var subResults = Array.isArray(document.sub_results) ? document.sub_results : [];
           if (subResults.length) {
             subResults.forEach(function (subResult) {
@@ -382,13 +435,15 @@
           }
         });
         matches = matches.slice(0, 20);
-        summary.textContent =
-          matches.length === 20
-            ? "Showing up to 20 transcript matches."
-            : matches.length
-              ? matches.length + (matches.length === 1 ? " transcript match." : " transcript matches.")
-              : "No matching transcript passages.";
+        if (!titles.length && !matches.length) {
+          showSearchEmpty();
+          return;
+        }
+        summary.textContent = titles.length + " title matches; " + matches.length +
+          (matches.length === 20 ? " transcript matches shown (limit 20)." : " transcript matches.");
         grid.replaceChildren();
+        grid.setAttribute("aria-busy", "false");
+        renderTitleVideos(titles);
         if (!matches.length) return;
 
         var list = document.createElement("ul");
@@ -424,14 +479,19 @@
         grid.append(list);
       })
       .catch(function (error) {
-        if (token !== searchRequestToken || searchScope !== "all") return;
+        if (token !== searchRequestToken || regexMode || searchScope === "title") return;
         console.error("Transcript search failed:", error);
-        summary.textContent = "Transcript search couldn't be loaded.";
+        grid.setAttribute("aria-busy", "false");
+        grid.replaceChildren();
+        renderTitleVideos(titles);
+        summary.textContent = titles.length
+          ? titles.length + " title matches; transcript search is unavailable."
+          : "Transcript search couldn't be loaded.";
         showMessage("Transcript search isn't available right now. Please try again later.", "warning");
       });
   }
 
-  function renderRegexResults(query, token) {
+  function renderRegexResults(query, token, videos, allowedIds) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     cancelRegexSearch();
@@ -442,21 +502,22 @@
       return;
     }
 
-    summary.textContent = "Searching transcript passages…";
-    grid.replaceChildren();
+    showSkeletons("Searching…");
     showMessage("");
     regexDebounceTimer = setTimeout(function () {
       regexWorker = new Worker(siteRoot() + "/assets/js/regex-search-worker.js");
       regexWorker.onmessage = function (event) {
         if (regexRequestTimer) clearTimeout(regexRequestTimer);
         regexRequestTimer = null;
-        if (token !== searchRequestToken || searchScope !== "regex") return;
+        if (token !== searchRequestToken || !regexMode) return;
         if (event.data.ready) {
           regexRequestTimer = setTimeout(function () {
-            if (token !== searchRequestToken || searchScope !== "regex") return;
+            if (token !== searchRequestToken || !regexMode) return;
             regexWorker.terminate();
             regexWorker = null;
             regexRequestTimer = null;
+            grid.setAttribute("aria-busy", "false");
+            grid.replaceChildren();
             summary.textContent = "Regular expression took too long to search.";
             showMessage("Try a simpler pattern and search again.", "warning");
           }, 1500);
@@ -465,6 +526,8 @@
         regexWorker.terminate();
         regexWorker = null;
         if (event.data.error) {
+          grid.setAttribute("aria-busy", "false");
+          grid.replaceChildren();
           summary.textContent = event.data.invalidPattern
             ? "Invalid regular expression."
             : "Transcript search couldn't be loaded.";
@@ -476,12 +539,17 @@
         }
 
         var matches = event.data.results || [];
+        var titles = event.data.titles || [];
+        if (!matches.length && !titles.length) {
+          showSearchEmpty();
+          return;
+        }
         summary.textContent = event.data.truncated
-          ? "Showing the first 50 transcript matches."
-          : matches.length
-            ? matches.length + (matches.length === 1 ? " transcript match." : " transcript matches.")
-            : "No matching transcript passages.";
+          ? titles.length + " title matches; showing the first 50 transcript matches."
+          : titles.length + " title matches; " + matches.length + " transcript matches.";
         grid.replaceChildren();
+        grid.setAttribute("aria-busy", "false");
+        renderTitleVideos(titles);
         if (!matches.length) return;
 
         var list = document.createElement("ul");
@@ -531,20 +599,27 @@
         regexRequestTimer = null;
         if (regexWorker) regexWorker.terminate();
         regexWorker = null;
-        if (token !== searchRequestToken || searchScope !== "regex") return;
+        if (token !== searchRequestToken || !regexMode) return;
         console.error("Transcript regex search failed:", event.message);
+        grid.setAttribute("aria-busy", "false");
+        grid.replaceChildren();
         summary.textContent = "Transcript search couldn't be loaded.";
         showMessage("Transcript search isn't available right now. Please try again later.", "warning");
       };
       regexWorker.postMessage({
         query: query,
+        scope: searchScope,
+        videos: videos,
+        allowedIds: allowedIds ? Array.from(allowedIds) : null,
         indexUrl: siteRoot() + "/transcript-search/regex-index.json",
       });
       regexRequestTimer = setTimeout(function () {
-        if (token !== searchRequestToken || searchScope !== "regex") return;
+        if (token !== searchRequestToken || !regexMode) return;
         regexWorker.terminate();
         regexWorker = null;
         regexRequestTimer = null;
+        grid.setAttribute("aria-busy", "false");
+        grid.replaceChildren();
         summary.textContent = "Transcript search couldn't be loaded.";
         showMessage("Transcript search took too long to load. Please try again later.", "warning");
       }, 15000);
@@ -556,37 +631,36 @@
     var summary = document.getElementById("day-summary");
     var normalized = normalizeSearchText(query);
     var token = ++searchRequestToken;
+    ++requestToken;
     showMessage("");
-    if (searchScope === "all") {
-      cancelRegexSearch();
-      renderTranscriptResults(normalized, token);
-      return;
-    }
-    if (searchScope === "regex") {
-      renderRegexResults(query.trim(), token);
-      return;
-    }
     cancelRegexSearch();
     var themeFilter = document.getElementById("theme-filter");
     var selectedTheme = themeFilter ? themeFilter.value : "";
-    if (!normalized && searchScope !== "theme") {
+    if (!normalized && !selectedTheme) {
       summary.textContent = "";
       if (currentDate) showDate(currentDate, false);
       return;
     }
+    if (!searchData) {
+      grid.setAttribute("aria-busy", "false");
+      grid.replaceChildren();
+      summary.textContent = "Search index couldn't be loaded.";
+      showMessage("The video search index is unavailable. Please try again later.", "warning");
+      return;
+    }
+    var eligible = (searchData.videos || []).filter(function (video) {
+      return !selectedTheme || (video.themes || []).indexOf(selectedTheme) !== -1;
+    });
+    var allowedIds = selectedTheme
+      ? new Set(eligible.map(function (video) { return video.id; }))
+      : null;
+    if (regexMode && query.trim()) {
+      renderRegexResults(query.trim(), token, eligible, allowedIds);
+      return;
+    }
     var terms = normalized.split(" ");
-    var videos = ((searchData && searchData.videos) || []).filter(function (video) {
-      if (searchScope === "theme") {
-        var themes = video.themes || [];
-        if (selectedTheme && themes.indexOf(selectedTheme) === -1) return false;
-        if (!normalized) return themes.length > 0;
-        var themeHaystack = normalizeSearchText(
-          themes.join(" ") + " " + video.title + " " + (video.description || "")
-        );
-        return terms.every(function (term) {
-          return themeHaystack.indexOf(term) !== -1;
-        });
-      }
+    var videos = searchScope === "transcripts" ? [] : eligible.filter(function (video) {
+      if (!normalized) return true;
       var haystack = normalizeSearchText(
         video.title + " " + video.channel + " " + (video.description || "")
       );
@@ -594,10 +668,30 @@
         return haystack.indexOf(term) !== -1;
       });
     });
+    if (normalized && searchScope !== "title") {
+      renderTranscriptResults(normalized, token, videos, allowedIds);
+      return;
+    }
+    if (!normalized && searchScope === "transcripts") {
+      showEmpty("Enter a search term to find transcript passages.", "Clear filters", function () {
+        document.getElementById("search-clear").click();
+      });
+      return;
+    }
+    if (!videos.length) {
+      showSearchEmpty();
+      return;
+    }
     summary.textContent = videos.length
       ? videos.length + (videos.length === 1 ? " search result." : " search results.")
       : "No matching videos.";
     grid.replaceChildren();
+    grid.setAttribute("aria-busy", "false");
+    renderTitleVideos(videos);
+  }
+
+  function renderTitleVideos(videos) {
+    var grid = document.getElementById("video-grid");
     if (!videos.length) return;
 
     var list = document.createElement("ul");
@@ -713,23 +807,35 @@
   }
 
   async function showDate(date, push) {
+    ++searchRequestToken;
+    cancelRegexSearch();
     date = clampDate(date);
     currentDate = date;
     updateChrome(date);
     if (push) setUrl(date);
     var token = ++requestToken;
     showMessage("");
-    document.getElementById("day-summary").textContent = "Loading videos…";
+    showSkeletons("Loading videos…");
     try {
       var videos = await loadDay(date);
       if (token !== requestToken) return;
-      document.getElementById("day-summary").textContent = videos.length
-        ? videos.length + (videos.length === 1 ? " video." : " videos.")
-        : "No videos published on this day.";
+      if (!videos.length) {
+        var older = neighbors(date).older;
+        showEmpty(
+          date === todayISO() ? "No videos yet for today." : "No videos published on this day.",
+          older ? (date === todayISO() ? "Jump to Yesterday" : "Previous day") : "Go to Today",
+          function () { showDate(older || todayISO(), true); }
+        );
+        return;
+      }
+      document.getElementById("day-summary").textContent =
+        videos.length + (videos.length === 1 ? " video." : " videos.");
+      document.getElementById("video-grid").setAttribute("aria-busy", "false");
       renderVideos(videos);
     } catch (error) {
       if (token !== requestToken) return;
       document.getElementById("day-summary").textContent = "";
+      document.getElementById("video-grid").setAttribute("aria-busy", "false");
       document.getElementById("video-grid").replaceChildren();
       showMessage("Couldn't load videos for this day.", "warning");
     }
@@ -745,6 +851,7 @@
     var searchForm = document.getElementById("dashboard-search");
     var searchInput = document.getElementById("search-query");
     var searchClear = document.getElementById("search-clear");
+    var regexToggle = document.getElementById("search-regex");
     var themeFilter = document.getElementById("theme-filter");
     document.querySelectorAll("[data-search-scope]").forEach(function (button) {
       button.addEventListener("click", function () {
@@ -755,20 +862,20 @@
           scopeButton.classList.toggle("btn--light-outline", !active);
           scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
         });
-        var themeMode = searchScope === "theme";
-        themeFilter.hidden = !themeMode;
         searchInput.placeholder =
-          searchScope === "all"
-            ? "Search transcripts"
-            : searchScope === "regex"
-              ? "Regex, e.g. /memory.{0,10}wall/i"
-              : themeMode
-                ? "Search themes or titles"
-                : "Title or channel";
+          searchScope === "title" ? "Search titles or channels" :
+          searchScope === "transcripts" ? "Search transcripts" :
+          "Search titles, channels, or transcripts";
         renderSearchResults(searchInput.value);
       });
     });
     themeFilter.addEventListener("change", function () {
+      searchClear.hidden = !searchInput.value && !themeFilter.value;
+      renderSearchResults(searchInput.value);
+    });
+    regexToggle.addEventListener("click", function () {
+      regexMode = !regexMode;
+      regexToggle.setAttribute("aria-pressed", regexMode ? "true" : "false");
       renderSearchResults(searchInput.value);
     });
     searchForm.addEventListener("submit", function (event) {
@@ -776,7 +883,7 @@
       renderSearchResults(searchInput.value);
     });
     searchInput.addEventListener("input", function () {
-      searchClear.hidden = !searchInput.value;
+      searchClear.hidden = !searchInput.value && !themeFilter.value;
       renderSearchResults(searchInput.value);
     });
     searchClear.addEventListener("click", function () {
@@ -784,15 +891,16 @@
       searchInput.value = "";
       searchClear.hidden = true;
       themeFilter.value = "";
-      searchScope = "title";
+      searchScope = "all";
+      regexMode = false;
+      regexToggle.setAttribute("aria-pressed", "false");
       document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
-        var active = scopeButton.getAttribute("data-search-scope") === "title";
+        var active = scopeButton.getAttribute("data-search-scope") === "all";
         scopeButton.classList.toggle("btn--primary", active);
         scopeButton.classList.toggle("btn--light-outline", !active);
         scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      themeFilter.hidden = true;
-      searchInput.placeholder = "Title or channel";
+      searchInput.placeholder = "Search titles, channels, or transcripts";
       showDate(todayISO(), true);
       searchInput.focus();
     });
@@ -830,6 +938,9 @@
       indexData = await response.json();
     } catch (error) {
       document.getElementById("current-date").textContent = formatLong(todayISO());
+      document.getElementById("day-summary").textContent = "";
+      document.getElementById("video-grid").setAttribute("aria-busy", "false");
+      document.getElementById("video-grid").replaceChildren();
       showMessage(
         "Couldn't load the feed index. Run the Update dashboard workflow, or fetch locally with scripts/fetch_feeds.py.",
         "warning"
@@ -838,24 +949,31 @@
     }
     try {
       var searchResponse = await fetch(dataUrl("search-index.json"), { cache: "no-cache" });
-      if (searchResponse.ok) {
-        searchData = await searchResponse.json();
-        var themeFilter = document.getElementById("theme-filter");
-        (searchData.themes || []).forEach(function (theme) {
-          var option = document.createElement("option");
-          option.value = theme;
-          option.textContent = theme;
-          themeFilter.append(option);
-        });
-      }
+      if (!searchResponse.ok) throw new Error("HTTP " + searchResponse.status);
+      searchData = await searchResponse.json();
+      var themeFilter = document.getElementById("theme-filter");
+      (searchData.themes || []).forEach(function (theme) {
+        var option = document.createElement("option");
+        option.value = theme;
+        option.textContent = theme;
+        themeFilter.append(option);
+      });
     } catch (error) {
       searchData = null;
+      console.error("Search index failed to load:", error);
     }
     try {
       renderChannels();
       var hashed = location.hash.replace(/^#/, "");
       var start = isISODate(hashed) ? hashed : todayISO();
-      showDate(start, false);
+      if (document.getElementById("search-query").value.trim() ||
+          document.getElementById("theme-filter").value) {
+        currentDate = clampDate(start);
+        updateChrome(currentDate);
+        renderSearchResults(document.getElementById("search-query").value);
+      } else {
+        showDate(start, false);
+      }
     } catch (error) {
       showMessage("Couldn't open this day (" + error.message + ").", "warning");
     }

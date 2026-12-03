@@ -21,7 +21,7 @@ classes:
         <button type="button" class="btn btn--primary" id="today-day" disabled aria-current="date">Today</button>
         <button type="button" class="btn btn--primary" id="next-day">Next day →</button>
       </div>
-      <h2 id="current-date">Loading…</h2>
+      <h2 id="current-date"></h2>
     </div>
     <div class="dashboard-tools">
       <label class="dashboard-field" for="day-jump">Stored days
@@ -40,12 +40,12 @@ classes:
       <span>Find a title or channel.</span>
     </li>
     <li>
-      <strong>Explore themes</strong>
+      <strong>Filter by theme</strong>
       <span>Discover videos by topic.</span>
     </li>
     <li>
       <strong>Search with regex</strong>
-      <span>Match patterns in transcripts.</span>
+      <span>Match patterns in titles or transcripts.</span>
     </li>
   </ul>
 
@@ -53,21 +53,30 @@ classes:
     <label for="search-query">Search dashboard</label>
     <div class="dashboard-search__controls">
       <div class="dashboard-search__scope" role="group" aria-label="Search scope">
-        <button type="button" class="btn btn--primary" data-search-scope="title" aria-pressed="true">Title</button>
-        <button type="button" class="btn btn--light-outline" data-search-scope="theme" aria-pressed="false">Theme</button>
-        <button type="button" class="btn btn--light-outline" data-search-scope="all" aria-pressed="false">All</button>
-        <button type="button" class="btn btn--light-outline" data-search-scope="regex" aria-pressed="false">Regex</button>
+        <button type="button" class="btn btn--primary" data-search-scope="all" aria-pressed="true">All</button>
+        <button type="button" class="btn btn--light-outline" data-search-scope="title" aria-pressed="false">Titles</button>
+        <button type="button" class="btn btn--light-outline" data-search-scope="transcripts" aria-pressed="false">Transcripts</button>
       </div>
-      <input id="search-query" type="search" placeholder="Title or channel" autocomplete="off">
-      <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme" hidden>
+      <div class="dashboard-search__input">
+        <input id="search-query" type="search" placeholder="Search titles, channels, or transcripts" autocomplete="off">
+        <button type="button" id="search-regex" class="dashboard-search__regex" aria-label="Use regular expression" aria-pressed="false" title="Use regular expression">.*</button>
+      </div>
+      <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme">
         <option value="">All themes</option>
       </select>
       <button type="button" class="btn btn--light-outline" id="search-clear" hidden>Clear</button>
     </div>
   </form>
 
-  <p id="day-summary" class="dashboard-summary" aria-live="polite"></p>
-  <div id="video-grid"></div>
+  <p id="day-summary" class="dashboard-summary" aria-live="polite">Loading videos…</p>
+  <div id="video-grid" aria-busy="true">
+    <ul class="video-grid dashboard-skeletons" aria-hidden="true">
+      <li class="video-card dashboard-skeleton"><span class="video-card__thumb"></span><span class="video-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+      <li class="video-card dashboard-skeleton"><span class="video-card__thumb"></span><span class="video-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+      <li class="video-card dashboard-skeleton"><span class="video-card__thumb"></span><span class="video-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+      <li class="video-card dashboard-skeleton"><span class="video-card__thumb"></span><span class="video-card__body"><span class="dashboard-skeleton__line"></span><span class="dashboard-skeleton__line dashboard-skeleton__line--short"></span></span></li>
+    </ul>
+  </div>
   <div id="dashboard-message"></div>
   <p id="updated-at" class="dashboard-updated"></p>
   <p class="dashboard-timezone"><strong>Today</strong> and every publish time on this page use <strong>America/Los_Angeles</strong>.</p>
