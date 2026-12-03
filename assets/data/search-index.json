@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:01:43+00:00",
+  "generated_at": "2026-12-03T17:15:10+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -32,18 +32,8 @@
       "themes": []
     },
     {
-      "id": "8ujjkGw97JY",
-      "title": "I Was Wrong About Local AI Security",
-      "channel": "Kai",
-      "date": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=8ujjkGw97JY",
-      "description": "",
-      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg",
-      "themes": []
-    },
-    {
       "id": "wz9xCv_UHts",
-      "title": "How Open Standards Become Real: Lessons from Agent Plugins - Jonathan Hefner, Vercel",
+      "title": "Lessons from Creating Agent Plugins - Jonathan Hefner, Vercel",
       "channel": "Agentic AI Foundation",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=wz9xCv_UHts",
@@ -52,6 +42,16 @@
       "themes": [
         "Agents"
       ]
+    },
+    {
+      "id": "8ujjkGw97JY",
+      "title": "I Was Wrong About Local AI Security",
+      "channel": "Kai",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=8ujjkGw97JY",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "IsLxUZpwlSA",
