@@ -7,7 +7,28 @@ classes:
   - wide
 ---
 
-<p class="page__lead">Selected YouTube feeds for agentic engineering.</p>
+<section class="dashboard-intro" aria-labelledby="dashboard-intro-title">
+  <h2 id="dashboard-intro-title">Find a video your way</h2>
+  <p class="dashboard-intro__lead">Browse the daily feed or search across titles, themes, and transcripts.</p>
+  <ul class="dashboard-capabilities">
+    <li>
+      <strong>Browse by day</strong>
+      <span>Jump to a date in the feed.</span>
+    </li>
+    <li>
+      <strong>Search titles</strong>
+      <span>Find a title or channel.</span>
+    </li>
+    <li>
+      <strong>Explore themes</strong>
+      <span>Discover videos by topic.</span>
+    </li>
+    <li>
+      <strong>Search with regex</strong>
+      <span>Match patterns in transcripts.</span>
+    </li>
+  </ul>
+</section>
 
 <div id="dashboard" data-baseurl="{{ site.baseurl }}" data-timezone="America/Los_Angeles">
   <div class="dashboard-toolbar">
@@ -41,6 +62,7 @@ classes:
         <button type="button" class="btn btn--primary" data-search-scope="title" aria-pressed="true">Title</button>
         <button type="button" class="btn btn--light-outline" data-search-scope="theme" aria-pressed="false">Theme</button>
         <button type="button" class="btn btn--light-outline" data-search-scope="all" aria-pressed="false">All</button>
+        <button type="button" class="btn btn--light-outline" data-search-scope="regex" aria-pressed="false">Regex</button>
       </div>
       <input id="search-query" type="search" placeholder="Title or channel" autocomplete="off">
       <select id="theme-filter" class="dashboard-theme-filter" aria-label="Filter by theme" hidden>

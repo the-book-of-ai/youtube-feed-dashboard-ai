@@ -138,6 +138,7 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
     seen: set[str] = set()
     generated = 0
     missing = 0
+    regex_segments: list[dict[str, str | int]] = []
     for item in catalog:
         if not isinstance(item, dict) or not item.get("transcript"):
             continue
@@ -161,8 +162,22 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
         title = str(item.get("title") or video_id).strip()
         page = _page_html(video_id, title, channel, segments)
         (output_dir / f"{video_id}.html").write_text(page, encoding="utf-8")
+        for segment in segments:
+            regex_segments.append(
+                {
+                    "video_id": video_id,
+                    "title": title,
+                    "channel": channel,
+                    "seconds": int(segment["seconds"]),
+                    "text": str(segment["text"]),
+                }
+            )
         generated += 1
 
+    (output_dir / "regex-index.json").write_text(
+        json.dumps({"segments": regex_segments}, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
     return {"generated": generated, "missing": missing}
 
 

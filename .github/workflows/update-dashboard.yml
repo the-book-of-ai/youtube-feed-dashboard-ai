@@ -53,10 +53,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Test Python scripts
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test Python and JavaScript scripts
         run: |
           python -m unittest discover -s tests -v
           bash tests/test_publish_feed_data.sh
+          node --test tests/test_regex_worker.js
 
       - name: Use the latest branch tip
         run: |
@@ -93,11 +99,6 @@ jobs:
           JEKYLL_ENV: production
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
           JEKYLL_BUILD_REVISION: ${{ steps.feed.outputs.sha }}
-
-      - name: Set up Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
 
       - name: Build transcript search index
         run: |

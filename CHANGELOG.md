@@ -12,6 +12,12 @@ Entries use these categories, and versions are ordered newest to oldest:
 - `Security` in case of vulnerabilities.
 - `Deprecated` for soon-to-be removed features.
 
+## [0.5.0] - 2026-12-03
+
+### Added
+
+- A Regex search scope for available transcript passages, supporting slash-delimited patterns and flags, highlighted matches, and timestamped YouTube links.
+
 ## [0.4.0] - 2026-12-03
 
 ### Added

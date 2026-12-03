@@ -9,6 +9,9 @@
   var searchData = null;
   var pagefindApi = null;
   var pagefindPromise = null;
+  var regexWorker = null;
+  var regexDebounceTimer = null;
+  var regexRequestTimer = null;
   var searchScope = "title";
   var currentDate = null;
   var requestToken = 0;
@@ -313,6 +316,15 @@
     return pagefindPromise;
   }
 
+  function cancelRegexSearch() {
+    if (regexDebounceTimer) clearTimeout(regexDebounceTimer);
+    if (regexRequestTimer) clearTimeout(regexRequestTimer);
+    if (regexWorker) regexWorker.terminate();
+    regexDebounceTimer = null;
+    regexRequestTimer = null;
+    regexWorker = null;
+  }
+
   function renderTranscriptResults(query, token) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
@@ -411,15 +423,142 @@
       });
   }
 
+  function renderRegexResults(query, token) {
+    var grid = document.getElementById("video-grid");
+    var summary = document.getElementById("day-summary");
+    cancelRegexSearch();
+    if (!query) {
+      summary.textContent = "";
+      grid.replaceChildren();
+      if (currentDate) showDate(currentDate, false);
+      return;
+    }
+
+    summary.textContent = "Searching transcript passages…";
+    grid.replaceChildren();
+    showMessage("");
+    regexDebounceTimer = setTimeout(function () {
+      regexWorker = new Worker(siteRoot() + "/assets/js/regex-search-worker.js");
+      regexWorker.onmessage = function (event) {
+        if (regexRequestTimer) clearTimeout(regexRequestTimer);
+        regexRequestTimer = null;
+        if (token !== searchRequestToken || searchScope !== "regex") return;
+        if (event.data.ready) {
+          regexRequestTimer = setTimeout(function () {
+            if (token !== searchRequestToken || searchScope !== "regex") return;
+            regexWorker.terminate();
+            regexWorker = null;
+            regexRequestTimer = null;
+            summary.textContent = "Regular expression took too long to search.";
+            showMessage("Try a simpler pattern and search again.", "warning");
+          }, 1500);
+          return;
+        }
+        regexWorker.terminate();
+        regexWorker = null;
+        if (event.data.error) {
+          summary.textContent = event.data.invalidPattern
+            ? "Invalid regular expression."
+            : "Transcript search couldn't be loaded.";
+          showMessage(
+            event.data.error || "Transcript search isn't available right now.",
+            "warning"
+          );
+          return;
+        }
+
+        var matches = event.data.results || [];
+        summary.textContent = event.data.truncated
+          ? "Showing the first 50 transcript matches."
+          : matches.length
+            ? matches.length + (matches.length === 1 ? " transcript match." : " transcript matches.")
+            : "No matching transcript passages.";
+        grid.replaceChildren();
+        if (!matches.length) return;
+
+        var list = document.createElement("ul");
+        list.className = "transcript-results";
+        matches.forEach(function (match) {
+          var item = document.createElement("li");
+          item.className = "transcript-result";
+          var link = document.createElement("a");
+          link.className = "transcript-result__title";
+          link.textContent = match.title || "Untitled video";
+          if (/^[A-Za-z0-9_-]+$/.test(match.videoId || "")) {
+            link.href =
+              "https://www.youtube.com/watch?v=" +
+              encodeURIComponent(match.videoId) +
+              "&t=" +
+              Number(match.seconds || 0) +
+              "s";
+          } else {
+            link.href = "https://www.youtube.com/";
+          }
+          var channel = document.createElement("p");
+          channel.className = "transcript-result__channel";
+          channel.textContent = match.channel || "Transcript";
+          var excerpt = document.createElement("p");
+          excerpt.className = "transcript-result__excerpt";
+          var text = String(match.text || "");
+          var matchStart = Number(match.matchStart || 0);
+          var matchEnd = Number(match.matchEnd || 0);
+          var start = Math.max(0, matchStart - 100);
+          var end = Math.min(text.length, matchEnd + 160);
+          if (start > 0) excerpt.append(document.createTextNode("…"));
+          excerpt.append(document.createTextNode(text.slice(start, matchStart)));
+          if (matchEnd > matchStart) {
+            var highlighted = document.createElement("mark");
+            highlighted.textContent = text.slice(matchStart, matchEnd);
+            excerpt.append(highlighted);
+          }
+          excerpt.append(document.createTextNode(text.slice(matchEnd, end)));
+          if (end < text.length) excerpt.append(document.createTextNode("…"));
+          item.append(link, channel, excerpt);
+          list.append(item);
+        });
+        grid.append(list);
+      };
+      regexWorker.onerror = function (event) {
+        if (regexRequestTimer) clearTimeout(regexRequestTimer);
+        regexRequestTimer = null;
+        if (regexWorker) regexWorker.terminate();
+        regexWorker = null;
+        if (token !== searchRequestToken || searchScope !== "regex") return;
+        console.error("Transcript regex search failed:", event.message);
+        summary.textContent = "Transcript search couldn't be loaded.";
+        showMessage("Transcript search isn't available right now. Please try again later.", "warning");
+      };
+      regexWorker.postMessage({
+        query: query,
+        indexUrl: siteRoot() + "/transcript-search/regex-index.json",
+      });
+      regexRequestTimer = setTimeout(function () {
+        if (token !== searchRequestToken || searchScope !== "regex") return;
+        regexWorker.terminate();
+        regexWorker = null;
+        regexRequestTimer = null;
+        summary.textContent = "Transcript search couldn't be loaded.";
+        showMessage("Transcript search took too long to load. Please try again later.", "warning");
+      }, 15000);
+    }, 250);
+  }
+
   function renderSearchResults(query) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     var normalized = normalizeSearchText(query);
     var token = ++searchRequestToken;
+    showMessage("");
     if (searchScope === "all") {
+      cancelRegexSearch();
       renderTranscriptResults(normalized, token);
       return;
     }
+    if (searchScope === "regex") {
+      renderRegexResults(query.trim(), token);
+      return;
+    }
+    cancelRegexSearch();
     var themeFilter = document.getElementById("theme-filter");
     var selectedTheme = themeFilter ? themeFilter.value : "";
     if (!normalized && searchScope !== "theme") {
@@ -613,9 +752,11 @@
         searchInput.placeholder =
           searchScope === "all"
             ? "Search transcripts"
-            : themeMode
-              ? "Search themes or titles"
-              : "Title or channel";
+            : searchScope === "regex"
+              ? "Regex, e.g. /memory.{0,10}wall/i"
+              : themeMode
+                ? "Search themes or titles"
+                : "Title or channel";
         renderSearchResults(searchInput.value);
       });
     });
@@ -631,6 +772,7 @@
       renderSearchResults(searchInput.value);
     });
     searchClear.addEventListener("click", function () {
+      cancelRegexSearch();
       searchInput.value = "";
       searchClear.hidden = true;
       themeFilter.value = "";

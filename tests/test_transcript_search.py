@@ -66,11 +66,24 @@ continued line.
             result = build_transcript_search.build_transcript_pages(root, output)
 
             page = (output / "video_1.html").read_text(encoding="utf-8")
+            regex_index = json.loads((output / "regex-index.json").read_text(encoding="utf-8"))
             self.assertEqual(result, {"generated": 1, "missing": 1})
             self.assertIn('video_id[content]" content="video_1"', page)
             self.assertIn("A &quot;quoted&quot; title", page)
             self.assertIn('id="at-45"', page)
             self.assertIn("Text with &lt;markup&gt;.", page)
+            self.assertEqual(
+                regex_index["segments"],
+                [
+                    {
+                        "video_id": "video_1",
+                        "title": 'A "quoted" title',
+                        "channel": "Example Channel",
+                        "seconds": 45,
+                        "text": "Text with <markup>.",
+                    }
+                ],
+            )
             self.assertFalse((output / "video_2.html").exists())
 
     def test_rejects_transcript_paths_outside_source_transcript_folder(self):
