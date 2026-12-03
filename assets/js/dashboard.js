@@ -7,9 +7,12 @@
 
   var indexData = null;
   var searchData = null;
+  var pagefindApi = null;
+  var pagefindPromise = null;
   var searchScope = "title";
   var currentDate = null;
   var requestToken = 0;
+  var searchRequestToken = 0;
 
   function siteRoot() {
     var raw = dashboard.getAttribute("data-baseurl") || "";
@@ -294,10 +297,129 @@
       .trim();
   }
 
+  function loadPagefind() {
+    if (pagefindApi) return Promise.resolve(pagefindApi);
+    if (!pagefindPromise) {
+      pagefindPromise = import(siteRoot() + "/pagefind/pagefind.js")
+        .then(function (api) {
+          pagefindApi = api;
+          return api;
+        })
+        .catch(function (error) {
+          pagefindPromise = null;
+          throw error;
+        });
+    }
+    return pagefindPromise;
+  }
+
+  function renderTranscriptResults(query, token) {
+    var grid = document.getElementById("video-grid");
+    var summary = document.getElementById("day-summary");
+    if (!query) {
+      summary.textContent = "";
+      if (currentDate) showDate(currentDate, false);
+      return;
+    }
+    summary.textContent = "Searching transcripts…";
+    grid.replaceChildren();
+    showMessage("");
+
+    loadPagefind()
+      .then(function (api) {
+        return api.search(query);
+      })
+      .then(function (search) {
+        return Promise.all(
+          search.results.slice(0, 20).map(function (result) {
+            return result.data();
+          })
+        );
+      })
+      .then(function (documents) {
+        if (token !== searchRequestToken || searchScope !== "all") return;
+        var matches = [];
+        documents.forEach(function (document) {
+          var subResults = Array.isArray(document.sub_results) ? document.sub_results : [];
+          if (subResults.length) {
+            subResults.forEach(function (subResult) {
+              matches.push({
+                title: document.meta && document.meta.title,
+                channel: document.meta && document.meta.channel,
+                videoId: document.meta && document.meta.video_id,
+                url: subResult.url,
+                excerpt: subResult.excerpt,
+              });
+            });
+          } else {
+            matches.push({
+              title: document.meta && document.meta.title,
+              channel: document.meta && document.meta.channel,
+              videoId: document.meta && document.meta.video_id,
+              url: document.url,
+              excerpt: document.excerpt,
+            });
+          }
+        });
+        matches = matches.slice(0, 20);
+        summary.textContent =
+          matches.length === 20
+            ? "Showing up to 20 transcript matches."
+            : matches.length
+              ? matches.length + (matches.length === 1 ? " transcript match." : " transcript matches.")
+              : "No matching transcript passages.";
+        grid.replaceChildren();
+        if (!matches.length) return;
+
+        var list = document.createElement("ul");
+        list.className = "transcript-results";
+        matches.forEach(function (match) {
+          var item = document.createElement("li");
+          item.className = "transcript-result";
+          var secondsMatch = String(match.url || "").match(/#at-(\d+)$/);
+          var seconds = secondsMatch ? Number(secondsMatch[1]) : 0;
+          var videoId = String(match.videoId || "");
+          var link = document.createElement("a");
+          link.className = "transcript-result__title";
+          link.textContent = match.title || "Untitled video";
+          if (/^[A-Za-z0-9_-]+$/.test(videoId)) {
+            link.href =
+              "https://www.youtube.com/watch?v=" +
+              encodeURIComponent(videoId) +
+              "&t=" +
+              seconds +
+              "s";
+          } else {
+            link.href = "https://www.youtube.com/";
+          }
+          var channel = document.createElement("p");
+          channel.className = "transcript-result__channel";
+          channel.textContent = match.channel || "Transcript";
+          var excerpt = document.createElement("p");
+          excerpt.className = "transcript-result__excerpt";
+          excerpt.innerHTML = match.excerpt || "";
+          item.append(link, channel, excerpt);
+          list.append(item);
+        });
+        grid.append(list);
+      })
+      .catch(function (error) {
+        if (token !== searchRequestToken || searchScope !== "all") return;
+        console.error("Transcript search failed:", error);
+        summary.textContent = "Transcript search couldn't be loaded.";
+        showMessage("Transcript search isn't available right now. Please try again later.", "warning");
+      });
+  }
+
   function renderSearchResults(query) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     var normalized = normalizeSearchText(query);
+    var token = ++searchRequestToken;
+    if (searchScope === "all") {
+      renderTranscriptResults(normalized, token);
+      return;
+    }
     var themeFilter = document.getElementById("theme-filter");
     var selectedTheme = themeFilter ? themeFilter.value : "";
     if (!normalized && searchScope !== "theme") {
@@ -488,7 +610,12 @@
         });
         var themeMode = searchScope === "theme";
         themeFilter.hidden = !themeMode;
-        searchInput.placeholder = themeMode ? "Search themes or titles" : "Title or channel";
+        searchInput.placeholder =
+          searchScope === "all"
+            ? "Search transcripts"
+            : themeMode
+              ? "Search themes or titles"
+              : "Title or channel";
         renderSearchResults(searchInput.value);
       });
     });

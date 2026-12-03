@@ -17,7 +17,9 @@ Daily dashboard of new videos from the YouTube channels listed in [Youtube Chann
 3. Each feed is fetched with the Python standard library. A transient failure — timeout, connection error, HTTP 429, HTTP 5xx, or a 404 from YouTube's feeds endpoint — is tried up to 5 times with exponential backoff and a little jitter between tries (about 2s, 4s, 8s, and 8s). A channel that still fails, times out, returns invalid XML, or raises an unexpected error is logged and skipped. The other channels are saved, videos already stored for the failed channel stay, and the script still exits successfully so the workflow can publish the data that succeeded. If the channel list itself cannot be read, the script exits with an error and leaves the stored days alone.
 4. Videos are deduped by YouTube video id. The publish time is converted to America/Los_Angeles, and the video is stored under that calendar date. A video that is already stored stays on its original day.
 5. The workflow commits `assets/data/index.json` and `assets/data/days/YYYY-MM-DD.json` so a video remains available after it falls off YouTube's 15-item feed. It commits on top of the latest branch tip. If that push is rejected, it rebases and retries. A conflicting day file is regenerated from the stored days on that tip plus a fresh fetch.
-6. The same workflow builds the Jekyll site and deploys it to GitHub Pages. The page loads today's JSON in the browser, so "today" stays correct in America/Los_Angeles even if the last build was yesterday.
+6. The workflow checks out the transcript catalog and available transcripts from `the-book-of-ai/source`. `scripts/build_transcript_search.py` generates timestamped HTML documents for transcripts present in the catalog; videos without a transcript are skipped.
+7. After Jekyll builds the site, Pagefind indexes only those generated transcript documents. The browser loads matching excerpts on demand, and each result links to its timestamp on YouTube. Transcript text and Pagefind files are generated during the build, not committed to this repository.
+8. The same workflow deploys the site to GitHub Pages. The page loads today's JSON in the browser, so "today" stays correct in America/Los_Angeles even if the last build was yesterday.
 
 ## The site is a [Jekyll](https://jekyllrb.com/) site deployed to GitHub Pages:
 
@@ -60,9 +62,13 @@ python3 scripts/fetch_feeds.py
 bundle config set --local path vendor/bundle
 bundle install
 bundle exec jekyll build
+python3 scripts/build_transcript_search.py --source-dir source --output-dir _site/transcript-search
+npx --yes pagefind@1.6.0 --site _site --glob 'transcript-search/**/*.html'
 ```
 
 On Ruby 3, `jekyll serve` also needs the `webrick` gem (`bundle add webrick`). `bundle install` uses the `github-pages` gem so the local build tracks GitHub Pages. The theme is downloaded from GitHub during the build. The configured base URL is `/youtube-feed-dashboard-ai`.
+
+For local transcript search, first check out `the-book-of-ai/source` into a `source` folder with `sources/youtube/video-id.json` and `sources/youtube/videos/transcripts/`. The Pagefind command uses Node.js and builds the browser index under `_site/pagefind/`.
 
 Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 
@@ -75,6 +81,8 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 `assets/data/search-index.json` holds the deduplicated stored-catalog records used by the dashboard's browser-side Title search: id, title, channel, date, YouTube URL, description, and thumbnail.
 
 Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`; the dashboard Title/Theme scope uses the resulting `themes` field.
+
+The All scope searches transcript files linked from the Book of AI source catalog. It includes only transcripts available at build time; missing transcripts do not block the site build.
 
 ## License
 

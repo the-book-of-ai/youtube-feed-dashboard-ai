@@ -37,12 +37,23 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
 
+      - name: Checkout Book of AI transcript source
+        uses: actions/checkout@v7
+        with:
+          repository: the-book-of-ai/source
+          ref: main
+          path: source
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /sources/youtube/video-id.json
+            /sources/youtube/videos/transcripts/
+
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      - name: Test feed parser
+      - name: Test Python scripts
         run: |
           python -m unittest discover -s tests -v
           bash tests/test_publish_feed_data.sh
@@ -82,6 +93,16 @@ jobs:
           JEKYLL_ENV: production
           JEKYLL_GITHUB_TOKEN: ${{ github.token }}
           JEKYLL_BUILD_REVISION: ${{ steps.feed.outputs.sha }}
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build transcript search index
+        run: |
+          python scripts/build_transcript_search.py --source-dir source --output-dir _site/transcript-search
+          npx --yes pagefind@1.6.0 --site _site --glob 'transcript-search/**/*.html'
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

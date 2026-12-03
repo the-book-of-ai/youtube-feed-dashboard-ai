@@ -12,6 +12,12 @@ Entries use these categories, and versions are ordered newest to oldest:
 - `Security` in case of vulnerabilities.
 - `Deprecated` for soon-to-be removed features.
 
+## [0.4.0] - 2026-12-03
+
+### Added
+
+- An All search scope for available Book of AI transcripts, with matching excerpts linking to the relevant YouTube timestamp. The Pages build generates a split Pagefind index from the source repository.
+
 ## [0.3.0] - 2026-12-01
 
 ### Added

@@ -53,3 +53,4 @@ exclude:
   - LICENSE
   - .github
   - node_modules
+  - source
