@@ -7,29 +7,6 @@ classes:
   - wide
 ---
 
-<section class="dashboard-intro" aria-labelledby="dashboard-intro-title">
-  <h2 id="dashboard-intro-title">Find a video your way</h2>
-  <p class="dashboard-intro__lead">Browse the daily feed or search across titles, themes, and transcripts.</p>
-  <ul class="dashboard-capabilities">
-    <li>
-      <strong>Browse by day</strong>
-      <span>Jump to a date in the feed.</span>
-    </li>
-    <li>
-      <strong>Search titles</strong>
-      <span>Find a title or channel.</span>
-    </li>
-    <li>
-      <strong>Explore themes</strong>
-      <span>Discover videos by topic.</span>
-    </li>
-    <li>
-      <strong>Search with regex</strong>
-      <span>Match patterns in transcripts.</span>
-    </li>
-  </ul>
-</section>
-
 <div id="dashboard" data-baseurl="{{ site.baseurl }}" data-timezone="America/Los_Angeles">
   <div class="dashboard-toolbar">
     <div class="dashboard-day">
@@ -54,6 +31,25 @@ classes:
       </label>
     </div>
   </div>
+
+  <ul class="dashboard-capabilities" aria-label="Ways to explore videos">
+    <li>
+      <strong>Browse by day</strong>
+      <span>Jump to a date in the feed.</span>
+    </li>
+    <li>
+      <strong>Search titles</strong>
+      <span>Find a title or channel.</span>
+    </li>
+    <li>
+      <strong>Explore themes</strong>
+      <span>Discover videos by topic.</span>
+    </li>
+    <li>
+      <strong>Search with regex</strong>
+      <span>Match patterns in transcripts.</span>
+    </li>
+  </ul>
 
   <form id="dashboard-search" class="dashboard-search" role="search">
     <label for="search-query">Search dashboard</label>
