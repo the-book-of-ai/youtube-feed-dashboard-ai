@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "xxkW7kxN5JI",
+      "title": "Why Microsoft made voluntary exit offers",
+      "url": "https://www.youtube.com/shorts/xxkW7kxN5JI",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-03T16:00:07+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/xxkW7kxN5JI/hqdefault.jpg"
+    },
+    {
+      "id": "8ujjkGw97JY",
+      "title": "I Was Wrong About Local AI Security",
+      "url": "https://www.youtube.com/watch?v=8ujjkGw97JY",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-03T15:30:25+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg"
+    },
+    {
+      "id": "wz9xCv_UHts",
+      "title": "How Open Standards Become Real: Lessons from Agent Plugins - Jonathan Hefner, Vercel",
+      "url": "https://www.youtube.com/watch?v=wz9xCv_UHts",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-03T15:00:08+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/wz9xCv_UHts/hqdefault.jpg"
+    },
+    {
+      "id": "IsLxUZpwlSA",
+      "title": "Building Interactive Plugins With MCP Extensions - Martin Au-yeung, OpenAI",
+      "url": "https://www.youtube.com/watch?v=IsLxUZpwlSA",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-03T15:00:00+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/IsLxUZpwlSA/hqdefault.jpg"
+    },
+    {
+      "id": "5cLSqc4i3WY",
+      "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
+      "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-03T14:00:37+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg"
+    },
+    {
+      "id": "q90cWKfItQU",
+      "title": "7 AI Skills You Actually Need",
+      "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-03T12:00:38+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg"
+    }
+  ]
+}

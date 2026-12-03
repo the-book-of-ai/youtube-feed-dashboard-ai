@@ -3,6 +3,24 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "EQHbmhPT4oY",
+      "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
+      "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-03T01:00:26+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/EQHbmhPT4oY/hqdefault.jpg"
+    },
+    {
+      "id": "Zo4hSRXD1Ww",
+      "title": "Closing the Agentic Loop — Kent C. Dodds",
+      "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-02T20:00:22+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/Zo4hSRXD1Ww/hqdefault.jpg"
+    },
+    {
       "id": "z154n4aT5bw",
       "title": "Agent Capability vs Permission",
       "url": "https://www.youtube.com/shorts/z154n4aT5bw",

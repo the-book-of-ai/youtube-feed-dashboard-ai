@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:42:20+00:00",
+  "generated_at": "2026-12-03T17:01:43+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,70 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "xxkW7kxN5JI",
+      "title": "Why Microsoft made voluntary exit offers",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/xxkW7kxN5JI",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/xxkW7kxN5JI/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "5cLSqc4i3WY",
+      "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
+      "channel": "AI Engineer",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "8ujjkGw97JY",
+      "title": "I Was Wrong About Local AI Security",
+      "channel": "Kai",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=8ujjkGw97JY",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "wz9xCv_UHts",
+      "title": "How Open Standards Become Real: Lessons from Agent Plugins - Jonathan Hefner, Vercel",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=wz9xCv_UHts",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wz9xCv_UHts/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "IsLxUZpwlSA",
+      "title": "Building Interactive Plugins With MCP Extensions - Martin Au-yeung, OpenAI",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=IsLxUZpwlSA",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/IsLxUZpwlSA/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
+    },
+    {
+      "id": "q90cWKfItQU",
+      "title": "7 AI Skills You Actually Need",
+      "channel": "IBM Technology",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "L7hEflQAQeg",
       "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
@@ -40,6 +104,28 @@
       "description": "",
       "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "EQHbmhPT4oY",
+      "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
+      "channel": "AI Engineer",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/EQHbmhPT4oY/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "Zo4hSRXD1Ww",
+      "title": "Closing the Agentic Loop — Kent C. Dodds",
+      "channel": "AI Engineer",
+      "date": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/Zo4hSRXD1Ww/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "RftbME3RVM4",
@@ -242,6 +328,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg",
       "themes": [
         "Agents"
+      ]
+    },
+    {
+      "id": "hUCn9ZnXujQ",
+      "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+      "channel": "AI Engineer",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/hUCn9ZnXujQ/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
       ]
     },
     {
