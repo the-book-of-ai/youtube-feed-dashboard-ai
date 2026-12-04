@@ -3,6 +3,33 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "u97zh6Rx8to",
+      "title": "Should This Merge? — Itamar Friedman, Qodo",
+      "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-04T01:00:05+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg"
+    },
+    {
+      "id": "zRCfh7qjHG8",
+      "title": "The Context ft. Byre",
+      "url": "https://www.youtube.com/watch?v=zRCfh7qjHG8",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-03T20:49:37+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/zRCfh7qjHG8/hqdefault.jpg"
+    },
+    {
+      "id": "9myS_IqpAFM",
+      "title": "The Gospel of John, Chapters 1–2 A Bible Study",
+      "url": "https://www.youtube.com/watch?v=9myS_IqpAFM",
+      "channel": "0xSero",
+      "channel_id": "UCeNLqAes-kUMjWksPA6d-BA",
+      "published": "2026-12-03T20:11:01+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/9myS_IqpAFM/hqdefault.jpg"
+    },
+    {
       "id": "sA_DwJE0SM0",
       "title": "20 Nov - MCP Dev Summit Nairobi 2026 Livestream",
       "url": "https://www.youtube.com/watch?v=sA_DwJE0SM0",

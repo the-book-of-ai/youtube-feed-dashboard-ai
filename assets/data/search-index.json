@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:48:36+00:00",
+  "generated_at": "2026-12-04T10:23:39+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "nPVx2GXAG4Y",
+      "title": "The year AI broke math: 2026 in review",
+      "channel": "IBM Technology",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "xxkW7kxN5JI",
       "title": "Why Microsoft made voluntary exit offers",
@@ -29,6 +39,36 @@
       "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
       "description": "",
       "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "9myS_IqpAFM",
+      "title": "The Gospel of John, Chapters 1–2 A Bible Study",
+      "channel": "0xSero",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=9myS_IqpAFM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/9myS_IqpAFM/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "zRCfh7qjHG8",
+      "title": "The Context ft. Byre",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=zRCfh7qjHG8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/zRCfh7qjHG8/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "u97zh6Rx8to",
+      "title": "Should This Merge? — Itamar Friedman, Qodo",
+      "channel": "AI Engineer",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg",
       "themes": []
     },
     {
