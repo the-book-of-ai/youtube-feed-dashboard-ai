@@ -3,6 +3,42 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "XXQ0UUxUV90",
+      "title": "Why Play Matters More Than Productivity",
+      "url": "https://www.youtube.com/shorts/XXQ0UUxUV90",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-04T17:00:10+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg"
+    },
+    {
+      "id": "3P1VIw47tgQ",
+      "title": "What It Actually Costs to Run Qwen 4 Locally?",
+      "url": "https://www.youtube.com/watch?v=3P1VIw47tgQ",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-04T15:30:24+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/3P1VIw47tgQ/hqdefault.jpg"
+    },
+    {
+      "id": "9E-5twUHNTM",
+      "title": "The \"Friday off\" thundering herd",
+      "url": "https://www.youtube.com/shorts/9E-5twUHNTM",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-04T14:00:22+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg"
+    },
+    {
+      "id": "Hs6nyeN5-bw",
+      "title": "Fighting Slop — Ankit Jain, Aviator",
+      "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-04T14:00:02+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg"
+    },
+    {
       "id": "nPVx2GXAG4Y",
       "title": "The year AI broke math: 2026 in review",
       "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",

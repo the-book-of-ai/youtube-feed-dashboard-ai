@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:23:39+00:00",
+  "generated_at": "2026-12-04T19:19:52+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,26 @@
   ],
   "videos": [
     {
+      "id": "XXQ0UUxUV90",
+      "title": "Why Play Matters More Than Productivity",
+      "channel": "IBM Technology",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/XXQ0UUxUV90",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "3P1VIw47tgQ",
+      "title": "What It Actually Costs to Run Qwen 4 Locally?",
+      "channel": "Kai",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=3P1VIw47tgQ",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/3P1VIw47tgQ/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "nPVx2GXAG4Y",
       "title": "The year AI broke math: 2026 in review",
       "channel": "IBM Technology",
@@ -19,6 +39,26 @@
       "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
       "description": "",
       "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "9E-5twUHNTM",
+      "title": "The \"Friday off\" thundering herd",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/9E-5twUHNTM",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "Hs6nyeN5-bw",
+      "title": "Fighting Slop — Ankit Jain, Aviator",
+      "channel": "AI Engineer",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg",
       "themes": []
     },
     {
