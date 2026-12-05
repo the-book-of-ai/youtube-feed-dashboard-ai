@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:00:07+00:00",
+  "generated_at": "2026-12-05T19:26:42+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,16 @@
   ],
   "videos": [
     {
+      "id": "Bhjbe9i5tCs",
+      "title": "Why adopting AI is not like adopting React",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/Bhjbe9i5tCs",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "is-EGZyc8qM",
       "title": "What it Costs to Run ChatGPT Intelligent UI Locally?",
       "channel": "Kai",
@@ -19,6 +29,26 @@
       "url": "https://www.youtube.com/watch?v=is-EGZyc8qM",
       "description": "",
       "thumbnail": "https://i2.ytimg.com/vi/is-EGZyc8qM/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "aTzQHmyQWI0",
+      "title": "We Just Got Looped Qwen 3.8 Flash Next!",
+      "channel": "Kai",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=aTzQHmyQWI0",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/aTzQHmyQWI0/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "JNcLmpm7Gds",
+      "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg",
       "themes": []
     },
     {
@@ -42,16 +72,6 @@
       "themes": []
     },
     {
-      "id": "jluFLznjXSo",
-      "title": "UPDATED: The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
-      "channel": "AI Engineer",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
-      "description": "",
-      "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg",
-      "themes": []
-    },
-    {
       "id": "nPVx2GXAG4Y",
       "title": "The year AI broke math: 2026 in review",
       "channel": "IBM Technology",
@@ -59,6 +79,16 @@
       "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
       "description": "",
       "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "jluFLznjXSo",
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "channel": "AI Engineer",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg",
       "themes": []
     },
     {

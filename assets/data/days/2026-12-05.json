@@ -3,6 +3,33 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "aTzQHmyQWI0",
+      "title": "We Just Got Looped Qwen 3.8 Flash Next!",
+      "url": "https://www.youtube.com/watch?v=aTzQHmyQWI0",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-05T15:30:34+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/aTzQHmyQWI0/hqdefault.jpg"
+    },
+    {
+      "id": "Bhjbe9i5tCs",
+      "title": "Why adopting AI is not like adopting React",
+      "url": "https://www.youtube.com/shorts/Bhjbe9i5tCs",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-05T14:00:31+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg"
+    },
+    {
+      "id": "JNcLmpm7Gds",
+      "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+      "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-05T14:00:24+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg"
+    },
+    {
       "id": "is-EGZyc8qM",
       "title": "What it Costs to Run ChatGPT Intelligent UI Locally?",
       "url": "https://www.youtube.com/watch?v=is-EGZyc8qM",
