@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:19:52+00:00",
+  "generated_at": "2026-12-05T01:58:02+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -32,6 +32,16 @@
       "themes": []
     },
     {
+      "id": "jluFLznjXSo",
+      "title": "UPDATED: The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "channel": "AI Engineer",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "nPVx2GXAG4Y",
       "title": "The year AI broke math: 2026 in review",
       "channel": "IBM Technology",
@@ -49,6 +59,16 @@
       "url": "https://www.youtube.com/shorts/9E-5twUHNTM",
       "description": "",
       "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "OU0iA4Xo3Xw",
+      "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+      "channel": "AI Engineer",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/OU0iA4Xo3Xw/hqdefault.jpg",
       "themes": []
     },
     {
