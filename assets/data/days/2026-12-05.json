@@ -3,6 +3,24 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "foA3Iio0Uzs",
+      "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
+      "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-05T21:06:21+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/foA3Iio0Uzs/hqdefault.jpg"
+    },
+    {
+      "id": "QMtY2ZVLyUY",
+      "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+      "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-05T20:00:06+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/QMtY2ZVLyUY/hqdefault.jpg"
+    },
+    {
       "id": "aTzQHmyQWI0",
       "title": "We Just Got Looped Qwen 3.8 Flash Next!",
       "url": "https://www.youtube.com/watch?v=aTzQHmyQWI0",

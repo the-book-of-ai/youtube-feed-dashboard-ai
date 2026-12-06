@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:26:42+00:00",
+  "generated_at": "2026-12-06T01:06:03+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -49,6 +49,28 @@
       "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
       "description": "",
       "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "QMtY2ZVLyUY",
+      "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+      "channel": "AI Engineer",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QMtY2ZVLyUY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "foA3Iio0Uzs",
+      "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
+      "channel": "AI Engineer",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/foA3Iio0Uzs/hqdefault.jpg",
       "themes": []
     },
     {
