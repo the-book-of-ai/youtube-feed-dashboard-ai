@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:10:19+00:00",
+  "generated_at": "2026-12-06T18:04:15+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,42 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "TmtNq5pELvk",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "channel": "IBM Technology",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "u-Gy1PQ4dYw",
+      "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+      "channel": "AI Engineer",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/u-Gy1PQ4dYw/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Inference",
+        "Coding"
+      ]
+    },
+    {
+      "id": "wrSRYBGGgaU",
+      "title": "Anthropic Didn't Just Break Encryption. It Broke Something Worse.",
+      "channel": "Kai",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=wrSRYBGGgaU",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/wrSRYBGGgaU/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "Bhjbe9i5tCs",
       "title": "Why adopting AI is not like adopting React",

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "wrSRYBGGgaU",
+      "title": "Anthropic Didn't Just Break Encryption. It Broke Something Worse.",
+      "url": "https://www.youtube.com/watch?v=wrSRYBGGgaU",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-06T15:30:01+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/wrSRYBGGgaU/hqdefault.jpg"
+    },
+    {
+      "id": "u-Gy1PQ4dYw",
+      "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+      "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-06T14:00:30+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/u-Gy1PQ4dYw/hqdefault.jpg"
+    },
+    {
+      "id": "TmtNq5pELvk",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-06T12:00:05+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg"
+    }
+  ]
+}
