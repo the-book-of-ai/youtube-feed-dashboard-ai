@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:04:15+00:00",
+  "generated_at": "2026-12-07T00:29:15+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -22,6 +22,16 @@
       "themes": [
         "Agents"
       ]
+    },
+    {
+      "id": "_uyN-ie7L9g",
+      "title": "Machine Trust — CJ Avilla, Anthropic",
+      "channel": "AI Engineer",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/_uyN-ie7L9g/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "u-Gy1PQ4dYw",

@@ -3,6 +3,15 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "_uyN-ie7L9g",
+      "title": "Machine Trust — CJ Avilla, Anthropic",
+      "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-06T20:00:30+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/_uyN-ie7L9g/hqdefault.jpg"
+    },
+    {
       "id": "wrSRYBGGgaU",
       "title": "Anthropic Didn't Just Break Encryption. It Broke Something Worse.",
       "url": "https://www.youtube.com/watch?v=wrSRYBGGgaU",
