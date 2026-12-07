@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "ZwgpQoF6094",
+      "title": "Why Satya Nadella loves decision models",
+      "url": "https://www.youtube.com/shorts/ZwgpQoF6094",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-07T15:30:03+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/ZwgpQoF6094/hqdefault.jpg"
+    },
+    {
+      "id": "QFWxR4Hcczc",
+      "title": "Qwen 4 35B Runs on a 16GB Mac Mini. It Shouldn't",
+      "url": "https://www.youtube.com/watch?v=QFWxR4Hcczc",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-07T15:30:00+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/QFWxR4Hcczc/hqdefault.jpg"
+    },
+    {
+      "id": "fbse-wWIjGQ",
+      "title": "Keynote: Abstractions Are Dead, Long Live Abstractions - Shadaj Laddad, AWS",
+      "url": "https://www.youtube.com/watch?v=fbse-wWIjGQ",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-07T15:00:29+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg"
+    },
+    {
+      "id": "UZsgAXhuc6Y",
+      "title": "Bridging Agentic Reasoning and Deterministic Execution - Marcio Klepacz, ComparaCAR",
+      "url": "https://www.youtube.com/watch?v=UZsgAXhuc6Y",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-07T15:00:27+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/UZsgAXhuc6Y/hqdefault.jpg"
+    },
+    {
+      "id": "eSPm7I2bm1M",
+      "title": "Evolution, not Revolution: How MCP is Reshaping OAuth - Aaron Parecki, Okta",
+      "url": "https://www.youtube.com/watch?v=eSPm7I2bm1M",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-07T15:00:17+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/eSPm7I2bm1M/hqdefault.jpg"
+    },
+    {
+      "id": "ovEpyYxKJPg",
+      "title": "Who Watches the On-Call Agent? - Neelakshi Soni, Meta",
+      "url": "https://www.youtube.com/watch?v=ovEpyYxKJPg",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-07T15:00:04+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/ovEpyYxKJPg/hqdefault.jpg"
+    },
+    {
+      "id": "BLXKd0IUqM8",
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+      "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-07T14:00:05+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/BLXKd0IUqM8/hqdefault.jpg"
+    },
+    {
+      "id": "npeTPuhI454",
+      "title": "Recursive Self-Improvement: What's the actual evidence?",
+      "url": "https://www.youtube.com/watch?v=npeTPuhI454",
+      "channel": "Julia Turc",
+      "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
+      "published": "2026-12-07T13:00:06+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/npeTPuhI454/hqdefault.jpg"
+    },
+    {
+      "id": "ueLPr_YjAnY",
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+      "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-07T12:00:14+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg"
+    }
+  ]
+}

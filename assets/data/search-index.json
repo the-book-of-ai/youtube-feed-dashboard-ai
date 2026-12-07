@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:49:20+00:00",
+  "generated_at": "2026-12-07T18:45:29+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,107 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "ZwgpQoF6094",
+      "title": "Why Satya Nadella loves decision models",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/ZwgpQoF6094",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ZwgpQoF6094/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "ovEpyYxKJPg",
+      "title": "Who Watches the On-Call Agent? - Neelakshi Soni, Meta",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=ovEpyYxKJPg",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/ovEpyYxKJPg/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "npeTPuhI454",
+      "title": "Recursive Self-Improvement: What's the actual evidence?",
+      "channel": "Julia Turc",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=npeTPuhI454",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/npeTPuhI454/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "QFWxR4Hcczc",
+      "title": "Qwen 4 35B Runs on a 16GB Mac Mini. It Shouldn't",
+      "channel": "Kai",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=QFWxR4Hcczc",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/QFWxR4Hcczc/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "BLXKd0IUqM8",
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+      "channel": "AI Engineer",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/BLXKd0IUqM8/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "fbse-wWIjGQ",
+      "title": "Keynote: Abstractions Are Dead, Long Live Abstractions - Shadaj Laddad, AWS",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=fbse-wWIjGQ",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "eSPm7I2bm1M",
+      "title": "Evolution, not Revolution: How MCP is Reshaping OAuth - Aaron Parecki, Okta",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=eSPm7I2bm1M",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/eSPm7I2bm1M/hqdefault.jpg",
+      "themes": [
+        "MCP"
+      ]
+    },
+    {
+      "id": "ueLPr_YjAnY",
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+      "channel": "IBM Technology",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
+    {
+      "id": "UZsgAXhuc6Y",
+      "title": "Bridging Agentic Reasoning and Deterministic Execution - Marcio Klepacz, ComparaCAR",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=UZsgAXhuc6Y",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/UZsgAXhuc6Y/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "TmtNq5pELvk",
       "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
