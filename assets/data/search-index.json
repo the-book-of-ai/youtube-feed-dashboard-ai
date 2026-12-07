@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:45:29+00:00",
+  "generated_at": "2026-12-07T23:08:16+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -73,6 +73,16 @@
       "url": "https://www.youtube.com/watch?v=fbse-wWIjGQ",
       "description": "",
       "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "AnUH-wLTizU",
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/AnUH-wLTizU/hqdefault.jpg",
       "themes": []
     },
     {
