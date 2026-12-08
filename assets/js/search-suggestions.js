@@ -1,6 +1,26 @@
 (function () {
   "use strict";
 
+  var STOPWORDS = Object.create(null);
+  [
+    "about", "above", "after", "again", "against", "all", "and", "any", "are",
+    "because", "been", "before", "being", "below", "between", "both", "but",
+    "can", "could", "did", "does", "doing", "don", "down", "during", "each",
+    "few", "for", "from", "further", "get", "got", "had", "has", "have",
+    "having", "her", "here", "hers", "herself", "him", "himself", "his", "how",
+    "into", "its", "itself", "just", "know", "like", "make", "more", "most",
+    "myself", "nor", "not", "now", "off", "once", "one", "only", "other",
+    "our", "ours", "ourselves", "out", "over", "own", "really", "right",
+    "same", "say", "see", "she", "should", "some", "such", "take", "than",
+    "that", "the", "their", "theirs", "them", "themselves", "then", "there",
+    "these", "they", "thing", "think", "this", "those", "through", "too",
+    "under", "until", "use", "very", "want", "was", "way", "well", "were",
+    "what", "when", "where", "which", "while", "who", "whom", "why", "will",
+    "with", "would", "you", "your", "yours", "yourself", "yourselves"
+  ].forEach(function (word) {
+    STOPWORDS[word] = true;
+  });
+
   function normalize(value) {
     return String(value || "")
       .toLowerCase()
@@ -51,19 +71,20 @@
     var candidates = Object.create(null);
     (vocabulary || []).forEach(function (entry) {
       var term = normalize(typeof entry === "string" ? entry : entry.term);
-      if (!term || term.indexOf(" ") !== -1) return;
+      if (!term || term.indexOf(" ") !== -1 || term.length < 3 || STOPWORDS[term]) return;
       var count = typeof entry === "string" ? 1 : Number(entry.count) || 1;
       if (!candidates[term] || candidates[term] < count) candidates[term] = count;
     });
 
     var changed = false;
     var corrected = words.map(function (word) {
-      if (candidates[word] || word.length < 4) return word;
+      if (candidates[word] || STOPWORDS[word] || word.length < 3) return word;
       var maxDistance = word.length > 6 ? 2 : 1;
       var bestTerm = "";
       var bestDistance = maxDistance + 1;
       var bestCount = -1;
       Object.keys(candidates).forEach(function (candidate) {
+        if (word.length === 3 && candidate.length !== 3) return;
         if (Math.abs(candidate.length - word.length) > maxDistance) return;
         var distance = editDistance(word, candidate, maxDistance);
         if (
@@ -83,7 +104,7 @@
     return changed ? corrected.join(" ") : "";
   }
 
-  var api = { suggest: suggest };
+  var api = { suggest: suggest, isStopword: function (word) { return Boolean(STOPWORDS[word]); } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.SearchSuggestions = api;
 })();

@@ -19,6 +19,8 @@
   var pagefindPromise = null;
   var transcriptVocabularyPromise = null;
   var regexWorker = null;
+  var regexWorkerBusy = false;
+  var searchDebounceTimer = null;
   var regexDebounceTimer = null;
   var regexRequestTimer = null;
   var searchScope = "all";
@@ -26,6 +28,7 @@
   var currentDate = null;
   var requestToken = 0;
   var searchRequestToken = 0;
+  var TITLE_PAGE_SIZE = 48;
 
   function siteRoot() {
     var raw = dashboard.getAttribute("data-baseurl") || "";
@@ -248,10 +251,13 @@
 
   function localSearchVocabulary(videos) {
     var counts = Object.create(null);
+    var isStopword = window.SearchSuggestions && window.SearchSuggestions.isStopword;
     (videos || []).forEach(function (video) {
       var text = [video.title, video.channel, video.description].join(" ");
       normalizeSearchText(text).split(/[^a-z0-9]+/).forEach(function (term) {
-        if (term.length >= 2) counts[term] = (counts[term] || 0) + 1;
+        if (term.length >= 3 && (!isStopword || !isStopword(term))) {
+          counts[term] = (counts[term] || 0) + 1;
+        }
       });
     });
     return Object.keys(counts).map(function (term) {
@@ -270,7 +276,10 @@
           if (!data || !Array.isArray(data.terms)) {
             throw new Error("Transcript search vocabulary has an invalid format.");
           }
-          return data.terms;
+          return {
+            terms: data.terms,
+            themes: data.themes && typeof data.themes === "object" ? data.themes : {},
+          };
         })
         .catch(function (error) {
           transcriptVocabularyPromise = null;
@@ -280,31 +289,33 @@
     return transcriptVocabularyPromise;
   }
 
-  function showSearchEmpty(query, token, videos, suggestionsEnabled) {
+  function showSearchEmpty(query, token, videos, suggestionsEnabled, selectedTheme) {
     var message = searchScope === "title" ? "No matching videos." :
       searchScope === "transcripts" ? "No matching transcript passages." :
       "No matching videos or transcript passages.";
     var container = showEmpty(message, "Clear filters", function () {
       document.getElementById("search-clear").click();
     });
-    if (suggestionsEnabled === false) return;
+    if (suggestionsEnabled === false || !window.SearchSuggestions) return;
     var metadataVocabulary = localSearchVocabulary(videos);
     var transcriptVocabulary = searchScope === "title"
-      ? Promise.resolve([])
+      ? Promise.resolve({ terms: [], themes: {} })
       : loadTranscriptVocabulary();
     transcriptVocabulary
-      .then(function (transcriptVocabulary) {
+      .then(function (vocab) {
         if (token !== searchRequestToken) return;
+        var themeTerms = selectedTheme && vocab.themes && Array.isArray(vocab.themes[selectedTheme])
+          ? vocab.themes[selectedTheme]
+          : vocab.terms;
         var suggestion = window.SearchSuggestions.suggest(
           query,
-          metadataVocabulary.concat(transcriptVocabulary)
+          metadataVocabulary.concat(themeTerms)
         );
         appendSearchSuggestion(container, suggestion, token);
       })
       .catch(function (error) {
         if (token !== searchRequestToken) return;
-        console.error("Search suggestions failed to load:", error);
-        showMessage("Transcript spelling suggestions aren't available right now.", "warning");
+        console.warn("Transcript spelling vocabulary unavailable; falling back to catalog terms.", error);
         appendSearchSuggestion(
           container,
           window.SearchSuggestions.suggest(query, metadataVocabulary),
@@ -324,7 +335,8 @@
       var input = document.getElementById("search-query");
       input.value = suggestion;
       document.getElementById("search-clear").hidden = false;
-      renderSearchResults(suggestion);
+      renderSearchResults(suggestion, { historyMode: "push" });
+      input.focus({ preventScroll: true });
     });
     var suggestionNote = document.createElement("p");
     suggestionNote.append(suggestionButton);
@@ -455,21 +467,103 @@
     return pagefindPromise;
   }
 
-  function cancelRegexSearch() {
-    if (regexDebounceTimer) clearTimeout(regexDebounceTimer);
-    if (regexRequestTimer) clearTimeout(regexRequestTimer);
-    if (regexWorker) regexWorker.terminate();
-    regexDebounceTimer = null;
-    regexRequestTimer = null;
-    regexWorker = null;
+  function cancelPlainSearch() {
+    if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = null;
   }
 
-  function renderTranscriptResults(query, token, titles, allowedIds) {
+  function cancelRegexSearch(forceTerminate) {
+    if (regexDebounceTimer) clearTimeout(regexDebounceTimer);
+    if (regexRequestTimer) clearTimeout(regexRequestTimer);
+    if (regexWorker && (forceTerminate || regexWorkerBusy)) {
+      regexWorker.terminate();
+      regexWorker = null;
+      regexWorkerBusy = false;
+    }
+    regexDebounceTimer = null;
+    regexRequestTimer = null;
+  }
+
+  function appendSanitizedExcerpt(target, rawHtml) {
+    var htmlText = String(rawHtml || "");
+    if (!htmlText) return;
+    if (typeof DOMParser !== "function") {
+      target.textContent = htmlText.replace(/<[^>]+>/g, "");
+      return;
+    }
+    var parsed = new DOMParser().parseFromString(htmlText, "text/html");
+    function appendNodes(parent, destination) {
+      Array.prototype.forEach.call(parent.childNodes, function (node) {
+        if (node.nodeType === 3) {
+          destination.append(document.createTextNode(node.nodeValue || ""));
+        } else if (node.nodeType === 1) {
+          if (node.nodeName === "MARK") {
+            var mark = document.createElement("mark");
+            mark.textContent = node.textContent || "";
+            destination.append(mark);
+          } else {
+            appendNodes(node, destination);
+          }
+        }
+      });
+    }
+    appendNodes(parsed.body, target);
+  }
+
+  function appendTranscriptMatches(matches, document, allowedIds) {
+    if (allowedIds && !allowedIds.has(document.meta && document.meta.video_id)) return;
+    var subResults = Array.isArray(document.sub_results) ? document.sub_results : [];
+    if (subResults.length) {
+      subResults.slice(0, 5).forEach(function (subResult) {
+        if (matches.length >= 20) return;
+        matches.push({
+          title: document.meta && document.meta.title,
+          channel: document.meta && document.meta.channel,
+          videoId: document.meta && document.meta.video_id,
+          url: subResult.url,
+          excerpt: subResult.excerpt,
+        });
+      });
+    } else if (matches.length < 20) {
+      matches.push({
+        title: document.meta && document.meta.title,
+        channel: document.meta && document.meta.channel,
+        videoId: document.meta && document.meta.video_id,
+        url: document.url,
+        excerpt: document.excerpt,
+      });
+    }
+  }
+
+  async function collectTranscriptMatches(results, allowedIds, token) {
+    var matches = [];
+    var batchSize = allowedIds ? 15 : 10;
+    for (var offset = 0; offset < results.length && matches.length < 20; offset += batchSize) {
+      if (token !== searchRequestToken || regexMode || searchScope === "title") return null;
+      var batch = results.slice(offset, offset + batchSize);
+      var documents = await Promise.all(batch.map(function (result) {
+        return result.data();
+      }));
+      if (token !== searchRequestToken || regexMode || searchScope === "title") return null;
+      for (var i = 0; i < documents.length && matches.length < 20; i += 1) {
+        appendTranscriptMatches(matches, documents[i], allowedIds);
+      }
+    }
+    return matches;
+  }
+
+  function renderTranscriptResults(query, token, titles, allowedIds, eligible, selectedTheme) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     if (!query) {
       summary.textContent = "";
       if (currentDate) showDate(currentDate, false);
+      return;
+    }
+    if (allowedIds && allowedIds.size === 0) {
+      if (!titles.length) {
+        showSearchEmpty(query, token, eligible, true, selectedTheme);
+      }
       return;
     }
     showSkeletons("Searching transcripts…");
@@ -480,45 +574,24 @@
         return api.search(query);
       })
       .then(function (search) {
-        return Promise.all(
-          search.results.slice(0, allowedIds ? search.results.length : 20).map(function (result) {
-            return result.data();
-          })
-        );
+        if (token !== searchRequestToken || regexMode || searchScope === "title") return null;
+        return collectTranscriptMatches(search.results || [], allowedIds, token);
       })
-      .then(function (documents) {
+      .then(function (matches) {
+        if (matches === null) return;
         if (token !== searchRequestToken || regexMode || searchScope === "title") return;
-        var matches = [];
-        documents.forEach(function (document) {
-          if (allowedIds && !allowedIds.has(document.meta && document.meta.video_id)) return;
-          var subResults = Array.isArray(document.sub_results) ? document.sub_results : [];
-          if (subResults.length) {
-            subResults.forEach(function (subResult) {
-              matches.push({
-                title: document.meta && document.meta.title,
-                channel: document.meta && document.meta.channel,
-                videoId: document.meta && document.meta.video_id,
-                url: subResult.url,
-                excerpt: subResult.excerpt,
-              });
-            });
-          } else {
-            matches.push({
-              title: document.meta && document.meta.title,
-              channel: document.meta && document.meta.channel,
-              videoId: document.meta && document.meta.video_id,
-              url: document.url,
-              excerpt: document.excerpt,
-            });
-          }
-        });
-        matches = matches.slice(0, 20);
         if (!titles.length && !matches.length) {
-          showSearchEmpty(query, token, titles);
+          showSearchEmpty(query, token, eligible, true, selectedTheme);
           return;
         }
-        summary.textContent = titles.length + " title matches; " + matches.length +
-          (matches.length === 20 ? " transcript matches shown (limit 20)." : " transcript matches.");
+        if (searchScope === "transcripts") {
+          summary.textContent = matches.length +
+            (matches.length === 20 ? " transcript matches shown (limit 20)." :
+              matches.length === 1 ? " transcript match." : " transcript matches.");
+        } else {
+          summary.textContent = titles.length + " title matches; " + matches.length +
+            (matches.length === 20 ? " transcript matches shown (limit 20)." : " transcript matches.");
+        }
         grid.replaceChildren();
         grid.setAttribute("aria-busy", "false");
         renderTitleVideos(titles);
@@ -550,7 +623,7 @@
           channel.textContent = match.channel || "Transcript";
           var excerpt = document.createElement("p");
           excerpt.className = "transcript-result__excerpt";
-          excerpt.innerHTML = match.excerpt || "";
+          appendSanitizedExcerpt(excerpt, match.excerpt);
           item.append(link, channel, excerpt);
           list.append(item);
         });
@@ -569,10 +642,10 @@
       });
   }
 
-  function renderRegexResults(query, token, videos, allowedIds) {
+  function renderRegexResults(query, token, videos, allowedIds, selectedTheme) {
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
-    cancelRegexSearch();
+    cancelRegexSearch(false);
     if (!query) {
       summary.textContent = "";
       grid.replaceChildren();
@@ -583,16 +656,20 @@
     showSkeletons("Searching…");
     showMessage("");
     regexDebounceTimer = setTimeout(function () {
-      regexWorker = new Worker(siteRoot() + "/assets/js/regex-search-worker.js");
+      if (!regexWorker) {
+        regexWorker = new Worker(siteRoot() + "/assets/js/regex-search-worker.js");
+      }
+      regexWorkerBusy = true;
       regexWorker.onmessage = function (event) {
+        if (event.data.requestToken !== token || token !== searchRequestToken || !regexMode) return;
         if (regexRequestTimer) clearTimeout(regexRequestTimer);
         regexRequestTimer = null;
-        if (token !== searchRequestToken || !regexMode) return;
         if (event.data.ready) {
           regexRequestTimer = setTimeout(function () {
             if (token !== searchRequestToken || !regexMode) return;
-            regexWorker.terminate();
+            if (regexWorker) regexWorker.terminate();
             regexWorker = null;
+            regexWorkerBusy = false;
             regexRequestTimer = null;
             grid.setAttribute("aria-busy", "false");
             grid.replaceChildren();
@@ -601,8 +678,7 @@
           }, 1500);
           return;
         }
-        regexWorker.terminate();
-        regexWorker = null;
+        regexWorkerBusy = false;
         if (event.data.error) {
           grid.setAttribute("aria-busy", "false");
           grid.replaceChildren();
@@ -619,12 +695,20 @@
         var matches = event.data.results || [];
         var titles = event.data.titles || [];
         if (!matches.length && !titles.length) {
-          showSearchEmpty(normalized, token, eligible, false);
+          showSearchEmpty(query, token, videos, false, selectedTheme);
           return;
         }
-        summary.textContent = event.data.truncated
-          ? titles.length + " title matches; showing the first 50 transcript matches."
-          : titles.length + " title matches; " + matches.length + " transcript matches.";
+        if (searchScope === "title") {
+          summary.textContent = titles.length + (titles.length === 1 ? " search result." : " search results.");
+        } else if (searchScope === "transcripts") {
+          summary.textContent = event.data.truncated
+            ? "Showing the first 50 transcript matches."
+            : matches.length + (matches.length === 1 ? " transcript match." : " transcript matches.");
+        } else {
+          summary.textContent = event.data.truncated
+            ? titles.length + " title matches; showing the first 50 transcript matches."
+            : titles.length + " title matches; " + matches.length + " transcript matches.";
+        }
         grid.replaceChildren();
         grid.setAttribute("aria-busy", "false");
         renderTitleVideos(titles);
@@ -677,6 +761,7 @@
         regexRequestTimer = null;
         if (regexWorker) regexWorker.terminate();
         regexWorker = null;
+        regexWorkerBusy = false;
         if (token !== searchRequestToken || !regexMode) return;
         console.error("Transcript regex search failed:", event.message);
         grid.setAttribute("aria-busy", "false");
@@ -685,6 +770,7 @@
         showMessage("Transcript search isn't available right now. Please try again later.", "warning");
       };
       regexWorker.postMessage({
+        requestToken: token,
         query: query,
         scope: searchScope,
         videos: videos,
@@ -693,8 +779,9 @@
       });
       regexRequestTimer = setTimeout(function () {
         if (token !== searchRequestToken || !regexMode) return;
-        regexWorker.terminate();
+        if (regexWorker) regexWorker.terminate();
         regexWorker = null;
+        regexWorkerBusy = false;
         regexRequestTimer = null;
         grid.setAttribute("aria-busy", "false");
         grid.replaceChildren();
@@ -704,21 +791,41 @@
     }, 250);
   }
 
-  function renderSearchResults(query) {
+  function syncSearchUrl(query, selectedTheme, historyMode) {
+    if (historyMode === "none") return;
+    var params = new URLSearchParams();
+    var trimmed = String(query || "").trim();
+    if (trimmed) params.set("q", trimmed);
+    if (searchScope !== "all") params.set("scope", searchScope);
+    if (selectedTheme) params.set("theme", selectedTheme);
+    if (regexMode && trimmed) params.set("regex", "1");
+    var searchString = params.toString();
+    var next = location.pathname + (searchString ? "?" + searchString : "");
+    var current = location.pathname + location.search + location.hash;
+    if (next !== current) {
+      if (historyMode === "push") history.pushState({ search: searchString }, "", next);
+      else history.replaceState({ search: searchString }, "", next);
+    }
+  }
+
+  function renderSearchResults(query, options) {
+    var historyMode = options && options.historyMode ? options.historyMode : "replace";
     var grid = document.getElementById("video-grid");
     var summary = document.getElementById("day-summary");
     var normalized = normalizeSearchText(query);
     var token = ++searchRequestToken;
     ++requestToken;
     showMessage("");
-    cancelRegexSearch();
+    cancelPlainSearch();
+    cancelRegexSearch(false);
     var themeFilter = document.getElementById("theme-filter");
     var selectedTheme = themeFilter ? themeFilter.value : "";
     if (!normalized && !selectedTheme) {
       summary.textContent = "";
-      if (currentDate) showDate(currentDate, false);
+      if (currentDate) showDate(currentDate, true);
       return;
     }
+    syncSearchUrl(query, selectedTheme, historyMode);
     if (!searchData) {
       grid.setAttribute("aria-busy", "false");
       grid.replaceChildren();
@@ -733,21 +840,25 @@
       ? new Set(eligible.map(function (video) { return video.id; }))
       : null;
     if (regexMode && query.trim()) {
-      renderRegexResults(query.trim(), token, eligible, allowedIds);
+      renderRegexResults(query.trim(), token, eligible, allowedIds, selectedTheme);
       return;
     }
-    var terms = normalized.split(" ");
-    var videos = searchScope === "transcripts" ? [] : eligible.filter(function (video) {
-      if (!normalized) return true;
-      var haystack = normalizeSearchText(
-        video.title + " " + video.channel + " " + (video.description || "")
-      );
-      return terms.every(function (term) {
-        return haystack.indexOf(term) !== -1;
-      });
-    });
+    var videos = searchScope === "transcripts" ? [] : (
+      normalized
+        ? (window.CatalogSearch
+          ? window.CatalogSearch.search(eligible, query)
+          : eligible.filter(function (video) {
+            var haystack = normalizeSearchText(
+              video.title + " " + video.channel + " " + (video.description || "")
+            );
+            return normalized.split(" ").every(function (term) {
+              return haystack.indexOf(term) !== -1;
+            });
+          }))
+        : eligible
+    );
     if (normalized && searchScope !== "title") {
-      renderTranscriptResults(normalized, token, videos, allowedIds);
+      renderTranscriptResults(normalized, token, videos, allowedIds, eligible, selectedTheme);
       return;
     }
     if (!normalized && searchScope === "transcripts") {
@@ -757,7 +868,7 @@
       return;
     }
     if (!videos.length) {
-      showSearchEmpty();
+      showSearchEmpty(normalized, token, eligible, true, selectedTheme);
       return;
     }
     summary.textContent = videos.length
@@ -768,48 +879,82 @@
     renderTitleVideos(videos);
   }
 
+  function createTitleVideoCard(video) {
+    var watch = safeHttps(video.url, "video");
+    if (!watch && video.id) watch = "https://www.youtube.com/watch?v=" + encodeURIComponent(video.id);
+    var thumb = safeHttps(video.thumbnail, "image");
+    var item = document.createElement("li");
+    item.className = "video-card";
+    var link = document.createElement("a");
+    link.className = "video-card__link";
+    link.href = watch || "https://www.youtube.com/";
+    var frame = document.createElement("span");
+    frame.className = "video-card__thumb";
+    if (thumb) {
+      var img = document.createElement("img");
+      img.src = thumb;
+      img.alt = "";
+      img.loading = "lazy";
+      img.decoding = "async";
+      frame.append(img);
+    }
+    var body = document.createElement("span");
+    body.className = "video-card__body";
+    var title = document.createElement("h3");
+    title.className = "video-card__title";
+    title.textContent = video.title || "Untitled video";
+    var channel = document.createElement("p");
+    channel.className = "video-card__channel";
+    channel.textContent = video.channel || "Unknown channel";
+    var date = document.createElement("p");
+    date.className = "video-card__time";
+    date.textContent = video.date ? formatLong(video.date) : "";
+    body.append(title, channel, date);
+    link.append(frame, body);
+    item.append(link);
+    return item;
+  }
+
   function renderTitleVideos(videos) {
     var grid = document.getElementById("video-grid");
     if (!videos.length) return;
 
     var list = document.createElement("ul");
     list.className = "video-grid";
-    videos.forEach(function (video) {
-      var watch = safeHttps(video.url, "video");
-      if (!watch && video.id) watch = "https://www.youtube.com/watch?v=" + encodeURIComponent(video.id);
-      var thumb = safeHttps(video.thumbnail, "image");
-      var item = document.createElement("li");
-      item.className = "video-card";
-      var link = document.createElement("a");
-      link.className = "video-card__link";
-      link.href = watch || "https://www.youtube.com/";
-      var frame = document.createElement("span");
-      frame.className = "video-card__thumb";
-      if (thumb) {
-        var img = document.createElement("img");
-        img.src = thumb;
-        img.alt = "";
-        img.loading = "lazy";
-        img.decoding = "async";
-        frame.append(img);
+    var rendered = 0;
+
+    function appendBatch() {
+      var nextEnd = Math.min(videos.length, rendered + TITLE_PAGE_SIZE);
+      for (; rendered < nextEnd; rendered += 1) {
+        list.append(createTitleVideoCard(videos[rendered]));
       }
-      var body = document.createElement("span");
-      body.className = "video-card__body";
-      var title = document.createElement("h3");
-      title.className = "video-card__title";
-      title.textContent = video.title || "Untitled video";
-      var channel = document.createElement("p");
-      channel.className = "video-card__channel";
-      channel.textContent = video.channel || "Unknown channel";
-      var date = document.createElement("p");
-      date.className = "video-card__time";
-      date.textContent = video.date ? formatLong(video.date) : "";
-      body.append(title, channel, date);
-      link.append(frame, body);
-      item.append(link);
-      list.append(item);
-    });
+    }
+
+    appendBatch();
     grid.append(list);
+
+    if (rendered < videos.length) {
+      var moreWrap = document.createElement("div");
+      moreWrap.className = "dashboard-more";
+      var moreButton = document.createElement("button");
+      moreButton.type = "button";
+      moreButton.className = "btn btn--light-outline";
+      function updateLabel() {
+        var remaining = videos.length - rendered;
+        moreButton.textContent = "Show more videos (" + remaining + " remaining)";
+      }
+      updateLabel();
+      moreButton.addEventListener("click", function () {
+        appendBatch();
+        if (rendered >= videos.length) {
+          moreWrap.remove();
+        } else {
+          updateLabel();
+        }
+      });
+      moreWrap.append(moreButton);
+      grid.append(moreWrap);
+    }
   }
 
   function renderChannels() {
@@ -879,14 +1024,15 @@
 
   function setUrl(date) {
     var hash = date === todayISO() ? "" : "#" + date;
-    var next = location.pathname + location.search + hash;
+    var next = location.pathname + hash;
     var current = location.pathname + location.search + location.hash;
     if (next !== current) history.pushState({ date: date }, "", next);
   }
 
   async function showDate(date, push) {
     ++searchRequestToken;
-    cancelRegexSearch();
+    cancelPlainSearch();
+    cancelRegexSearch(false);
     date = clampDate(date);
     currentDate = date;
     updateChrome(date);
@@ -925,6 +1071,43 @@
     if (next) showDate(next, true);
   }
 
+  function applySearchControls(query, scope, theme, regex) {
+    var searchInput = document.getElementById("search-query");
+    var searchClear = document.getElementById("search-clear");
+    var regexToggle = document.getElementById("search-regex");
+    var themeFilter = document.getElementById("theme-filter");
+    searchScope = scope === "title" || scope === "transcripts" ? scope : "all";
+    regexMode = Boolean(regex);
+    searchInput.value = query || "";
+    if (themeFilter) {
+      var hasOption = Array.prototype.some.call(themeFilter.options, function (option) {
+        return option.value === theme;
+      });
+      themeFilter.value = hasOption ? theme : "";
+    }
+    regexToggle.setAttribute("aria-pressed", regexMode ? "true" : "false");
+    document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
+      var active = scopeButton.getAttribute("data-search-scope") === searchScope;
+      scopeButton.classList.toggle("btn--primary", active);
+      scopeButton.classList.toggle("btn--light-outline", !active);
+      scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    searchInput.placeholder =
+      searchScope === "title" ? "Search titles or channels" :
+      searchScope === "transcripts" ? "Search transcripts" :
+      "Search titles, channels, or transcripts";
+    searchClear.hidden = !searchInput.value && !(themeFilter && themeFilter.value);
+  }
+
+  function readSearchParams() {
+    var params = new URLSearchParams(location.search);
+    var q = params.get("q") || "";
+    var scope = params.get("scope") || "all";
+    var theme = params.get("theme") || "";
+    var regex = params.get("regex") === "1";
+    return { q: q, scope: scope, theme: theme, regex: regex, active: Boolean(q.trim() || theme) };
+  }
+
   function bind() {
     var searchForm = document.getElementById("dashboard-search");
     var searchInput = document.getElementById("search-query");
@@ -933,52 +1116,49 @@
     var themeFilter = document.getElementById("theme-filter");
     document.querySelectorAll("[data-search-scope]").forEach(function (button) {
       button.addEventListener("click", function () {
-        searchScope = button.getAttribute("data-search-scope");
-        document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
-          var active = scopeButton === button;
-          scopeButton.classList.toggle("btn--primary", active);
-          scopeButton.classList.toggle("btn--light-outline", !active);
-          scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
-        });
-        searchInput.placeholder =
-          searchScope === "title" ? "Search titles or channels" :
-          searchScope === "transcripts" ? "Search transcripts" :
-          "Search titles, channels, or transcripts";
-        renderSearchResults(searchInput.value);
+        applySearchControls(
+          searchInput.value,
+          button.getAttribute("data-search-scope"),
+          themeFilter.value,
+          regexMode
+        );
+        renderSearchResults(searchInput.value, { historyMode: "push" });
       });
     });
     themeFilter.addEventListener("change", function () {
       searchClear.hidden = !searchInput.value && !themeFilter.value;
-      renderSearchResults(searchInput.value);
+      renderSearchResults(searchInput.value, { historyMode: "push" });
     });
     regexToggle.addEventListener("click", function () {
       regexMode = !regexMode;
       regexToggle.setAttribute("aria-pressed", regexMode ? "true" : "false");
-      renderSearchResults(searchInput.value);
+      renderSearchResults(searchInput.value, { historyMode: "push" });
     });
     searchForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      renderSearchResults(searchInput.value);
+      cancelPlainSearch();
+      renderSearchResults(searchInput.value, { historyMode: "push" });
     });
     searchInput.addEventListener("input", function () {
       searchClear.hidden = !searchInput.value && !themeFilter.value;
-      renderSearchResults(searchInput.value);
+      cancelPlainSearch();
+      if (!searchInput.value.trim() && !themeFilter.value) {
+        renderSearchResults("", { historyMode: "replace" });
+        return;
+      }
+      if (regexMode) {
+        renderSearchResults(searchInput.value, { historyMode: "replace" });
+        return;
+      }
+      searchDebounceTimer = setTimeout(function () {
+        searchDebounceTimer = null;
+        renderSearchResults(searchInput.value, { historyMode: "replace" });
+      }, 200);
     });
     searchClear.addEventListener("click", function () {
-      cancelRegexSearch();
-      searchInput.value = "";
-      searchClear.hidden = true;
-      themeFilter.value = "";
-      searchScope = "all";
-      regexMode = false;
-      regexToggle.setAttribute("aria-pressed", "false");
-      document.querySelectorAll("[data-search-scope]").forEach(function (scopeButton) {
-        var active = scopeButton.getAttribute("data-search-scope") === "all";
-        scopeButton.classList.toggle("btn--primary", active);
-        scopeButton.classList.toggle("btn--light-outline", !active);
-        scopeButton.setAttribute("aria-pressed", active ? "true" : "false");
-      });
-      searchInput.placeholder = "Search titles, channels, or transcripts";
+      cancelPlainSearch();
+      cancelRegexSearch(false);
+      applySearchControls("", "all", "", false);
       showDate(todayISO(), true);
       searchInput.focus();
     });
@@ -1000,6 +1180,15 @@
       });
     });
     window.addEventListener("popstate", function () {
+      cancelPlainSearch();
+      cancelRegexSearch(false);
+      var urlSearch = readSearchParams();
+      if (urlSearch.active) {
+        applySearchControls(urlSearch.q, urlSearch.scope, urlSearch.theme, urlSearch.regex);
+        renderSearchResults(urlSearch.q, { historyMode: "none" });
+        return;
+      }
+      applySearchControls("", "all", "", false);
       var hashed = location.hash.replace(/^#/, "");
       var date = isISODate(hashed) ? hashed : todayISO();
       showDate(date, false);
@@ -1044,11 +1233,15 @@
       renderChannels();
       var hashed = location.hash.replace(/^#/, "");
       var start = isISODate(hashed) ? hashed : todayISO();
+      var urlSearch = readSearchParams();
+      if (urlSearch.active) {
+        applySearchControls(urlSearch.q, urlSearch.scope, urlSearch.theme, urlSearch.regex);
+      }
       if (document.getElementById("search-query").value.trim() ||
           document.getElementById("theme-filter").value) {
         currentDate = clampDate(start);
         updateChrome(currentDate);
-        renderSearchResults(document.getElementById("search-query").value);
+        renderSearchResults(document.getElementById("search-query").value, { historyMode: "none" });
       } else {
         showDate(start, false);
       }

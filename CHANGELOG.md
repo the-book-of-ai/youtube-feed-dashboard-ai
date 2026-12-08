@@ -16,14 +16,23 @@ Entries use these categories, and versions are ordered newest to oldest:
 
 ### Added
 
-- Added opt-in typo-correction suggestions when a plain-text search has no results, using vocabulary from the video catalog and available transcripts.
+- Added opt-in typo-correction suggestions when a plain-text search has no results, using stopword-filtered, theme-scoped vocabulary from the video catalog and available transcripts.
+- Added URL query parameter synchronization (`q`, `scope`, `theme`, `regex`) for search state and browser back/forward navigation.
+- Added `<media:description>` extraction in `scripts/fetch_feeds.py` for video search and theme tagging.
 
 ### Changed
 
+- Upgraded catalog search to token-aware matching and relevance ranking (title/phrase priority), added plain-text input debouncing, paginated large video-card result sets, and batched theme-filtered Pagefind transcript lookups.
+- Reused the regex search Web Worker across queries with cached transcript segments and a 5-match-per-video cap, and sanitized Pagefind excerpt rendering without `innerHTML`.
 - Replaced the feature cards with a collapsible search help menu.
 - Moved the System, Light, and Dark appearance controls to the top-right of the page header.
 - Separated the All, Titles, and Transcripts search scopes from the regular-expression toggle, and kept themes as a filter.
 - Added loading skeletons and actionable empty states for day browsing and search.
+
+### Fixed
+
+- Fixed missing typo suggestions in Titles scope and empty catalog vocabulary in All/Transcripts empty states, and removed spurious warning banners when transcript vocabulary is unavailable locally.
+- Fixed regex summary text in Titles and Transcripts scopes.
 
 ## [0.5.0] - 2026-12-03
 

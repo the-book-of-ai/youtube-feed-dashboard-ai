@@ -322,6 +322,18 @@ def _thumbnail(entry: ET.Element, video_id: str) -> str:
     return f"https://i.ytimg.com/vi/{urllib.parse.quote(video_id)}/hqdefault.jpg"
 
 
+def _description(entry: ET.Element, limit: int = 500) -> str:
+    for node in entry.iter(qname(MEDIA, "description")):
+        text = " ".join(_text(node).split())
+        if not text:
+            continue
+        if len(text) <= limit:
+            return text
+        clipped = text[:limit].rsplit(" ", 1)[0].strip()
+        return clipped or text[:limit].strip()
+    return ""
+
+
 def parse_feed(xml_bytes: bytes) -> tuple[str, list[dict]]:
     if xml_bytes.startswith(b"\xef\xbb\xbf"):
         xml_bytes = xml_bytes[3:]
@@ -355,6 +367,7 @@ def parse_feed(xml_bytes: bytes) -> tuple[str, list[dict]]:
                 "url": watch,
                 "published": published,
                 "thumbnail": _thumbnail(entry, video_id),
+                "description": _description(entry),
             }
         )
     return feed_name, videos
@@ -365,7 +378,7 @@ def normalize_video(video: dict) -> dict | None:
     if not video_id:
         return None
     published = str(video.get("published") or "")
-    return {
+    normalized = {
         "id": video_id,
         "title": str(video.get("title") or "(untitled)"),
         "url": str(video.get("url") or f"https://www.youtube.com/watch?v={video_id}"),
@@ -374,6 +387,10 @@ def normalize_video(video: dict) -> dict | None:
         "published": published,
         "thumbnail": str(video.get("thumbnail") or f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"),
     }
+    description = " ".join(str(video.get("description") or "").split())
+    if description:
+        normalized["description"] = description
+    return normalized
 
 
 def load_days(data_dir: Path) -> dict[str, list[dict]]:
@@ -412,13 +429,15 @@ def merge_days(existing: dict[str, list[dict]], incoming: list[dict]) -> dict[st
     for video in incoming:
         day = video["day"]
         stored = {field: video[field] for field in VIDEO_FIELDS}
+        if video.get("description"):
+            stored["description"] = str(video["description"])
         previous = located.get(stored["id"])
         if previous:
             for index, old in enumerate(merged[previous]):
                 if old["id"] != stored["id"]:
                     continue
                 updated = dict(old)
-                for field in ("title", "url", "thumbnail", "channel", "channel_id"):
+                for field in ("title", "url", "thumbnail", "channel", "channel_id", "description"):
                     if stored.get(field):
                         updated[field] = stored[field]
                 merged[previous][index] = updated
@@ -543,7 +562,7 @@ def build_search_index(
                 "channel": str(video.get("channel") or ""),
                 "date": date,
                 "url": str(video.get("url") or f"https://www.youtube.com/watch?v={video_id}"),
-                "description": "",
+                "description": str(video.get("description") or ""),
                 "thumbnail": str(video.get("thumbnail") or ""),
                 "themes": tags_for_video(video, theme_rules),
             }
@@ -743,6 +762,7 @@ def update_dashboard(
                         "channel_id": channel["channel_id"],
                         "published": video["published"].astimezone(timezone.utc).isoformat(timespec="seconds"),
                         "thumbnail": video["thumbnail"],
+                        "description": video.get("description", ""),
                         "day": la_date_of(video["published"]),
                     }
                 )

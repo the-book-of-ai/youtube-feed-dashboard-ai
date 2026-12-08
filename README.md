@@ -57,7 +57,7 @@ If a run is still going when the next hour starts, it is left to finish. The nex
 
 ```bash
 python3 -m unittest discover -s tests -v
-node --test tests/test_regex_worker.js tests/test_search_suggestions.js
+node --test tests/test_catalog_search.js tests/test_regex_worker.js tests/test_search_suggestions.js
 python3 scripts/fetch_feeds.py
 bundle config set --local path vendor/bundle
 bundle install
@@ -82,11 +82,11 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 
 Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`. The theme filter applies to stored videos and their transcripts; catalog-only videos without a stored theme tag are excluded when a theme is selected.
 
-Choose All to search stored titles, channels, descriptions, and available transcripts, Titles to search the stored video catalog, or Transcripts to search transcript passages. Transcript coverage depends on files available in the Book of AI source catalog at build time; missing transcripts do not block the site build.
+Choose All to search stored titles, channels, descriptions, and available transcripts, Titles to search the stored video catalog, or Transcripts to search transcript passages. Catalog searches match whole tokens (and prefixes of 3+ characters), rank title and phrase matches highest, paginate large card lists, and sync active queries and filters with the page URL. Transcript coverage depends on files available in the Book of AI source catalog at build time; missing transcripts do not block the site build.
 
-When a plain-text search has no results, the dashboard may offer a “Did you mean?” correction based on words in the video catalog and available transcripts. Suggestions are not applied automatically; selecting one reruns the search in the current scope and theme. Regex searches are unchanged.
+When a plain-text search has no results, the dashboard may offer a “Did you mean?” correction based on words in the video catalog and available transcripts (filtered to the active theme when selected). Suggestions are not applied automatically; selecting one reruns the search in the current scope and theme. Regex searches are unchanged.
 
-The `.*` toggle enables JavaScript regular expressions for the selected scope. Enter a bare pattern or a slash-delimited pattern with flags, for example `/memory.{0,10}wall/i`. It supports the common PHP/PCRE-compatible constructs that JavaScript regular expressions share; PHP-only features are not supported. Patterns are limited to 200 characters, searches run in a Web Worker with a 1.5-second execution limit after the index loads, and at most 50 transcript passages are shown.
+The `.*` toggle enables JavaScript regular expressions for the selected scope. Enter a bare pattern or a slash-delimited pattern with flags, for example `/memory.{0,10}wall/i`. It supports the common PHP/PCRE-compatible constructs that JavaScript regular expressions share; PHP-only features are not supported. Patterns are limited to 200 characters, searches run in a reusable Web Worker with a 1.5-second execution limit after the index loads, and at most 50 transcript passages (up to 5 per video) are shown.
 
 ## License
 

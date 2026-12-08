@@ -88,7 +88,49 @@ continued line.
             terms = {entry["term"]: entry["count"] for entry in vocabulary["terms"]}
             self.assertEqual(terms["text"], 1)
             self.assertEqual(terms["quoted"], 1)
+            self.assertNotIn("with", terms)
             self.assertFalse((output / "video_2.html").exists())
+
+    def test_filters_stopwords_prunes_singletons_and_writes_theme_vocabularies(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            transcripts = root / "sources" / "youtube" / "videos" / "transcripts"
+            transcripts.mkdir(parents=True)
+            catalog = []
+            for idx in range(5):
+                video_id = f"video_{idx}"
+                rel = f"sources/youtube/videos/transcripts/{video_id}.md"
+                catalog.append(
+                    {"video_id": video_id, "title": f"Agents Episode {idx}", "transcript": rel}
+                )
+                extra = "singletonword" if idx == 0 else ""
+                (transcripts / f"{video_id}.md").write_text(
+                    f'---\nchannel: "AI Channel"\n---\n[00:10] Memory and retrieval with {extra}.\n',
+                    encoding="utf-8",
+                )
+            (root / "sources" / "youtube" / "video-id.json").write_text(
+                json.dumps(catalog), encoding="utf-8"
+            )
+            search_index_path = root / "search-index.json"
+            search_index_path.write_text(
+                json.dumps({"videos": [{"id": "video_0", "themes": ["Agents"]}]}),
+                encoding="utf-8",
+            )
+            output = root / "site" / "transcript-search"
+
+            build_transcript_search.build_transcript_pages(root, output, search_index_path)
+
+            page0 = (output / "video_0.html").read_text(encoding="utf-8")
+            self.assertIn('data-pagefind-filter="theme[content]" content="Agents"', page0)
+            vocabulary = json.loads((output / "search-vocabulary.json").read_text(encoding="utf-8"))
+            terms = {entry["term"]: entry["count"] for entry in vocabulary["terms"]}
+            self.assertEqual(terms["memory"], 5)
+            self.assertNotIn("with", terms)
+            self.assertNotIn("and", terms)
+            self.assertNotIn("singletonword", terms)
+            self.assertIn("Agents", vocabulary["themes"])
+            agent_terms = {entry["term"] for entry in vocabulary["themes"]["Agents"]}
+            self.assertIn("memory", agent_terms)
 
     def test_rejects_transcript_paths_outside_source_transcript_folder(self):
         with tempfile.TemporaryDirectory() as tmp:

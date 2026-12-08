@@ -238,6 +238,40 @@ title: [Skip](https://www.youtube.com/feeds/videos.xml?channel_id=UCskip)
         self.assertEqual(fetch_feeds.la_date_of(videos[0]["published"]), "2026-11-09")
         self.assertEqual(fetch_feeds.la_date_of(videos[1]["published"]), "2026-11-08")
 
+    def test_parses_media_description_and_propagates_to_search_index(self):
+        feed = b"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+  <title>Example</title>
+  <entry>
+    <id>yt:video:vid1</id>
+    <yt:videoId>vid1</yt:videoId>
+    <title>Weekly update</title>
+    <published>2026-11-09T15:30:26+00:00</published>
+    <media:group>
+      <media:description>Deep   dive on   retrieval augmented generation.</media:description>
+    </media:group>
+  </entry>
+</feed>
+"""
+        _, videos = fetch_feeds.parse_feed(feed)
+        self.assertEqual(videos[0]["description"], "Deep dive on retrieval augmented generation.")
+        rules = [{"name": "RAG", "keywords": ["retrieval augmented"]}]
+        index = fetch_feeds.build_search_index(
+            {
+                "2026-11-09": [
+                    {
+                        "id": "vid1",
+                        "title": "Weekly update",
+                        "channel": "Example",
+                        "description": videos[0]["description"],
+                    }
+                ]
+            },
+            rules,
+        )
+        self.assertEqual(index["videos"][0]["description"], "Deep dive on retrieval augmented generation.")
+        self.assertEqual(index["videos"][0]["themes"], ["RAG"])
+
     def test_daylight_saving_boundary(self):
         # July 2026 is PDT (UTC-7).
         before = fetch_feeds.parse_datetime("2026-07-15T06:59:00+00:00")

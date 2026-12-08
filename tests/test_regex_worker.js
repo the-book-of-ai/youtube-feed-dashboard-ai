@@ -118,3 +118,44 @@ test("all scope searches titles and only theme-eligible transcripts", async () =
   });
   assert.equal(excluded.results.length, 0);
 });
+
+test("caches transcript index across searches in the same worker", async () => {
+  let fetches = 0;
+  const messages = [];
+  const context = {
+    self: { postMessage: (message) => messages.push(message) },
+    fetch: async () => {
+      fetches += 1;
+      return { ok: true, json: async () => ({ segments }) };
+    },
+  };
+  vm.runInNewContext(source, context);
+  await context.self.onmessage({ data: { requestToken: 1, query: "memory", indexUrl: "/regex-index.json" } });
+  await context.self.onmessage({ data: { requestToken: 2, query: "passage", indexUrl: "/regex-index.json" } });
+  assert.equal(fetches, 1);
+  const last = messages[messages.length - 1];
+  assert.equal(last.requestToken, 2);
+  assert.equal(last.results[0].videoId, "video2");
+});
+
+test("caps matches per video so one transcript does not crowd out others", async () => {
+  const crowded = [
+    ...Array.from({ length: 8 }, (_, seconds) => ({
+      video_id: "video1",
+      title: "First",
+      channel: "Example",
+      seconds,
+      text: "agent match " + seconds,
+    })),
+    {
+      video_id: "video2",
+      title: "Second",
+      channel: "Example",
+      seconds: 12,
+      text: "agent match in second video",
+    },
+  ];
+  const result = await search("agent", crowded);
+  assert.equal(result.results.filter((item) => item.videoId === "video1").length, 5);
+  assert.equal(result.results.filter((item) => item.videoId === "video2").length, 1);
+});

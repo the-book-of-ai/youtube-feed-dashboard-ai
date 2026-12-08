@@ -14,6 +14,24 @@ from pathlib import Path
 
 _VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]+$")
 _WORD = re.compile(r"[a-z0-9]+")
+_STOPWORDS = frozenset({
+    "a", "about", "above", "after", "again", "against", "all", "am", "an", "and",
+    "any", "are", "as", "at", "be", "because", "been", "before", "being", "below",
+    "between", "both", "but", "by", "can", "could", "did", "do", "does", "doing",
+    "don", "down", "during", "each", "few", "for", "from", "further", "get", "got",
+    "had", "has", "have", "having", "he", "her", "here", "hers", "herself", "him",
+    "himself", "his", "how", "i", "if", "in", "into", "is", "it", "its", "itself",
+    "just", "know", "like", "ll", "make", "me", "more", "most", "my", "myself",
+    "no", "nor", "not", "now", "of", "off", "on", "once", "one", "only", "or",
+    "other", "our", "ours", "ourselves", "out", "over", "own", "re", "really",
+    "right", "s", "same", "say", "see", "she", "should", "so", "some", "such",
+    "t", "take", "than", "that", "the", "their", "theirs", "them", "themselves",
+    "then", "there", "these", "they", "thing", "think", "this", "those", "through",
+    "to", "too", "under", "until", "up", "use", "ve", "very", "want", "was",
+    "way", "we", "well", "were", "what", "when", "where", "which", "while", "who",
+    "whom", "why", "will", "with", "would", "you", "your", "yours", "yourself",
+    "yourselves",
+})
 _TIMESTAMP_LINE = re.compile(r"^\s*\[(\d{1,2}(?::\d{2}){1,2})\]\s*(.*)$")
 _FRONTMATTER_FIELD = re.compile(r"^([A-Za-z0-9_-]+):\s*(.*?)\s*$")
 _MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
@@ -54,7 +72,33 @@ def _plain_text(markdown: str) -> str:
 
 def _search_words(text: str) -> list[str]:
     normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
-    return _WORD.findall(normalized)
+    return [word for word in _WORD.findall(normalized) if len(word) >= 3 and word not in _STOPWORDS]
+
+
+def _load_video_themes(search_index_path: Path | None) -> dict[str, list[str]]:
+    if search_index_path is None or not search_index_path.is_file():
+        return {}
+    try:
+        payload = json.loads(search_index_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    themes_by_id: dict[str, list[str]] = {}
+    for video in payload.get("videos", []) if isinstance(payload, dict) else []:
+        if not isinstance(video, dict):
+            continue
+        video_id = str(video.get("id") or "").strip()
+        themes = [str(theme).strip() for theme in video.get("themes", []) if str(theme).strip()]
+        if video_id and themes:
+            themes_by_id[video_id] = themes
+    return themes_by_id
+
+
+def _serialize_vocabulary(counter: Counter[str], min_count: int) -> list[dict[str, str | int]]:
+    return [
+        {"term": term, "count": count}
+        for term, count in sorted(counter.items())
+        if count >= min_count
+    ]
 
 
 def parse_transcript(markdown: str) -> tuple[str, list[dict[str, str | int]]]:
@@ -103,10 +147,15 @@ def _page_html(
     title: str,
     channel: str,
     segments: list[dict[str, str | int]],
+    themes: list[str] | None = None,
 ) -> str:
     escaped_id = html.escape(video_id, quote=True)
     escaped_title = html.escape(title, quote=True)
     escaped_channel = html.escape(channel, quote=True)
+    theme_metas = "".join(
+        f'<meta data-pagefind-filter="theme[content]" content="{html.escape(theme, quote=True)}">\n'
+        for theme in (themes or [])
+    )
     sections = []
     for segment in segments:
         seconds = int(segment["seconds"])
@@ -123,6 +172,7 @@ def _page_html(
         f"<title>{escaped_title}</title>\n"
         f'<meta data-pagefind-meta="video_id[content]" content="{escaped_id}">\n'
         f'<meta data-pagefind-meta="channel[content]" content="{escaped_channel}">\n'
+        f"{theme_metas}"
         "</head>\n"
         "<body>\n"
         '<main data-pagefind-body>\n'
@@ -135,19 +185,25 @@ def _page_html(
     )
 
 
-def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int]:
+def build_transcript_pages(
+    source_root: Path,
+    output_dir: Path,
+    search_index_path: Path | None = None,
+) -> dict[str, int]:
     """Write one Pagefind document per catalog video with an available transcript."""
     catalog_path = source_root / "sources" / "youtube" / "video-id.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     if not isinstance(catalog, list):
         raise ValueError(f"expected a list in {catalog_path}")
 
+    themes_by_id = _load_video_themes(search_index_path)
     output_dir.mkdir(parents=True, exist_ok=True)
     seen: set[str] = set()
     generated = 0
     missing = 0
     regex_segments: list[dict[str, str | int]] = []
     vocabulary: Counter[str] = Counter()
+    theme_vocabularies: dict[str, Counter[str]] = {}
     for item in catalog:
         if not isinstance(item, dict) or not item.get("transcript"):
             continue
@@ -169,34 +225,44 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
             continue
 
         title = str(item.get("title") or video_id).strip()
-        page = _page_html(video_id, title, channel, segments)
+        video_themes = themes_by_id.get(video_id, [])
+        page = _page_html(video_id, title, channel, segments, video_themes)
         (output_dir / f"{video_id}.html").write_text(page, encoding="utf-8")
-        vocabulary.update(_search_words(title))
-        vocabulary.update(_search_words(channel))
+
+        video_words = _search_words(title) + _search_words(channel)
         for segment in segments:
-            vocabulary.update(_search_words(str(segment["text"])))
+            seg_text = str(segment["text"])
+            video_words.extend(_search_words(seg_text))
             regex_segments.append(
                 {
                     "video_id": video_id,
                     "title": title,
                     "channel": channel,
                     "seconds": int(segment["seconds"]),
-                    "text": str(segment["text"]),
+                    "text": seg_text,
                 }
             )
+        vocabulary.update(video_words)
+        for theme in video_themes:
+            theme_vocabularies.setdefault(theme, Counter()).update(video_words)
         generated += 1
+
+    min_count = 2 if generated >= 5 else 1
+    vocab_payload: dict[str, object] = {
+        "terms": _serialize_vocabulary(vocabulary, min_count),
+    }
+    if theme_vocabularies:
+        vocab_payload["themes"] = {
+            theme: _serialize_vocabulary(counter, min_count if sum(counter.values()) >= 50 else 1)
+            for theme, counter in sorted(theme_vocabularies.items())
+        }
 
     (output_dir / "regex-index.json").write_text(
         json.dumps({"segments": regex_segments}, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
     (output_dir / "search-vocabulary.json").write_text(
-        json.dumps(
-            {"terms": [{"term": term, "count": count} for term, count in sorted(vocabulary.items())]},
-            ensure_ascii=False,
-            separators=(",", ":"),
-        )
-        + "\n",
+        json.dumps(vocab_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
     return {"generated": generated, "missing": missing}
@@ -210,8 +276,17 @@ def main(argv: list[str] | None = None) -> int:
         default="_site/transcript-search",
         help="Directory for generated transcript HTML pages",
     )
+    parser.add_argument(
+        "--search-index",
+        default="assets/data/search-index.json",
+        help="Optional search-index.json used to tag transcripts by theme",
+    )
     args = parser.parse_args(argv)
-    result = build_transcript_pages(Path(args.source_dir), Path(args.output_dir))
+    result = build_transcript_pages(
+        Path(args.source_dir),
+        Path(args.output_dir),
+        Path(args.search_index) if args.search_index else None,
+    )
     print(
         f"Generated {result['generated']} transcript pages; "
         f"{result['missing']} catalog transcript files were missing."
