@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "SGh85p5WEQg",
+      "title": "Why is Everyone Suddenly Looking At Amazon Ergo?",
+      "url": "https://www.youtube.com/watch?v=SGh85p5WEQg",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-08T15:30:38+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/SGh85p5WEQg/hqdefault.jpg"
+    },
+    {
+      "id": "6SADEAoCELA",
+      "title": "Only 16 shards for all of GitHub",
+      "url": "https://www.youtube.com/shorts/6SADEAoCELA",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-08T15:30:02+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/6SADEAoCELA/hqdefault.jpg"
+    },
+    {
+      "id": "1KedACPCONk",
+      "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
+      "url": "https://www.youtube.com/watch?v=1KedACPCONk",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-08T14:00:21+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/1KedACPCONk/hqdefault.jpg"
+    },
+    {
+      "id": "jWO6xPTQ2ac",
+      "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+      "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-08T12:00:13+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg"
+    }
+  ]
+}
