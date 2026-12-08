@@ -17,6 +17,7 @@
   var searchData = null;
   var pagefindApi = null;
   var pagefindPromise = null;
+  var transcriptVocabularyPromise = null;
   var regexWorker = null;
   var regexDebounceTimer = null;
   var regexRequestTimer = null;
@@ -242,15 +243,92 @@
     button.addEventListener("click", action);
     container.append(button);
     grid.append(container);
+    return container;
   }
 
-  function showSearchEmpty() {
+  function localSearchVocabulary(videos) {
+    var counts = Object.create(null);
+    (videos || []).forEach(function (video) {
+      var text = [video.title, video.channel, video.description].join(" ");
+      normalizeSearchText(text).split(/[^a-z0-9]+/).forEach(function (term) {
+        if (term.length >= 2) counts[term] = (counts[term] || 0) + 1;
+      });
+    });
+    return Object.keys(counts).map(function (term) {
+      return { term: term, count: counts[term] };
+    });
+  }
+
+  function loadTranscriptVocabulary() {
+    if (!transcriptVocabularyPromise) {
+      transcriptVocabularyPromise = fetch(siteRoot() + "/transcript-search/search-vocabulary.json")
+        .then(function (response) {
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          return response.json();
+        })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.terms)) {
+            throw new Error("Transcript search vocabulary has an invalid format.");
+          }
+          return data.terms;
+        })
+        .catch(function (error) {
+          transcriptVocabularyPromise = null;
+          throw error;
+        });
+    }
+    return transcriptVocabularyPromise;
+  }
+
+  function showSearchEmpty(query, token, videos, suggestionsEnabled) {
     var message = searchScope === "title" ? "No matching videos." :
       searchScope === "transcripts" ? "No matching transcript passages." :
       "No matching videos or transcript passages.";
-    showEmpty(message, "Clear filters", function () {
+    var container = showEmpty(message, "Clear filters", function () {
       document.getElementById("search-clear").click();
     });
+    if (suggestionsEnabled === false) return;
+    var metadataVocabulary = localSearchVocabulary(videos);
+    var transcriptVocabulary = searchScope === "title"
+      ? Promise.resolve([])
+      : loadTranscriptVocabulary();
+    transcriptVocabulary
+      .then(function (transcriptVocabulary) {
+        if (token !== searchRequestToken) return;
+        var suggestion = window.SearchSuggestions.suggest(
+          query,
+          metadataVocabulary.concat(transcriptVocabulary)
+        );
+        appendSearchSuggestion(container, suggestion, token);
+      })
+      .catch(function (error) {
+        if (token !== searchRequestToken) return;
+        console.error("Search suggestions failed to load:", error);
+        showMessage("Transcript spelling suggestions aren't available right now.", "warning");
+        appendSearchSuggestion(
+          container,
+          window.SearchSuggestions.suggest(query, metadataVocabulary),
+          token
+        );
+      });
+  }
+
+  function appendSearchSuggestion(container, suggestion, token) {
+    if (!suggestion || token !== searchRequestToken) return;
+    var suggestionButton = document.createElement("button");
+    suggestionButton.type = "button";
+    suggestionButton.className = "btn btn--light-outline";
+    suggestionButton.textContent = "Did you mean “" + suggestion + "”?";
+    suggestionButton.setAttribute("aria-label", "Search instead for " + suggestion);
+    suggestionButton.addEventListener("click", function () {
+      var input = document.getElementById("search-query");
+      input.value = suggestion;
+      document.getElementById("search-clear").hidden = false;
+      renderSearchResults(suggestion);
+    });
+    var suggestionNote = document.createElement("p");
+    suggestionNote.append(suggestionButton);
+    container.append(suggestionNote);
   }
 
   function fillSelect(date) {
@@ -436,7 +514,7 @@
         });
         matches = matches.slice(0, 20);
         if (!titles.length && !matches.length) {
-          showSearchEmpty();
+          showSearchEmpty(query, token, titles);
           return;
         }
         summary.textContent = titles.length + " title matches; " + matches.length +
@@ -541,7 +619,7 @@
         var matches = event.data.results || [];
         var titles = event.data.titles || [];
         if (!matches.length && !titles.length) {
-          showSearchEmpty();
+          showSearchEmpty(normalized, token, eligible, false);
           return;
         }
         summary.textContent = event.data.truncated

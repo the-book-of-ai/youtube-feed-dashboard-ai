@@ -18,7 +18,7 @@ Daily dashboard of new videos from the YouTube channels listed in [Youtube Chann
 4. Videos are deduped by YouTube video id. The publish time is converted to America/Los_Angeles, and the video is stored under that calendar date. A video that is already stored stays on its original day.
 5. The workflow commits `assets/data/index.json` and `assets/data/days/YYYY-MM-DD.json` so a video remains available after it falls off YouTube's 15-item feed. It commits on top of the latest branch tip. If that push is rejected, it rebases and retries. A conflicting day file is regenerated from the stored days on that tip plus a fresh fetch.
 6. The workflow checks out the transcript catalog and available transcripts from `the-book-of-ai/source`. `scripts/build_transcript_search.py` generates timestamped HTML documents for transcripts present in the catalog; videos without a transcript are skipped.
-7. After Jekyll builds the site, Pagefind indexes the generated transcript documents. The same script writes a transcript-segment index used by Regex search. Matches show excerpts and link to their timestamp on YouTube. Transcript text and search indexes are generated during the build, not committed to this repository.
+7. After Jekyll builds the site, Pagefind indexes the generated transcript documents. The same script writes a transcript-segment index used by Regex search and a word-frequency vocabulary used for typo suggestions. Matches show excerpts and link to their timestamp on YouTube. Transcript text and search indexes are generated during the build, not committed to this repository.
 8. The same workflow deploys the site to GitHub Pages. The page loads today's JSON in the browser, so "today" stays correct in America/Los_Angeles even if the last build was yesterday.
 
 ## The site is a [Jekyll](https://jekyllrb.com/) site deployed to GitHub Pages:
@@ -57,7 +57,7 @@ If a run is still going when the next hour starts, it is left to finish. The nex
 
 ```bash
 python3 -m unittest discover -s tests -v
-node --test tests/test_regex_worker.js
+node --test tests/test_regex_worker.js tests/test_search_suggestions.js
 python3 scripts/fetch_feeds.py
 bundle config set --local path vendor/bundle
 bundle install
@@ -83,6 +83,8 @@ Fetcher tests do not call YouTube. `scripts/fetch_feeds.py` does.
 Technology theme tags are generated at build time from [`_data/themes.yml`](_data/themes.yml). Add or edit a theme as a `name` plus a list of `keywords`. The theme filter applies to stored videos and their transcripts; catalog-only videos without a stored theme tag are excluded when a theme is selected.
 
 Choose All to search stored titles, channels, descriptions, and available transcripts, Titles to search the stored video catalog, or Transcripts to search transcript passages. Transcript coverage depends on files available in the Book of AI source catalog at build time; missing transcripts do not block the site build.
+
+When a plain-text search has no results, the dashboard may offer a “Did you mean?” correction based on words in the video catalog and available transcripts. Suggestions are not applied automatically; selecting one reruns the search in the current scope and theme. Regex searches are unchanged.
 
 The `.*` toggle enables JavaScript regular expressions for the selected scope. Enter a bare pattern or a slash-delimited pattern with flags, for example `/memory.{0,10}wall/i`. It supports the common PHP/PCRE-compatible constructs that JavaScript regular expressions share; PHP-only features are not supported. Patterns are limited to 200 characters, searches run in a Web Worker with a 1.5-second execution limit after the index loads, and at most 50 transcript passages are shown.
 

@@ -4,13 +4,16 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import html
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 _VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]+$")
+_WORD = re.compile(r"[a-z0-9]+")
 _TIMESTAMP_LINE = re.compile(r"^\s*\[(\d{1,2}(?::\d{2}){1,2})\]\s*(.*)$")
 _FRONTMATTER_FIELD = re.compile(r"^([A-Za-z0-9_-]+):\s*(.*?)\s*$")
 _MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
@@ -47,6 +50,11 @@ def _plain_text(markdown: str) -> str:
     text = _MARKDOWN_LINK.sub(r"\1", markdown)
     text = re.sub(r"[*_`~]{1,3}", "", text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def _search_words(text: str) -> list[str]:
+    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    return _WORD.findall(normalized)
 
 
 def parse_transcript(markdown: str) -> tuple[str, list[dict[str, str | int]]]:
@@ -139,6 +147,7 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
     generated = 0
     missing = 0
     regex_segments: list[dict[str, str | int]] = []
+    vocabulary: Counter[str] = Counter()
     for item in catalog:
         if not isinstance(item, dict) or not item.get("transcript"):
             continue
@@ -162,7 +171,10 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
         title = str(item.get("title") or video_id).strip()
         page = _page_html(video_id, title, channel, segments)
         (output_dir / f"{video_id}.html").write_text(page, encoding="utf-8")
+        vocabulary.update(_search_words(title))
+        vocabulary.update(_search_words(channel))
         for segment in segments:
+            vocabulary.update(_search_words(str(segment["text"])))
             regex_segments.append(
                 {
                     "video_id": video_id,
@@ -176,6 +188,15 @@ def build_transcript_pages(source_root: Path, output_dir: Path) -> dict[str, int
 
     (output_dir / "regex-index.json").write_text(
         json.dumps({"segments": regex_segments}, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
+    (output_dir / "search-vocabulary.json").write_text(
+        json.dumps(
+            {"terms": [{"term": term, "count": count} for term, count in sorted(vocabulary.items())]},
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
+        + "\n",
         encoding="utf-8",
     )
     return {"generated": generated, "missing": missing}

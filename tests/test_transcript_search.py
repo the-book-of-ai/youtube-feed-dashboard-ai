@@ -67,6 +67,7 @@ continued line.
 
             page = (output / "video_1.html").read_text(encoding="utf-8")
             regex_index = json.loads((output / "regex-index.json").read_text(encoding="utf-8"))
+            vocabulary = json.loads((output / "search-vocabulary.json").read_text(encoding="utf-8"))
             self.assertEqual(result, {"generated": 1, "missing": 1})
             self.assertIn('video_id[content]" content="video_1"', page)
             self.assertIn("A &quot;quoted&quot; title", page)
@@ -84,6 +85,9 @@ continued line.
                     }
                 ],
             )
+            terms = {entry["term"]: entry["count"] for entry in vocabulary["terms"]}
+            self.assertEqual(terms["text"], 1)
+            self.assertEqual(terms["quoted"], 1)
             self.assertFalse((output / "video_2.html").exists())
 
     def test_rejects_transcript_paths_outside_source_transcript_folder(self):

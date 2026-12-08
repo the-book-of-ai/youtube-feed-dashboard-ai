@@ -14,6 +14,10 @@ Entries use these categories, and versions are ordered newest to oldest:
 
 ## [Unreleased]
 
+### Added
+
+- Added opt-in typo-correction suggestions when a plain-text search has no results, using vocabulary from the video catalog and available transcripts.
+
 ### Changed
 
 - Replaced the feature cards with a collapsible search help menu.
