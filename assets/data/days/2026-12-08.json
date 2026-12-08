@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "8ySD9XA19_Y",
+      "title": "Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel",
+      "url": "https://www.youtube.com/watch?v=8ySD9XA19_Y",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-08T20:00:05+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8ySD9XA19_Y/hqdefault.jpg",
+      "description": "Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests a Slack bot against the practical failures that appear when agents leave the local development loop. Speaker info: - https://www.linkedin.com/in/owenkephart - https://github.com/OwenKephart -"
+    },
+    {
       "id": "SGh85p5WEQg",
       "title": "Why is Everyone Suddenly Looking At Amazon Ergo?",
       "url": "https://www.youtube.com/watch?v=SGh85p5WEQg",
