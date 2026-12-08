@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:25:39+00:00",
+  "generated_at": "2026-12-08T18:16:46+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,48 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "SGh85p5WEQg",
+      "title": "Why is Everyone Suddenly Looking At Amazon Ergo?",
+      "channel": "Kai",
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=SGh85p5WEQg",
+      "description": "",
+      "thumbnail": "https://i4.ytimg.com/vi/SGh85p5WEQg/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "1KedACPCONk",
+      "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
+      "channel": "AI Engineer",
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=1KedACPCONk",
+      "description": "",
+      "thumbnail": "https://i2.ytimg.com/vi/1KedACPCONk/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "jWO6xPTQ2ac",
+      "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+      "channel": "IBM Technology",
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "6SADEAoCELA",
+      "title": "Only 16 shards for all of GitHub",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/6SADEAoCELA",
+      "description": "",
+      "thumbnail": "https://i3.ytimg.com/vi/6SADEAoCELA/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "ZwgpQoF6094",
       "title": "Why Satya Nadella loves decision models",
