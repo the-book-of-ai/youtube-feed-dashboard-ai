@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-06-22T12:00:28+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg",
+      "description": "This video dissects Voxtral Realtime and Voxtral TTS from Mistral as case studies for modern *realtime* voice models. Mistral Studio: https://mistr.al/audio-juliaturc-yt Voxtral Realtime: https://arxiv.org/abs/2602.11298 Voxtral TTS: https://arxiv.org/abs/2603.25551 We also cover important milestones in the history of speech models, including: • OpenAI's Whisper • Whisper Streaming • WaveNet And a few foundational concepts: • Audio samples vs frames • Audio quantization: →Vector Quantization /"
     }
   ]
 }

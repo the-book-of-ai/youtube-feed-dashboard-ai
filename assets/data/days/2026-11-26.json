@@ -18,7 +18,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-11-26T15:30:29+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg",
+      "description": "Qwen 3.8 27B now runs on an 8GB GPU with a 200,000-token context, and the file size was never the real problem. The model's notes on your conversation (the KV cache) are what run out of memory first. Qwen 3.8 27B is a 54.66 GB download at full precision. In 13 days, four outside teams shrank it for 8GB graphics cards: Unsloth's UD-IQ2_XS (Nov 11), NariQ and the llamAmpere llama.cpp fork (Nov 20), and PrismML's Ternary Bonsai 2.5 (Nov 24). Every one of them is really an answer to one question:"
     },
     {
       "id": "gEiM4HBtPAU",
@@ -27,7 +28,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-26T15:00:10+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg",
+      "description": "Are We Ready? Security in a Headless World - Dexter Horthy, HumanLayer, Ian Livingstone, Keycard, Allie Howe, Keycard, Andrew Becherer, Socket & Scott Johnston, Fly.io As software becomes something agents call directly through APIs, MCP endpoints, and tools, the human-facing UI may become optional. But the UI did more for security than we gave it credit for: it constrained actions, showed humans what they were authorizing, and added friction before mistakes compounded. This panel debates"
     },
     {
       "id": "QcRXgSNsgb4",
@@ -36,7 +38,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-26T15:00:09+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg",
+      "description": "Agent Governance Lives in the OS - Alexander Sklar & Roberth Karman, Microsoft Governance is what we want from agent systems: to know, and prove, what an agent did, what it was allowed to do, and what it could not. Most of the conversation about how to get there happens at the wrong layer: protocol design, permission prompts, system prompts. Those help. They are not enforcement. What actually decides whether an agent reads your SSH keys is the OS. So, if governance is the goal, OS-level"
     },
     {
       "id": "ff5o3F_SKO0",
@@ -63,7 +66,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-11-26T12:00:20+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg",
+      "description": "Learn more about Agentic Architecture here → https://ibm.biz/~2K5kbPjQ2 Your AI agent isn't really one workload. Legare Kerrison breaks AI agent architecture into inference, orchestration, tool execution, and persistent state. Learn how each workload changes deployment, scaling, security, and reliability in production. 00:00 – Break an AI Agent Into 4 Workloads 01:00 – Run LLM Inference on the Reasoning Plane 01:57 – Deploy the AI Agent Loop on CPU Infrastructure 03:19 – Secure Tool Calls on"
     }
   ]
 }

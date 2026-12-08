@@ -9,7 +9,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-08T15:30:38+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/SGh85p5WEQg/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/SGh85p5WEQg/hqdefault.jpg",
+      "description": "Amazon Ergo is a free 1.1 trillion parameter open-weight AI model, and everyone is comparing it to Kimi K3.1 Pro and Opus 5.5. That's the wrong comparison. The one that matters is Ergo on Amazon Bedrock versus Ergo anywhere else, and every one of those exits gets priced against the same number: Amazon's $1 in / $3 out. In this video I price all three ways to run Amazon Ergo yourself: two M5 Ultra Mac Studios, a rented 8x B300 node, and third-party APIs on OpenRouter. I also cover the license"
     },
     {
       "id": "6SADEAoCELA",
@@ -18,7 +19,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-08T15:30:02+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/6SADEAoCELA/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/6SADEAoCELA/hqdefault.jpg",
+      "description": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "1KedACPCONk",
@@ -27,7 +29,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-08T14:00:21+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/1KedACPCONk/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/1KedACPCONk/hqdefault.jpg",
+      "description": "An agent exploring several possible fixes needs isolated copies of more than its conversation. Ankit Mathur explains the infrastructure behind a workforce of agents, from branchable data and persistent memory to sandboxes and file systems. He shows why each branch needs the original working state, how shared memory can be consolidated, and how branching lets agents test competing approaches before changes reach production. Speaker info: - https://www.linkedin.com/in/ankmathur96/ -"
     },
     {
       "id": "jWO6xPTQ2ac",
@@ -36,7 +39,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-08T12:00:13+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg",
+      "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case. 00:00 – Enter the Pick a Side AI Debate 00:23 – Is Artificial Superintelligence Two Years Away? 03:31 – Can AI Really Understand Anything? 06:22 –"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-04-21T16:25:32+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg",
+      "description": "Space Agent is a browser-first AI agent runtime and open source AI workspace built for people who want more than a fixed chatbot UI. Instead of trapping the agent inside a static app, Space Agent lets the AI reshape the interface, build tools and workflows directly into the running workspace, and extend itself through simple SKILL.md files. It is modular, token-efficient, and designed for real AI agent development, custom AI tools, workflow automation, and browser-based AI experiences. You can"
     }
   ]
 }

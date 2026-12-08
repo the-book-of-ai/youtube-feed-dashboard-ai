@@ -9,7 +9,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-06T03:09:11+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/ijF-QqQzsZM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ijF-QqQzsZM/hqdefault.jpg",
+      "description": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5:00 PM Eastern Venue: Hilton Sydney, Australia Day 2 keynote lineup (Sydney time): 9:00 AM — Welcome to day two 9:05 AM — The State of Open Source AI — Raffi Krikorian, Mozilla 9:25 AM — Who Keeps It"
     },
     {
       "id": "foA3Iio0Uzs",
@@ -18,7 +19,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-05T21:06:21+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/foA3Iio0Uzs/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/foA3Iio0Uzs/hqdefault.jpg",
+      "description": "Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central / 5:30 PM Eastern Venue: Hilton Sydney, Australia Day 1 keynote lineup (Sydney time): 9:30 AM — Welcome to AI Engineer Sydney — John Allsopp, Web Directions 9:35 AM — The AI Theory of Constraints —"
     },
     {
       "id": "QMtY2ZVLyUY",
@@ -27,7 +29,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-05T20:00:06+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/QMtY2ZVLyUY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QMtY2ZVLyUY/hqdefault.jpg",
+      "description": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems. Speaker info: - https://x.com/yacinelearning -"
     },
     {
       "id": "aTzQHmyQWI0",
@@ -36,7 +39,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-05T15:30:34+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/aTzQHmyQWI0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/aTzQHmyQWI0/hqdefault.jpg",
+      "description": "Looped Qwen 3.8 Flash Next is a 268 MB adapter that cuts Qwen Flash Next's thinking by a third and adds 8 points on LiveCodeBench, but it's the only one of three ways to think less that slows every token down. It's the same looped transformer idea behind Inkling 2 Mini and GLM-5.4, bolted onto a frozen model: layers 16 to 31 run twice, so each token makes 64 layer visits instead of 48. That adds 70.2M parameters and leaves every base weight untouched. It runs today through a Strata fork, and"
     },
     {
       "id": "Bhjbe9i5tCs",
@@ -45,7 +49,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-05T14:00:31+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "JNcLmpm7Gds",
@@ -54,7 +59,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-05T14:00:24+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg",
+      "description": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment. Speaker info: - https://www.ishaand.com/ -"
     },
     {
       "id": "is-EGZyc8qM",
@@ -63,7 +69,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-05T10:30:19+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/is-EGZyc8qM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/is-EGZyc8qM/hqdefault.jpg",
+      "description": "⭐ OpenUI on GitHub: https://github.com/thesysdev/openui What does it cost to run ChatGPT's new Intelligent UI locally? I rebuilt it with OpenUI, Ollama and Qwen 3.8 27B on a used RTX 3090, then timed it. Every generated screen takes about 28 seconds. This video works out where that time goes, and which fix is free and which costs $4,800. OpenUI is the open-source generative UI framework from Thesys. The model doesn't write HTML. It writes OpenUI Lang, one component per line, and your app"
     }
   ]
 }

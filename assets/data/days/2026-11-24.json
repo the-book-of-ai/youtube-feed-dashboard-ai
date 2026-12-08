@@ -18,7 +18,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-11-24T17:00:32+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg",
+      "description": "with Titus Winters, co-author of Software Engineering at Google See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "t6OlkpO4leM",
@@ -63,7 +64,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-11-24T13:18:06+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg",
+      "description": "Chadwick (aka Terminally Lazy) walks through DB Hub, an Agent Zero plugin that lets you replace or extend Agent Zero’s built-in memory with an external database. Follow along as he sets up a Neon connection, enables it for memory, and confirms where a new memory is saved. Then he connects to a Qdrant cloud cluster, tests writing, recalling, and deleting memories, and inspects the saved entries and vectors from inside Agent Zero. The demo also covers how DB Hub creates the tables and collections"
     },
     {
       "id": "OX9-zSfT4xI",

@@ -27,7 +27,8 @@
       "channel": "Armin Ronacher",
       "channel_id": "UC-mexo-76-J1MlQM8NkWCYw",
       "published": "2026-10-15T14:33:27+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg",
+      "description": "A small little demo of a dungeon crawler I build with my kids, and how I'm using an agent to also explain how it works so they can better understand it. Code: https://github.com/mitsuhiko/dungeon-crawler Game: https://mitsuhiko.github.io/dungeon-crawler/ Interactive Learn Page: https://mitsuhiko.github.io/dungeon-crawler/learn/ The agent uses pi-durable: https://github.com/earendil-works/pi/tree/main/packages/durable"
     }
   ]
 }

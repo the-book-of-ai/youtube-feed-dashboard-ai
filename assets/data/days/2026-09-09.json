@@ -9,7 +9,8 @@
       "channel": "Armin Ronacher",
       "channel_id": "UC-mexo-76-J1MlQM8NkWCYw",
       "published": "2026-09-09T12:29:43+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg",
+      "description": "00:00 Cold Open and Episode Kickoff 03:52 AI Watermarking 11:32 Slop and LLM Writing 17:19 Cursor and OpenAI 28:00 Model Loyalty 30:38 Open-Weight Models 45:05 Cloud Coding Agents 56:26 GitHub Under Siege 01:04:05 What We’ve Learned 01:15:05 Vibe vs Craft Ben’s cyclomatic-complexity post — https://x.com/bentlegen/status/2092606355685216425 Codeberg — https://codeberg.org SourceHut — https://sr.ht Tangled — https://tangled.sh Omarchy — https://omarchy.org hunk - https://hunk.dev pi -"
     }
   ]
 }

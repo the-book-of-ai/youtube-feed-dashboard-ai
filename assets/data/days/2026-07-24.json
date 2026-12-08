@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-07-24T12:00:33+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg",
+      "description": "This video discusses full duplex models. This is the new voice AI paradigm behind recent voice assistant launches, including OpenAI's ChatGPT Live and Thinking Machine's interaction models. We dissect Moshi, the very first full duplex assistant, which was (thankfully!) open-sourced by Kyutai, a non-profit research lab in Paris. We are joined by Neil Zeghidour, its founder and CEO (who recently spun off Gradium, a for-profit arm with backing from NVIDIA). We also discuss the practical trade-offs"
     }
   ]
 }

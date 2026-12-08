@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-06-08T18:23:29+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg",
+      "description": "DOX GitHub: https://github.com/agent0ai/dox DOX is a self-documenting AGENTS.md framework that makes AI coding agents more efficient, reliable, and context-aware in large codebases. Instead of dumping the entire repository into the agent’s context window, DOX gives the agent a map: a tree of local AGENTS.md files coupled directly to your code structure. The idea is simple. Your codebase is already organized into folders like API, frontend, tools, plugins, helpers, and services. DOX attaches"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-07T20:00:11+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/AnUH-wLTizU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/AnUH-wLTizU/hqdefault.jpg",
+      "description": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it. Speaker info: - https://www.philschmid.de/ - https://github.com/philschmid -"
     },
     {
       "id": "ZwgpQoF6094",
@@ -18,7 +19,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-07T15:30:03+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/ZwgpQoF6094/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/ZwgpQoF6094/hqdefault.jpg",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "QFWxR4Hcczc",
@@ -27,7 +29,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-07T15:30:00+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/QFWxR4Hcczc/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QFWxR4Hcczc/hqdefault.jpg",
+      "description": "Qwen 4 35B runs at 32 tokens a second on a 16GB Mac mini from a 23.4GB file, and what decides whether you can use it is the 2GB it leaves behind. In September this channel called the 16GB Mac mini a hard wall for local AI (Don't Buy a Mac Mini For Local AI: https://youtu.be/IRyiP_U7RuA). This week the launch videos call the same Mac a miracle. Both compared the file to the memory. The comparison that matters is what each token touches against the 12.7GB macOS lets the GPU hold on a 16GB Mac,"
     },
     {
       "id": "fbse-wWIjGQ",
@@ -36,7 +39,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-07T15:00:29+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Abstractions Are Dead, Long Live Abstractions - Shadaj Laddad, AWS As coding agents"
     },
     {
       "id": "UZsgAXhuc6Y",
@@ -45,7 +49,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-07T15:00:27+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/UZsgAXhuc6Y/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/UZsgAXhuc6Y/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Bridging Agentic Reasoning and Deterministic Execution - Marcio Klepacz, ComparaCAR Agentic"
     },
     {
       "id": "eSPm7I2bm1M",
@@ -54,7 +59,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-07T15:00:17+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/eSPm7I2bm1M/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/eSPm7I2bm1M/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Evolution, not Revolution: How MCP is Reshaping OAuth - Aaron Parecki, Okta The impulse to"
     },
     {
       "id": "ovEpyYxKJPg",
@@ -63,7 +69,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-07T15:00:04+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/ovEpyYxKJPg/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/ovEpyYxKJPg/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Modern AI systems are no longer limited by models alone. They are increasingly constrained by"
     },
     {
       "id": "BLXKd0IUqM8",
@@ -72,7 +79,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-07T14:00:05+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/BLXKd0IUqM8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BLXKd0IUqM8/hqdefault.jpg",
+      "description": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a completed migration that preserves the intended business logic. Speaker info: -"
     },
     {
       "id": "npeTPuhI454",
@@ -81,7 +89,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-12-07T13:00:06+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/npeTPuhI454/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/npeTPuhI454/hqdefault.jpg",
+      "description": "The frontier labs really want us to believe that \"the singularity\" is imminent. But can we trust them, given their financial incentives? In this video, we look at the public evidence. We talk about Recursive Self-Improvement (RSI) along two axes: 1. Autonomy: how involved are humans in the loop? 2. Feedback strength: how much does one improvement fuel the next? 📚 Papers and posts mentioned ▸ Anthropic, \"When AI builds itself\" (May 2026):"
     },
     {
       "id": "ueLPr_YjAnY",
@@ -90,7 +99,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-07T12:00:14+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg",
+      "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn Secure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code. 00:00 – See How AI Agents Expand Software Security Risk 01:18 – Understand DevSecOps for AI Development 02:49 – Compare DevSecOps with Shift Left Security 04:12 – Control What AI Coding"
     }
   ]
 }

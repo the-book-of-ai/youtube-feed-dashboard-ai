@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-09-02T12:00:11+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg",
+      "description": "In 2021, human listeners in the Blizzard Challenge could no longer tell AI-generated speech from a real voice actor. That's when the classic text-to-speech benchmark saturated. Since then, the field has moved to a harder target: expressiveness. This video is a deep dive into how voice AI labs define, measure, and train for expressive speech. It covers the mean opinion score (MOS), LLM-style arenas and Elo rankings for TTS, AI judges like UTMOS and DNSMOS, whether speech language models (Gemini,"
     }
   ]
 }

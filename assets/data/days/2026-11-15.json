@@ -27,7 +27,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-11-15T13:00:39+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg",
+      "description": "In the 1968 science fiction film \"2001: A Space Odyssey\", HAL 9000 (the onboard computer) refuses to be shut down. In 2016, Stuart Russell (prominent computer scientist at UC Berkeley) formalized this AI alignment problem as \"The off-switch game\". A recent study shows that state-of-the-art LLMs can't play this game. Claude Opus 4.6 attempted to prevent its own shutdown in 20 out of 22 tests. We discuss why current training methods for alignment (RLHF, DPO) are not sufficient for safe AI. This"
     },
     {
       "id": "K6ffYKrlPdU",

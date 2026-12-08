@@ -9,7 +9,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-04T01:00:05+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg",
+      "description": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people. Speaker info: - https://www.linkedin.com/in/itamarf/ - https://www.qodo.ai/"
     },
     {
       "id": "zRCfh7qjHG8",
@@ -18,7 +19,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-03T20:49:37+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/zRCfh7qjHG8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/zRCfh7qjHG8/hqdefault.jpg",
+      "description": "​On Thursday, Dec 10th we'll be hosting our next episode of The Context - a live stream focused on the MCP ecosystem. This episode will feature: ​➡️ Project Byre and Agent Sandboxes Peter Sergeant, Director of AI - ddx Transformation https://github.com/pjlsergeant/byre?utm_source=luma ​Join us for an hour of incredible presentations on how the MCP project is enabling the next generation of AI! Every episode features individuals and organizations innovating around the Model Context Protocol"
     },
     {
       "id": "9myS_IqpAFM",
@@ -36,7 +38,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-03T18:43:15+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/sA_DwJE0SM0/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sA_DwJE0SM0/hqdefault.jpg",
+      "description": "See Schedule For Session Times: https://events.linuxfoundation.org/mcp-dev-summit-nairobi/"
     },
     {
       "id": "xxkW7kxN5JI",
@@ -45,7 +48,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-03T16:00:07+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/xxkW7kxN5JI/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/xxkW7kxN5JI/hqdefault.jpg",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "8ujjkGw97JY",
@@ -54,7 +58,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-03T15:30:25+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg",
+      "description": "Is local AI still safe? For the first time, real malware hid inside AI model files on Hugging Face, and the model weights were never the problem. In this video I take back what I said in October and walk through how two accounts turned \"uncensored\" GGUF models for Ollama, LM Studio and llama.cpp into malware droppers. On November 26th, an account called Mir2k armed two uncensored GGUF models. A Windows trojan had been sitting after the last tensor for days, where llama.cpp, LM Studio and Ollama"
     },
     {
       "id": "wz9xCv_UHts",
@@ -63,7 +68,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-03T15:00:08+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wz9xCv_UHts/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wz9xCv_UHts/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- How Open Standards Become Real: Lessons from Agent Plugins - Jonathan Hefner, Vercel It is"
     },
     {
       "id": "IsLxUZpwlSA",
@@ -72,7 +78,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-12-03T15:00:00+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/IsLxUZpwlSA/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/IsLxUZpwlSA/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Martin Au-yeung from OpenAI's plugin developer platform team shows how to build an interactive"
     },
     {
       "id": "5cLSqc4i3WY",
@@ -81,7 +88,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-03T14:00:37+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg",
+      "description": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path. Speaker info: - https://x.com/nserrino - https://www.linkedin.com/in/natalieserrino/"
     },
     {
       "id": "q90cWKfItQU",
@@ -90,7 +98,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-03T12:00:38+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
+      "description": "Learn more about Artificial Intelligence (AI) here → https://ibm.biz/~k5udQ6lJ3 You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisions still matter. 00:00 – Discover the 7 AI Skills You Actually Need 01:52 – Build Real AI Literacy 03:51 – Ask AI Sharper Questions 05:04 – Collaborate with AI, Don't Just Query It 06:38 – Verify AI"
     }
   ]
 }

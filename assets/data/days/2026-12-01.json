@@ -18,7 +18,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-01T15:30:16+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/yaqm5wg1XXs/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/yaqm5wg1XXs/hqdefault.jpg",
+      "description": "Why is a five-year-old M1 Max or M1 Ultra still so good for local AI, and why is it worth MORE used than it was a year ago? Because the M1 isn't really a chip story, it's a memory story. A 128GB kit of Crucial laptop RAM went from $280 to over $2,300, and a used 2022 M1 Ultra Mac Studio with 128GB built in still sells for about $3,900. Local LLMs on a Mac are limited by memory capacity first and memory bandwidth second, and chip generation comes a distant third. Apple's Max tier only went from"
     },
     {
       "id": "sMkeP2FQWbc",
@@ -36,7 +37,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-01T12:00:16+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg",
+      "description": "Learn more about Data Provenance here → https://ibm.biz/~Jlgfw7KU1 Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 00:00 – Question Where AI Gets Its Answers 00:41 – Identify the 4 Sources of AI Data 01:09 – Trace Pretraining and Fine-Tuning Data 01:58 – Retrieve AI Context with RAG 02:42 – Add Prompts and Tool"
     }
   ]
 }

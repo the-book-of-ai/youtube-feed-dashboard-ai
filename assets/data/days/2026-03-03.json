@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-03-03T13:00:17+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg",
+      "description": "Why can an NVIDIA H100 GPU theoretically generate 62,000 tokens per second when in practice even the best inference engines struggle to reach 200 tokens per second? The answer lies in the memory wall. In this video, we break down why traditional auto-regressive LLMs are memory-bound. Using the roofline model, we analyze how GPU memory bandwidth, arithmetic intensity, and model architecture determine real-world LLM inference performance. We'll cover: • Why an 8B parameter LLM must stream its"
     }
   ]
 }

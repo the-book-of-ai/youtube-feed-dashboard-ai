@@ -9,7 +9,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-06T20:00:30+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/_uyN-ie7L9g/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/_uyN-ie7L9g/hqdefault.jpg",
+      "description": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong. Speaker info: - https://www.cjav.dev/ -"
     },
     {
       "id": "wrSRYBGGgaU",
@@ -18,7 +19,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-06T15:30:01+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wrSRYBGGgaU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wrSRYBGGgaU/hqdefault.jpg",
+      "description": "Did AI break encryption? No. Anthropic's lattice papers are \"galactic\" and harmless, but five days later Anthropic and OpenAI said they found something in today's cryptography, and every post-quantum deadline moved for it. On November 30 Anthropic published four papers attacking lattice cryptography, the math under ML-KEM and ML-DSA. The Cryptography Incident Review Group put the attack at roughly 2^1000 operations against a 2^128 target: quantum-only, no classical speedup. On December 5"
     },
     {
       "id": "u-Gy1PQ4dYw",
@@ -27,7 +29,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-06T14:00:30+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/u-Gy1PQ4dYw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/u-Gy1PQ4dYw/hqdefault.jpg",
+      "description": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead. Speaker info: - https://philipkiely.com/ -"
     },
     {
       "id": "TmtNq5pELvk",
@@ -36,7 +39,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-06T12:00:05+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
+      "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability. 00:00 – See Why One LLM Isn't Enough for AI Agents 00:43 – Understand What Semantic Routing Does 01:14 – Route Models, Reasoning, Security & Cached Answers 01:57 –"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-09-14T11:36:50+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg",
+      "description": "Spynel is a lightweight orchestration layer for working with AI agents through one assistant and one communication channel. Instead of forcing you to jump between separate chats, projects, tools, and coding agents, Spynel gives you a single interface for delegating work and coordinating the systems behind it. It can work through its terminal UI, Telegram, or WhatsApp, while using existing coding harnesses such as Codex and Claude Code to actually perform the work. The project is built around"
     }
   ]
 }

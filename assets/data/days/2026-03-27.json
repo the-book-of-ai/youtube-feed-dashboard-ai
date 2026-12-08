@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-03-27T23:32:19+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg",
+      "description": "Docker Pull Command: docker pull agent0ai/agent-zero:latest Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero"
     }
   ]
 }

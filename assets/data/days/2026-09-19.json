@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-09-19T20:28:09+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg",
+      "description": "Jev is the new model from TypeSafe AI. We got access to it and we're testing it. It does not write essays and it does not chat, it's not an LLM. You hand it a state, it returns a typed judgment: a choice, a yes or no with a probability, a score. Fast enough to sit inside a live loop. So I gave it a live loop: a simulated JFK airport. Realtime voice models handle the talking with the pilots, Jev handles the judgments behind every clearance, and I watch what happens when an AI has to make"
     }
   ]
 }

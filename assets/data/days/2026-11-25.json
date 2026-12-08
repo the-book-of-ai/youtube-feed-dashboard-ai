@@ -18,7 +18,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-11-25T17:26:20+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
+      "description": "How did Anthropic rewrite the API serving every Claude token from Python to Rust? And how has the software engineering role evolved at the company? With Katelyn Lesse, who leads platform engineering at Anthropic and previously led engineering teams at Stripe. Her team owns the Claude API and the infrastructure behind products like Claude Code and Claude Desktop. — *Brought to you by:* • Antithesis – verify your system’s correctness without human review or traditional integration tests – and"
     },
     {
       "id": "CSRrqRC9QJA",
@@ -27,7 +28,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-11-25T15:30:19+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg",
+      "description": "The best GPU for local AI before Qwen 4 drops, ranked on the speed you actually get on day one. Every other list quotes the MTP number, and for Qwen 4's architecture that trick is still stuck in an unmerged llama.cpp pull request. Those GPU lists all pull from one community table measured on Qwen 3.8 27B: a used RTX 3090 at 63 tokens a second, two RTX 5060 Ti 16GB at 76, an RTX 5090 at 155. Those speeds are real on Qwen 3.8, because its multi-token prediction head works today. But Qwen 4's"
     },
     {
       "id": "Xyb1Bn_L2U4",
@@ -45,7 +47,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-11-25T10:30:58+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~NbOgTyIYe What does a $1.2 million AI bug hunt get you? For OpenAI, 948 working Linux kernel exploits. On episode 61 of Security Intelligence, Nick Bradley, San Sanda Htyte and Kimmie Farrington join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, OpenAI’s agents hunt for Linux kernel vulnerabilities and draft patches. Finding a bug and fixing it safely are"
     }
   ]
 }

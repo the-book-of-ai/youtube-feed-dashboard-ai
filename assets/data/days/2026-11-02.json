@@ -18,7 +18,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-11-02T15:31:36+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg",
+      "description": "🐧 Tuxee — the most convenient Linux for servers and AI agents. A lightweight, Debian-based Linux environment with a beautiful web interface, persistent terminals, file management, and zero-config Docker deployment. Built for developers, system administrators, and autonomous AI agents running tools like OpenAI Codex, Claude Code, and other terminal-based coding agents. Run AI agents in persistent Linux terminals, manage files visually, and access your server from anywhere through your browser."
     },
     {
       "id": "kTmUbRVsamo",
@@ -45,7 +46,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-11-02T14:00:24+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg",
+      "description": "In this video, we discuss the core differences between the dominant AI inference chips: NVIDIA GPUs, Google TPUs and Groq LPUs. We cover core concepts including the von Neumann bottleneck, systolic arrays and static scheduling. The video also features snippets from interviews with Jonathan Ross (founder and CEO of Groq, now at NVIDIA) and Abdel Sghiouar (senior developer advocate at Google Cloud). Resources: - TPU v1 paper: https://arxiv.org/abs/1704.04760 - Original systolic arrays paper:"
     },
     {
       "id": "EkdIZXDnRK8",

@@ -9,7 +9,8 @@
       "channel": "Andrej Karpathy",
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "published": "2022-08-16T23:02:58+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg",
+      "description": "Dreams of tattoos. (There are a few discrete jumps in the video because I had to erase portions that got just a little 🌶️, believe I got most of it) Links - Stable diffusion: https://stability.ai/blog - Code used to make this video: https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355 - My twitter: https://twitter.com/karpathy"
     },
     {
       "id": "VMj-3S1tku0",
@@ -18,7 +19,8 @@
       "channel": "Andrej Karpathy",
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "published": "2022-08-16T22:44:26+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg",
+      "description": "This is the most step-by-step spelled-out explanation of backpropagation and training of neural networks. It only assumes basic knowledge of Python and a vague recollection of calculus from high school. Links: - micrograd on github: https://github.com/karpathy/micrograd - jupyter notebooks I built in this video: https://github.com/karpathy/nn-zero-to-hero/tree/master/lectures/micrograd - my website: https://karpathy.ai - my twitter: https://twitter.com/karpathy - \"discussion forum\": nvm, use"
     }
   ]
 }

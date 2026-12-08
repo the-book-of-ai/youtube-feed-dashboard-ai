@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:16:46+00:00",
+  "generated_at": "2026-12-08T18:49:03+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -17,7 +17,7 @@
       "channel": "Kai",
       "date": "2026-12-08",
       "url": "https://www.youtube.com/watch?v=SGh85p5WEQg",
-      "description": "",
+      "description": "Amazon Ergo is a free 1.1 trillion parameter open-weight AI model, and everyone is comparing it to Kimi K3.1 Pro and Opus 5.5. That's the wrong comparison. The one that matters is Ergo on Amazon Bedrock versus Ergo anywhere else, and every one of those exits gets priced against the same number: Amazon's $1 in / $3 out. In this video I price all three ways to run Amazon Ergo yourself: two M5 Ultra Mac Studios, a rented 8x B300 node, and third-party APIs on OpenRouter. I also cover the license",
       "thumbnail": "https://i4.ytimg.com/vi/SGh85p5WEQg/hqdefault.jpg",
       "themes": []
     },
@@ -27,10 +27,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-08",
       "url": "https://www.youtube.com/watch?v=1KedACPCONk",
-      "description": "",
+      "description": "An agent exploring several possible fixes needs isolated copies of more than its conversation. Ankit Mathur explains the infrastructure behind a workforce of agents, from branchable data and persistent memory to sandboxes and file systems. He shows why each branch needs the original working state, how shared memory can be consolidated, and how branching lets agents test competing approaches before changes reach production. Speaker info: - https://www.linkedin.com/in/ankmathur96/ -",
       "thumbnail": "https://i2.ytimg.com/vi/1KedACPCONk/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Hardware"
       ]
     },
     {
@@ -39,7 +40,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-08",
       "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
-      "description": "",
+      "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case. 00:00 – Enter the Pick a Side AI Debate 00:23 – Is Artificial Superintelligence Two Years Away? 03:31 – Can AI Really Understand Anything? 06:22 –",
       "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg",
       "themes": []
     },
@@ -49,7 +50,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-08",
       "url": "https://www.youtube.com/shorts/6SADEAoCELA",
-      "description": "",
+      "description": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i3.ytimg.com/vi/6SADEAoCELA/hqdefault.jpg",
       "themes": []
     },
@@ -59,7 +60,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/shorts/ZwgpQoF6094",
-      "description": "",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i3.ytimg.com/vi/ZwgpQoF6094/hqdefault.jpg",
       "themes": []
     },
@@ -69,10 +70,12 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=ovEpyYxKJPg",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Modern AI systems are no longer limited by models alone. They are increasingly constrained by",
       "thumbnail": "https://i4.ytimg.com/vi/ovEpyYxKJPg/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Evaluation",
+        "MCP"
       ]
     },
     {
@@ -81,7 +84,7 @@
       "channel": "Julia Turc",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=npeTPuhI454",
-      "description": "",
+      "description": "The frontier labs really want us to believe that \"the singularity\" is imminent. But can we trust them, given their financial incentives? In this video, we look at the public evidence. We talk about Recursive Self-Improvement (RSI) along two axes: 1. Autonomy: how involved are humans in the loop? 2. Feedback strength: how much does one improvement fuel the next? 📚 Papers and posts mentioned ▸ Anthropic, \"When AI builds itself\" (May 2026):",
       "thumbnail": "https://i3.ytimg.com/vi/npeTPuhI454/hqdefault.jpg",
       "themes": []
     },
@@ -91,9 +94,11 @@
       "channel": "Kai",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=QFWxR4Hcczc",
-      "description": "",
+      "description": "Qwen 4 35B runs at 32 tokens a second on a 16GB Mac mini from a 23.4GB file, and what decides whether you can use it is the 2GB it leaves behind. In September this channel called the 16GB Mac mini a hard wall for local AI (Don't Buy a Mac Mini For Local AI: https://youtu.be/IRyiP_U7RuA). This week the launch videos call the same Mac a miracle. Both compared the file to the memory. The comparison that matters is what each token touches against the 12.7GB macOS lets the GPU hold on a 16GB Mac,",
       "thumbnail": "https://i2.ytimg.com/vi/QFWxR4Hcczc/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "BLXKd0IUqM8",
@@ -101,7 +106,7 @@
       "channel": "AI Engineer",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
-      "description": "",
+      "description": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a completed migration that preserves the intended business logic. Speaker info: -",
       "thumbnail": "https://i3.ytimg.com/vi/BLXKd0IUqM8/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -113,9 +118,14 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=fbse-wWIjGQ",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Abstractions Are Dead, Long Live Abstractions - Shadaj Laddad, AWS As coding agents",
       "thumbnail": "https://i3.ytimg.com/vi/fbse-wWIjGQ/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Evaluation",
+        "MCP",
+        "Coding"
+      ]
     },
     {
       "id": "AnUH-wLTizU",
@@ -123,9 +133,12 @@
       "channel": "AI Engineer",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
-      "description": "",
+      "description": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it. Speaker info: - https://www.philschmid.de/ - https://github.com/philschmid -",
       "thumbnail": "https://i2.ytimg.com/vi/AnUH-wLTizU/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "eSPm7I2bm1M",
@@ -133,9 +146,11 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=eSPm7I2bm1M",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Evolution, not Revolution: How MCP is Reshaping OAuth - Aaron Parecki, Okta The impulse to",
       "thumbnail": "https://i2.ytimg.com/vi/eSPm7I2bm1M/hqdefault.jpg",
       "themes": [
+        "Agents",
+        "Evaluation",
         "MCP"
       ]
     },
@@ -145,7 +160,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
-      "description": "",
+      "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn Secure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code. 00:00 – See How AI Agents Expand Software Security Risk 01:18 – Understand DevSecOps for AI Development 02:49 – Compare DevSecOps with Shift Left Security 04:12 – Control What AI Coding",
       "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -158,10 +173,12 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-07",
       "url": "https://www.youtube.com/watch?v=UZsgAXhuc6Y",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Bridging Agentic Reasoning and Deterministic Execution - Marcio Klepacz, ComparaCAR Agentic",
       "thumbnail": "https://i2.ytimg.com/vi/UZsgAXhuc6Y/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Evaluation",
+        "MCP"
       ]
     },
     {
@@ -170,10 +187,11 @@
       "channel": "IBM Technology",
       "date": "2026-12-06",
       "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
-      "description": "",
+      "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability. 00:00 – See Why One LLM Isn't Enough for AI Agents 00:43 – Understand What Semantic Routing Does 01:14 – Route Models, Reasoning, Security & Cached Answers 01:57 –",
       "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "LLMs"
       ]
     },
     {
@@ -182,9 +200,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-06",
       "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
-      "description": "",
+      "description": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong. Speaker info: - https://www.cjav.dev/ -",
       "thumbnail": "https://i4.ytimg.com/vi/_uyN-ie7L9g/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "u-Gy1PQ4dYw",
@@ -192,11 +212,12 @@
       "channel": "AI Engineer",
       "date": "2026-12-06",
       "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
-      "description": "",
+      "description": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead. Speaker info: - https://philipkiely.com/ -",
       "thumbnail": "https://i2.ytimg.com/vi/u-Gy1PQ4dYw/hqdefault.jpg",
       "themes": [
         "Agents",
         "Inference",
+        "Hardware",
         "Coding"
       ]
     },
@@ -206,7 +227,7 @@
       "channel": "Kai",
       "date": "2026-12-06",
       "url": "https://www.youtube.com/watch?v=wrSRYBGGgaU",
-      "description": "",
+      "description": "Did AI break encryption? No. Anthropic's lattice papers are \"galactic\" and harmless, but five days later Anthropic and OpenAI said they found something in today's cryptography, and every post-quantum deadline moved for it. On November 30 Anthropic published four papers attacking lattice cryptography, the math under ML-KEM and ML-DSA. The Cryptography Incident Review Group put the attack at roughly 2^1000 operations against a 2^128 target: quantum-only, no classical speedup. On December 5",
       "thumbnail": "https://i4.ytimg.com/vi/wrSRYBGGgaU/hqdefault.jpg",
       "themes": []
     },
@@ -216,7 +237,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/shorts/Bhjbe9i5tCs",
-      "description": "",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
       "themes": []
     },
@@ -226,7 +247,7 @@
       "channel": "Kai",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=is-EGZyc8qM",
-      "description": "",
+      "description": "⭐ OpenUI on GitHub: https://github.com/thesysdev/openui What does it cost to run ChatGPT's new Intelligent UI locally? I rebuilt it with OpenUI, Ollama and Qwen 3.8 27B on a used RTX 3090, then timed it. Every generated screen takes about 28 seconds. This video works out where that time goes, and which fix is free and which costs $4,800. OpenUI is the open-source generative UI framework from Thesys. The model doesn't write HTML. It writes OpenUI Lang, one component per line, and your app",
       "thumbnail": "https://i2.ytimg.com/vi/is-EGZyc8qM/hqdefault.jpg",
       "themes": []
     },
@@ -236,7 +257,7 @@
       "channel": "Kai",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=aTzQHmyQWI0",
-      "description": "",
+      "description": "Looped Qwen 3.8 Flash Next is a 268 MB adapter that cuts Qwen Flash Next's thinking by a third and adds 8 points on LiveCodeBench, but it's the only one of three ways to think less that slows every token down. It's the same looped transformer idea behind Inkling 2 Mini and GLM-5.4, bolted onto a frozen model: layers 16 to 31 run twice, so each token makes 64 layer visits instead of 48. That adds 70.2M parameters and leaves every base weight untouched. It runs today through a Strata fork, and",
       "thumbnail": "https://i2.ytimg.com/vi/aTzQHmyQWI0/hqdefault.jpg",
       "themes": []
     },
@@ -246,9 +267,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
-      "description": "",
+      "description": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment. Speaker info: - https://www.ishaand.com/ -",
       "thumbnail": "https://i3.ytimg.com/vi/JNcLmpm7Gds/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "QMtY2ZVLyUY",
@@ -256,10 +279,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
-      "description": "",
+      "description": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems. Speaker info: - https://x.com/yacinelearning -",
       "thumbnail": "https://i2.ytimg.com/vi/QMtY2ZVLyUY/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Hardware"
       ]
     },
     {
@@ -268,7 +292,7 @@
       "channel": "AI Engineer",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
-      "description": "",
+      "description": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5:00 PM Eastern Venue: Hilton Sydney, Australia Day 2 keynote lineup (Sydney time): 9:00 AM — Welcome to day two 9:05 AM — The State of Open Source AI — Raffi Krikorian, Mozilla 9:25 AM — Who Keeps It",
       "thumbnail": "https://i2.ytimg.com/vi/ijF-QqQzsZM/hqdefault.jpg",
       "themes": []
     },
@@ -278,7 +302,7 @@
       "channel": "AI Engineer",
       "date": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
-      "description": "",
+      "description": "Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central / 5:30 PM Eastern Venue: Hilton Sydney, Australia Day 1 keynote lineup (Sydney time): 9:30 AM — Welcome to AI Engineer Sydney — John Allsopp, Web Directions 9:35 AM — The AI Theory of Constraints —",
       "thumbnail": "https://i3.ytimg.com/vi/foA3Iio0Uzs/hqdefault.jpg",
       "themes": []
     },
@@ -288,7 +312,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/shorts/XXQ0UUxUV90",
-      "description": "",
+      "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM →",
       "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg",
       "themes": []
     },
@@ -298,9 +322,11 @@
       "channel": "Kai",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=3P1VIw47tgQ",
-      "description": "",
+      "description": "What does it really cost to run Qwen 4 35B locally? Qwen4-35B-A3B fits on almost any GPU or Mac, but your real bill depends on how fast your machine reads (prefill), not whether the model fits. Alibaba released Qwen4-35B-A3B on December 4th under Apache 2.0. Every launch video answered \"will it fit on my card?\" It will. The 113.7 GB download is really 57B parameters: a 3B-active mixture-of-experts model plus a 20B n-gram table (the \"engram\") and a 2B draft head. The engram can stay on your SSD,",
       "thumbnail": "https://i4.ytimg.com/vi/3P1VIw47tgQ/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "nPVx2GXAG4Y",
@@ -308,7 +334,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
-      "description": "",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~0PDbQslg1 This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tracing how a paper from 1966 found new applications in machine learning decades later. Then, David and",
       "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
       "themes": []
     },
@@ -318,9 +344,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
-      "description": "",
+      "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts. Speaker info: -",
       "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "9E-5twUHNTM",
@@ -328,7 +356,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/shorts/9E-5twUHNTM",
-      "description": "",
+      "description": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg",
       "themes": []
     },
@@ -338,9 +366,12 @@
       "channel": "AI Engineer",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
-      "description": "",
+      "description": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks. Speaker info: Ross Cefalu: - https://www.linkedin.com/in/rcefalu/ Dex",
       "thumbnail": "https://i4.ytimg.com/vi/OU0iA4Xo3Xw/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "Hs6nyeN5-bw",
@@ -348,9 +379,11 @@
       "channel": "AI Engineer",
       "date": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
-      "description": "",
+      "description": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system. Speaker",
       "thumbnail": "https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "xxkW7kxN5JI",
@@ -358,7 +391,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/shorts/xxkW7kxN5JI",
-      "description": "",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i1.ytimg.com/vi/xxkW7kxN5JI/hqdefault.jpg",
       "themes": []
     },
@@ -368,9 +401,13 @@
       "channel": "AI Engineer",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
-      "description": "",
+      "description": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path. Speaker info: - https://x.com/nserrino - https://www.linkedin.com/in/natalieserrino/",
       "thumbnail": "https://i2.ytimg.com/vi/5cLSqc4i3WY/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Inference",
+        "Coding"
+      ]
     },
     {
       "id": "9myS_IqpAFM",
@@ -388,9 +425,12 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=zRCfh7qjHG8",
-      "description": "",
+      "description": "​On Thursday, Dec 10th we'll be hosting our next episode of The Context - a live stream focused on the MCP ecosystem. This episode will feature: ​➡️ Project Byre and Agent Sandboxes Peter Sergeant, Director of AI - ddx Transformation https://github.com/pjlsergeant/byre?utm_source=luma ​Join us for an hour of incredible presentations on how the MCP project is enabling the next generation of AI! Every episode features individuals and organizations innovating around the Model Context Protocol",
       "thumbnail": "https://i3.ytimg.com/vi/zRCfh7qjHG8/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "MCP"
+      ]
     },
     {
       "id": "u97zh6Rx8to",
@@ -398,7 +438,7 @@
       "channel": "AI Engineer",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
-      "description": "",
+      "description": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people. Speaker info: - https://www.linkedin.com/in/itamarf/ - https://www.qodo.ai/",
       "thumbnail": "https://i2.ytimg.com/vi/u97zh6Rx8to/hqdefault.jpg",
       "themes": []
     },
@@ -408,10 +448,12 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=wz9xCv_UHts",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- How Open Standards Become Real: Lessons from Agent Plugins - Jonathan Hefner, Vercel It is",
       "thumbnail": "https://i4.ytimg.com/vi/wz9xCv_UHts/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Evaluation",
+        "MCP"
       ]
     },
     {
@@ -420,7 +462,7 @@
       "channel": "Kai",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=8ujjkGw97JY",
-      "description": "",
+      "description": "Is local AI still safe? For the first time, real malware hid inside AI model files on Hugging Face, and the model weights were never the problem. In this video I take back what I said in October and walk through how two accounts turned \"uncensored\" GGUF models for Ollama, LM Studio and llama.cpp into malware droppers. On November 26th, an account called Mir2k armed two uncensored GGUF models. A Windows trojan had been sitting after the last tensor for days, where llama.cpp, LM Studio and Ollama",
       "thumbnail": "https://i1.ytimg.com/vi/8ujjkGw97JY/hqdefault.jpg",
       "themes": []
     },
@@ -430,9 +472,11 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=IsLxUZpwlSA",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Martin Au-yeung from OpenAI's plugin developer platform team shows how to build an interactive",
       "thumbnail": "https://i2.ytimg.com/vi/IsLxUZpwlSA/hqdefault.jpg",
       "themes": [
+        "Agents",
+        "Evaluation",
         "MCP"
       ]
     },
@@ -442,7 +486,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
-      "description": "",
+      "description": "Learn more about Artificial Intelligence (AI) here → https://ibm.biz/~k5udQ6lJ3 You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisions still matter. 00:00 – Discover the 7 AI Skills You Actually Need 01:52 – Build Real AI Literacy 03:51 – Ask AI Sharper Questions 05:04 – Collaborate with AI, Don't Just Query It 06:38 – Verify AI",
       "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
       "themes": []
     },
@@ -452,7 +496,7 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-12-03",
       "url": "https://www.youtube.com/watch?v=sA_DwJE0SM0",
-      "description": "",
+      "description": "See Schedule For Session Times: https://events.linuxfoundation.org/mcp-dev-summit-nairobi/",
       "thumbnail": "https://i4.ytimg.com/vi/sA_DwJE0SM0/hqdefault.jpg",
       "themes": [
         "MCP"
@@ -474,9 +518,12 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-12-02",
       "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
-      "description": "",
+      "description": "Why did a fintech company build its own coding agent, managed agent platform, and model router? And what made it decide to start selling some of these tools externally? Today’s guests are Rahul Sengottuvelu, CTO of Ramp, and Veeral Patel, a founding engineer and the Head of Applied AI there. We start with how Rahul merges hundreds of pull requests in his busiest months as CTO, and how Ramp uses AI for everyday office activities like pre-filling forms and cleaning up merchant names on card",
       "thumbnail": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "3xAs2koqpbA",
@@ -484,7 +531,7 @@
       "channel": "Kai",
       "date": "2026-12-02",
       "url": "https://www.youtube.com/watch?v=3xAs2koqpbA",
-      "description": "",
+      "description": "Google DeepMind's chief told the Financial Times that Gemini now helps build the next Gemini, and called it recursive self-improvement. Six weeks earlier, Google's own Gemini 4 safety report said the pace of AI progress hadn't measurably changed. So which one is right? Google shipped four Gemini 4 models in 36 days: Argon (October 13), Carbon (November 10), Hydrogen (November 12) and Neon (November 18). On November 29, Koray Kavukcuoglu credited RSI for both the capability jump and the faster",
       "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg",
       "themes": []
     },
@@ -516,9 +563,11 @@
       "channel": "IBM Technology",
       "date": "2026-12-02",
       "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
-      "description": "",
+      "description": "Visit Security Intelligence podcast page to get more cybersecurity content → https://ibm.biz/~EbIZ7tM1D Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host Amber Forrest to break down three stories about the limits of our security controls. First, Anthropic's Siren puts AI agents in deliberately vulnerable sandboxes to see what tempts them to break out. Turns out,",
       "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "z154n4aT5bw",
@@ -526,7 +575,7 @@
       "channel": "IBM Technology",
       "date": "2026-12-02",
       "url": "https://www.youtube.com/shorts/z154n4aT5bw",
-      "description": "",
+      "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. #aiagents #agentsecurity #aitrust #aiauthorization #aigovernance --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: https://www.youtube.com/@IBMTechnology 🔵 IBM: https://www.youtube.com/@IBM 🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
       "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -538,9 +587,12 @@
       "channel": "Kai",
       "date": "2026-12-01",
       "url": "https://www.youtube.com/watch?v=yaqm5wg1XXs",
-      "description": "",
+      "description": "Why is a five-year-old M1 Max or M1 Ultra still so good for local AI, and why is it worth MORE used than it was a year ago? Because the M1 isn't really a chip story, it's a memory story. A 128GB kit of Crucial laptop RAM went from $280 to over $2,300, and a used 2022 M1 Ultra Mac Studio with 128GB built in still sells for about $3,900. Local LLMs on a Mac are limited by memory capacity first and memory bandwidth second, and chip generation comes a distant third. Apple's Max tier only went from",
       "thumbnail": "https://i2.ytimg.com/vi/yaqm5wg1XXs/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
     },
     {
       "id": "sMkeP2FQWbc",
@@ -558,9 +610,11 @@
       "channel": "IBM Technology",
       "date": "2026-12-01",
       "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
-      "description": "",
+      "description": "Learn more about Data Provenance here → https://ibm.biz/~Jlgfw7KU1 Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 00:00 – Question Where AI Gets Its Answers 00:41 – Identify the 4 Sources of AI Data 01:09 – Trace Pretraining and Fine-Tuning Data 01:58 – Retrieve AI Context with RAG 02:42 – Add Prompts and Tool",
       "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "RAG"
+      ]
     },
     {
       "id": "TI9MiZJnFSg",
@@ -580,9 +634,12 @@
       "channel": "Kai",
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=HlQHw1-5klc",
-      "description": "",
+      "description": "Why is Chinese AI free when China spent billions building it? DeepSeek, Qwen and Kimi give away open-source AI models you can download for free, yet the labs behind them lose more than two for every one they earn. So who is paying the bill, and which part of Chinese AI is actually free? Free means three different things here. The file (the open weights) is already paid for, and running it needs an eight-GPU data-center server that rents for over $40,000 a month. The meter (API inference) is",
       "thumbnail": "https://i1.ytimg.com/vi/HlQHw1-5klc/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Inference",
+        "Hardware"
+      ]
     },
     {
       "id": "sJf0dOU2JJs",
@@ -590,7 +647,7 @@
       "channel": "IBM Technology",
       "date": "2026-11-30",
       "url": "https://www.youtube.com/shorts/sJf0dOU2JJs",
-      "description": "",
+      "description": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex than it seems. #cybersecuritychallenges #vulnerabilitymanagement #legacyapplicationsecurity #patchmanagementrisks #securityvscompatibility --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: https://www.youtube.com/@IBMTechnology 🔵 IBM: https://www.youtube.com/@IBM 🔵 IBM",
       "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg",
       "themes": []
     },
@@ -624,7 +681,7 @@
       "channel": "IBM Technology",
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
-      "description": "",
+      "description": "Learn more about Code Governance here → https://ibm.biz/~mzfEhMuxt AI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code needs before it's ready to ship. 00:00 – Ask If AI-Generated Code Is Ready to Ship 01:04 – Govern AI Coding Agents Across the SDLC 01:37 – Build Guardrails and Validation Into Development 02:16 – Validate AI",
       "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -637,7 +694,7 @@
       "channel": "IBM Technology",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
-      "description": "",
+      "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems. 00:00 – See Why Powerful AI Agents Create Security Risk 00:30 – Understand Prompt Injection Against AI Agents 00:56 – Sandbox AI Agents with Policy Controls 01:32 – Restrict",
       "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -649,7 +706,7 @@
       "channel": "Kai",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=wpla6WXxUbY",
-      "description": "",
+      "description": "Heretic, the uncensored AI tool behind 9,827 abliterated models on Hugging Face, just got archived. Here is what to save tonight, and why the backup everyone is sharing covers only 0.23% of what people actually download. Philipp Emanuel Weidmann (p-e-w) archived Heretic on November 28, 2026 and named no successor. Nothing was deleted: every uncensored model is still on Hugging Face, and Heretic 2.1.0 still installs. What stopped is the merge button. Every architecture fix this year (Qwen 3.5",
       "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg",
       "themes": []
     },
@@ -659,10 +716,11 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=HIVVDNNb_24",
-      "description": "",
+      "description": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian Git gives us a way to automate just about anything. With Git hooks and off-the-shelf security tools, developers have been able to weave all sorts of checks into their Git rituals, 'shifting left' in order to eliminate security rework later. But Git was made for humans, and only the commit was meant to be shared. Today, coding assistants like Cursor, Claude Code, and Copilot can read files, propose",
       "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Coding"
       ]
     },
     {
@@ -683,10 +741,11 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=aHcf51UADUY",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
       "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "MCP"
       ]
     },
     {
@@ -695,7 +754,7 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=y9dJET0EOvI",
-      "description": "",
+      "description": "Is Your Agent Any Good? Lessons From a Wide and a Deep Deployment - Ethan Lo & Jason Jiang, Adaptive Security One of our agents knows its false positive rate to the decimal. For the other few hundred, 🤷‍♂️ That's the gap between two teams at Adaptive Security, an AI cybersecurity startup. AI Enablement (Ethan) rolled out agents to 200+ people in every department. One of the most popular was built by our head of CS over a weekend, and it ran on a Mac mini until it kept falling over. Email",
       "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -707,7 +766,7 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=qgA9xm4GuS4",
-      "description": "",
+      "description": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000 PRs a Week - Joris Bonnefoy, Datadog At Datadog, we ship more than 10,000 pull requests a week. At that scale, human reviewers can't catch every ticking time bomb — the missing timeout that causes a cascading failure, the silent behavioral change that breaks every caller at once, the cold cache that thundering-herds a dependency into the ground. In this talk, we share how we built an agentic review system that catches these",
       "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -719,7 +778,7 @@
       "channel": "AI Engineer",
       "date": "2026-11-29",
       "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
-      "description": "",
+      "description": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application. Speaker info: - https://x.com/TejasKumar_ - https://www.linkedin.com/in/tejasq/ -",
       "thumbnail": "https://i1.ytimg.com/vi/hUCn9ZnXujQ/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -754,7 +813,7 @@
       "channel": "Kai",
       "date": "2026-11-28",
       "url": "https://www.youtube.com/watch?v=PWYEp_jmXHI",
-      "description": "",
+      "description": "Where do you get 24GB of VRAM for local AI now that NVIDIA pulled the RTX 5090 and 5080 from its store? A used RTX 5090 is $6,150 on eBay, a used RTX 3090 is $1,510, and Vast.ai rents both for under 70 cents an hour. So which is cheaper, buying or renting? NVIDIA's US store now tops out at a 16GB RTX 5070 Ti. The 24GB RTX 5080 was reportedly shelved over 3GB GDDR7 chip prices, and Board Channels reported another 20 to 30% cut in gaming GPU supply on November 25th. None of that removed a single",
       "thumbnail": "https://i1.ytimg.com/vi/PWYEp_jmXHI/hqdefault.jpg",
       "themes": [
         "Hardware"
@@ -766,7 +825,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-28",
       "url": "https://www.youtube.com/shorts/Hyko7HFOTt8",
-      "description": "",
+      "description": "with Uday Kiran Medisetty, Distinguished Engineer at Uber See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i1.ytimg.com/vi/Hyko7HFOTt8/hqdefault.jpg",
       "themes": []
     },
@@ -808,9 +867,11 @@
       "channel": "Kai",
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=NGS9OUbCpbs",
-      "description": "",
+      "description": "PolyStrata ran Qwen 3.8 Flash-Next with a 1 million token context on one RTX 5090 and wrote the answer at 66.8 tokens per second. But the first word took 243.5 seconds, and over 98% of the wait was the model reading the prompt, not writing the answer. In this video we read the full November 3rd test report line by line: what the 67 tokens/s actually buys you, why prefill (time to first token) is the real cost at 1M context, and when a local LLM with a million-token context window beats renting",
       "thumbnail": "https://i3.ytimg.com/vi/NGS9OUbCpbs/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "8zo0sFIhTPI",
@@ -818,7 +879,7 @@
       "channel": "IBM Technology",
       "date": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
-      "description": "",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~gZ5HStMQR Could a more pessimistic AI model be a better one? This week on Mixture of Experts, host David Zax is joined by Mihai Criveti, Skyler Speakman and Martin Keen. First, Jensen Huang is back at NVIDIA after less than two weeks away. The panel looks beyond the chips to what makes NVIDIA’s developer ecosystem so valuable. As Mihai puts it, why not give away the recipe if you’re selling the oven? Next, Microsoft",
       "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg",
       "themes": [
         "Hardware"
@@ -852,9 +913,11 @@
       "channel": "Kai",
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=tWQDeS3EXxk",
-      "description": "",
+      "description": "Qwen 3.8 27B now runs on an 8GB GPU with a 200,000-token context, and the file size was never the real problem. The model's notes on your conversation (the KV cache) are what run out of memory first. Qwen 3.8 27B is a 54.66 GB download at full precision. In 13 days, four outside teams shrank it for 8GB graphics cards: Unsloth's UD-IQ2_XS (Nov 11), NariQ and the llamAmpere llama.cpp fork (Nov 20), and PrismML's Ternary Bonsai 2.5 (Nov 24). Every one of them is really an answer to one question:",
       "thumbnail": "https://i1.ytimg.com/vi/tWQDeS3EXxk/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "bFcob2p6u3A",
@@ -872,9 +935,12 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=gEiM4HBtPAU",
-      "description": "",
+      "description": "Are We Ready? Security in a Headless World - Dexter Horthy, HumanLayer, Ian Livingstone, Keycard, Allie Howe, Keycard, Andrew Becherer, Socket & Scott Johnston, Fly.io As software becomes something agents call directly through APIs, MCP endpoints, and tools, the human-facing UI may become optional. But the UI did more for security than we gave it credit for: it constrained actions, showed humans what they were authorizing, and added friction before mistakes compounded. This panel debates",
       "thumbnail": "https://i4.ytimg.com/vi/gEiM4HBtPAU/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "MCP"
+      ]
     },
     {
       "id": "QcRXgSNsgb4",
@@ -882,7 +948,7 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=QcRXgSNsgb4",
-      "description": "",
+      "description": "Agent Governance Lives in the OS - Alexander Sklar & Roberth Karman, Microsoft Governance is what we want from agent systems: to know, and prove, what an agent did, what it was allowed to do, and what it could not. Most of the conversation about how to get there happens at the wrong layer: protocol design, permission prompts, system prompts. Those help. They are not enforcement. What actually decides whether an agent reads your SSH keys is the OS. So, if governance is the goal, OS-level",
       "thumbnail": "https://i2.ytimg.com/vi/QcRXgSNsgb4/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -894,10 +960,12 @@
       "channel": "IBM Technology",
       "date": "2026-11-26",
       "url": "https://www.youtube.com/watch?v=_iTbNy5aOR0",
-      "description": "",
+      "description": "Learn more about Agentic Architecture here → https://ibm.biz/~2K5kbPjQ2 Your AI agent isn't really one workload. Legare Kerrison breaks AI agent architecture into inference, orchestration, tool execution, and persistent state. Learn how each workload changes deployment, scaling, security, and reliability in production. 00:00 – Break an AI Agent Into 4 Workloads 01:00 – Run LLM Inference on the Reasoning Plane 01:57 – Deploy the AI Agent Loop on CPU Infrastructure 03:19 – Secure Tool Calls on",
       "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "LLMs",
+        "Inference"
       ]
     },
     {
@@ -906,9 +974,11 @@
       "channel": "IBM Technology",
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=51rbs_HA3m4",
-      "description": "",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~NbOgTyIYe What does a $1.2 million AI bug hunt get you? For OpenAI, 948 working Linux kernel exploits. On episode 61 of Security Intelligence, Nick Bradley, San Sanda Htyte and Kimmie Farrington join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, OpenAI’s agents hunt for Linux kernel vulnerabilities and draft patches. Finding a bug and fixing it safely are",
       "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "9oNvKMd7xJo",
@@ -916,9 +986,12 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=9oNvKMd7xJo",
-      "description": "",
+      "description": "How did Anthropic rewrite the API serving every Claude token from Python to Rust? And how has the software engineering role evolved at the company? With Katelyn Lesse, who leads platform engineering at Anthropic and previously led engineering teams at Stripe. Her team owns the Claude API and the infrastructure behind products like Claude Code and Claude Desktop. — *Brought to you by:* • Antithesis – verify your system’s correctness without human review or traditional integration tests – and",
       "thumbnail": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Inference",
+        "Coding"
+      ]
     },
     {
       "id": "Xyb1Bn_L2U4",
@@ -938,9 +1011,11 @@
       "channel": "Kai",
       "date": "2026-11-25",
       "url": "https://www.youtube.com/watch?v=CSRrqRC9QJA",
-      "description": "",
+      "description": "The best GPU for local AI before Qwen 4 drops, ranked on the speed you actually get on day one. Every other list quotes the MTP number, and for Qwen 4's architecture that trick is still stuck in an unmerged llama.cpp pull request. Those GPU lists all pull from one community table measured on Qwen 3.8 27B: a used RTX 3090 at 63 tokens a second, two RTX 5060 Ti 16GB at 76, an RTX 5090 at 155. Those speeds are real on Qwen 3.8, because its multi-token prediction head works today. But Qwen 4's",
       "thumbnail": "https://i4.ytimg.com/vi/CSRrqRC9QJA/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "wrfbI5eyLAI",
@@ -960,9 +1035,11 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-24",
       "url": "https://www.youtube.com/shorts/eqptplRWu2k",
-      "description": "",
+      "description": "with Titus Winters, co-author of Software Engineering at Google See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i2.ytimg.com/vi/eqptplRWu2k/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "OX9-zSfT4xI",
@@ -1036,10 +1113,11 @@
       "channel": "Agent Zero",
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=u-kn-BEvU5U",
-      "description": "",
+      "description": "Chadwick (aka Terminally Lazy) walks through DB Hub, an Agent Zero plugin that lets you replace or extend Agent Zero’s built-in memory with an external database. Follow along as he sets up a Neon connection, enables it for memory, and confirms where a new memory is saved. Then he connects to a Qdrant cloud cluster, tests writing, recalling, and deleting memories, and inspects the saved entries and vectors from inside Agent Zero. The demo also covers how DB Hub creates the tables and collections",
       "thumbnail": "https://i2.ytimg.com/vi/u-kn-BEvU5U/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Hardware"
       ]
     },
     {
@@ -1148,7 +1226,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-21",
       "url": "https://www.youtube.com/shorts/q8I-wmLaMfs",
-      "description": "",
+      "description": "with Will Larson, 3x CTO, 4x book author See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i2.ytimg.com/vi/q8I-wmLaMfs/hqdefault.jpg",
       "themes": []
     },
@@ -1269,9 +1347,13 @@
       "channel": "Agentic AI Foundation",
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=aRFozqX4Adw",
-      "description": "",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- ​On Thursday, Dec 3rd we'll be hosting our next episode of The Context - a live stream focused",
       "thumbnail": "https://i2.ytimg.com/vi/aRFozqX4Adw/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Evaluation",
+        "MCP"
+      ]
     },
     {
       "id": "shAxoFnjtRI",
@@ -1301,7 +1383,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-18",
       "url": "https://www.youtube.com/shorts/6ZtSLtqdBlQ",
-      "description": "",
+      "description": "Satya Nadella: \"Treat AI agents like an insider risk\" From The Pragmatic Engineer Podcast Watch the full episode at pragmaticpodcast.com",
       "thumbnail": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -1313,7 +1395,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=4Cjb7691GJ8",
-      "description": "",
+      "description": "In this conversation, we step into the world of an AI-pilled CEO to explore how their startup works. This episode might as well be a way of succeeding that contradicts the growing convention that AI spending costs are too high and must be clamped down on. Harjot Gill is founder and CEO of CodeRabbit, an AI code review business, and he shipped over 5,000 pull requests last month, spending on AI at a monthly run rate of $250,000(!) It’s certainly not a conventional approach and Harjot gets into",
       "thumbnail": "https://i1.ytimg.com/vi/4Cjb7691GJ8/hqdefault.jpg",
       "themes": []
     },
@@ -1373,9 +1455,11 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-17",
       "url": "https://www.youtube.com/shorts/YFEYYCQIR9A",
-      "description": "",
+      "description": "with Titus Winters, co-author of Software Engineering at Google See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "1kP4dQtUT50",
@@ -1426,7 +1510,7 @@
       "channel": "Agent Zero",
       "date": "2026-11-17",
       "url": "https://www.youtube.com/watch?v=BwijQwOVe2E",
-      "description": "",
+      "description": "Chadwick (aka Terminally Lazy) explores the Open UI plugin for Agent Zero, turning chat requests into interactive interfaces with buttons, tabs, cards, charts, and graphs. The demo starts with checking a connected inbox, building an agenda, and sending it by email. Then things get playful with a button you’re told not to press, a choose-your-own-adventure game, and a fictional dragon adoption catalog. Finally, Chad tries a spaceship mission control dashboard with interactive charts and asks",
       "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -1470,7 +1554,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-16",
       "url": "https://www.youtube.com/watch?v=0NE89Nzfk20",
-      "description": "",
+      "description": "What does software engineering look like when generating code becomes cheap, and verifying it becomes the hard part? With Satya Nadella, Microsoft’s CEO, who is one of the very few Big Tech CEOs who started his career as a software engineer (back at Sun Microsystems). He joins me to discuss how building software is changing inside Microsoft, and what these changes mean for engineers. — *Brought to you by:* • turbopuffer – a vector and full-text search engine built on object storage. It’s fast,",
       "thumbnail": "https://i1.ytimg.com/vi/0NE89Nzfk20/hqdefault.jpg",
       "themes": [
         "Coding"
@@ -1506,9 +1590,11 @@
       "channel": "Julia Turc",
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=LElQ0yhTGL8",
-      "description": "",
+      "description": "In the 1968 science fiction film \"2001: A Space Odyssey\", HAL 9000 (the onboard computer) refuses to be shut down. In 2016, Stuart Russell (prominent computer scientist at UC Berkeley) formalized this AI alignment problem as \"The off-switch game\". A recent study shows that state-of-the-art LLMs can't play this game. Claude Opus 4.6 attempted to prevent its own shutdown in 20 out of 22 tests. We discuss why current training methods for alignment (RLHF, DPO) are not sufficient for safe AI. This",
       "thumbnail": "https://i1.ytimg.com/vi/LElQ0yhTGL8/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "j-VqPVjztJE",
@@ -1546,7 +1632,7 @@
       "channel": "The Pragmatic Engineer",
       "date": "2026-11-14",
       "url": "https://www.youtube.com/shorts/BFI2iykN0Yc",
-      "description": "",
+      "description": "with Matt Pocock - educator, software engineer & creator of /grill-me See the full episode on The Pragmatic Engineer Podcast",
       "thumbnail": "https://i3.ytimg.com/vi/BFI2iykN0Yc/hqdefault.jpg",
       "themes": []
     },
@@ -2248,7 +2334,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-11-06",
       "url": "https://www.youtube.com/watch?v=dgJTsBdvgkg",
-      "description": "",
+      "description": "00:00 Cold open 00:04:49 Model preferences & AI coworkers 00:11:26 Opus 5.5 is good 00:18:26 Is desktop software dead? 00:28:38 Do we still own our computers? 00:35:09 The cost of AI convenience 00:42:13 Building what you couldn't before 00:48:52 Thorsten Ball's agent rules 01:23:21 Season one wrap Pi - https://pi.dev Hunk - https://hunk.dev Ben’s IRC client - https://github.com/benvinegar/opentui-irc Sponsored by Modem - https://modem.ai Earendil - https://earendil.com/ Armin Ronacher -",
       "thumbnail": "https://i1.ytimg.com/vi/dgJTsBdvgkg/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -2498,10 +2584,11 @@
       "channel": "Agent Zero",
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=RdexB39ISjg",
-      "description": "",
+      "description": "🐧 Tuxee — the most convenient Linux for servers and AI agents. A lightweight, Debian-based Linux environment with a beautiful web interface, persistent terminals, file management, and zero-config Docker deployment. Built for developers, system administrators, and autonomous AI agents running tools like OpenAI Codex, Claude Code, and other terminal-based coding agents. Run AI agents in persistent Linux terminals, manage files visually, and access your server from anywhere through your browser.",
       "thumbnail": "https://i3.ytimg.com/vi/RdexB39ISjg/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Coding"
       ]
     },
     {
@@ -2510,9 +2597,10 @@
       "channel": "Julia Turc",
       "date": "2026-11-02",
       "url": "https://www.youtube.com/watch?v=yTXHZxXXjPI",
-      "description": "",
+      "description": "In this video, we discuss the core differences between the dominant AI inference chips: NVIDIA GPUs, Google TPUs and Groq LPUs. We cover core concepts including the von Neumann bottleneck, systolic arrays and static scheduling. The video also features snippets from interviews with Jonathan Ross (founder and CEO of Groq, now at NVIDIA) and Abdel Sghiouar (senior developer advocate at Google Cloud). Resources: - TPU v1 paper: https://arxiv.org/abs/1704.04760 - Original systolic arrays paper:",
       "thumbnail": "https://i2.ytimg.com/vi/yTXHZxXXjPI/hqdefault.jpg",
       "themes": [
+        "Inference",
         "Hardware"
       ]
     },
@@ -2769,9 +2857,11 @@
       "channel": "Julia Turc",
       "date": "2026-10-25",
       "url": "https://www.youtube.com/watch?v=ug9el1OGGEw",
-      "description": "",
+      "description": "Fireworks is offering $100 in free credits for 1,000 of my Patreon members (including free tier). Claim your free Fireworks credits here: https://forms.gle/vmQ5Xhv4EaxHuhLJA Why does LoRA work with rank 1? Fine-tuning, intrinsic dimension, and the geometry of low-rank adaptation LoRA (Low-Rank Adaptation) is the most popular way to fine-tune LLMs — it can teach a 2.8-trillion-parameter model like Kimi K3 a new skill by training less than 0.2% of its weights. But why does such a tiny rank work?",
       "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "TZMu0LhTG6k",
@@ -2938,7 +3028,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-10-16",
       "url": "https://www.youtube.com/watch?v=HDdbU10r7Js",
-      "description": "",
+      "description": "00:00 Cold Open 00:22 Intro 04:43 The Curiosity Test 09:57 Boom and Bust 17:14 DHH Comes Around 34:50 Pi Durable 42:31 Live Lisp Demo 50:37 Why Lisp Died 59:37 Code Mode 01:05:17 Black-Box Agents 01:29:44 Labs Can't Fail 01:31:38 Who Wants This? How to Ralph Wiggum – https://github.com/ghuntley/how-to-ralph-wiggum Geoff’s advice for students – https://ghuntley.com/screwed/ DHH’s Rails World keynote – https://www.youtube.com/watch?v=vDjW_dRyKXY Pi Durable – https://earendil.com/posts/pi-durable/",
       "thumbnail": "https://i1.ytimg.com/vi/HDdbU10r7Js/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -2973,9 +3063,11 @@
       "channel": "Armin Ronacher",
       "date": "2026-10-15",
       "url": "https://www.youtube.com/watch?v=_35OxmSp5EM",
-      "description": "",
+      "description": "A small little demo of a dungeon crawler I build with my kids, and how I'm using an agent to also explain how it works so they can better understand it. Code: https://github.com/mitsuhiko/dungeon-crawler Game: https://mitsuhiko.github.io/dungeon-crawler/ Interactive Learn Page: https://mitsuhiko.github.io/dungeon-crawler/learn/ The agent uses pi-durable: https://github.com/earendil-works/pi/tree/main/packages/durable",
       "thumbnail": "https://i4.ytimg.com/vi/_35OxmSp5EM/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "0PlOtbQIknk",
@@ -3077,7 +3169,7 @@
       "channel": "Julia Turc",
       "date": "2026-10-07",
       "url": "https://www.youtube.com/watch?v=jh9LF6Lc3Vs",
-      "description": "",
+      "description": "Trump wants to rename \"Artificial Intelligence\" to \"Super Intelligence\". But this isn't the first time the field has changed its name. Over the past 70 years it has gone by more than a dozen: cybernetics, complex information processing, neurodynamics, connectionism, machine learning, deep learning, AGI... And \"Artificial Intelligence\" itself was coined in 1955 partly to avoid one man: Norbert Wiener. In this video we follow the history of the name: Wiener's cybernetics, John McCarthy's",
       "thumbnail": "https://i3.ytimg.com/vi/jh9LF6Lc3Vs/hqdefault.jpg",
       "themes": []
     },
@@ -3121,7 +3213,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-10-01",
       "url": "https://www.youtube.com/watch?v=y0lykS_IIt4",
-      "description": "",
+      "description": "Christian showing Pi Durable Pi Durable Announcement: https://earendil.com/posts/pi-durable/ Pi: https://pi.dev/",
       "thumbnail": "https://i2.ytimg.com/vi/y0lykS_IIt4/hqdefault.jpg",
       "themes": []
     },
@@ -3151,10 +3243,11 @@
       "channel": "Agent Zero",
       "date": "2026-09-19",
       "url": "https://www.youtube.com/watch?v=MZgAj3OZVPo",
-      "description": "",
+      "description": "Jev is the new model from TypeSafe AI. We got access to it and we're testing it. It does not write essays and it does not chat, it's not an LLM. You hand it a state, it returns a typed judgment: a choice, a yes or no with a probability, a score. Fast enough to sit inside a live loop. So I gave it a live loop: a simulated JFK airport. Realtime voice models handle the talking with the pilots, Jev handles the judgments behind every clearance, and I watch what happens when an AI has to make",
       "thumbnail": "https://i2.ytimg.com/vi/MZgAj3OZVPo/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "LLMs"
       ]
     },
     {
@@ -3163,9 +3256,12 @@
       "channel": "Agent Zero",
       "date": "2026-09-14",
       "url": "https://www.youtube.com/watch?v=-dq5PkLdAZ0",
-      "description": "",
+      "description": "Spynel is a lightweight orchestration layer for working with AI agents through one assistant and one communication channel. Instead of forcing you to jump between separate chats, projects, tools, and coding agents, Spynel gives you a single interface for delegating work and coordinating the systems behind it. It can work through its terminal UI, Telegram, or WhatsApp, while using existing coding harnesses such as Codex and Claude Code to actually perform the work. The project is built around",
       "thumbnail": "https://i2.ytimg.com/vi/-dq5PkLdAZ0/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "9UAxrdcDjjU",
@@ -3173,10 +3269,11 @@
       "channel": "Armin Ronacher",
       "date": "2026-09-09",
       "url": "https://www.youtube.com/watch?v=9UAxrdcDjjU",
-      "description": "",
+      "description": "00:00 Cold Open and Episode Kickoff 03:52 AI Watermarking 11:32 Slop and LLM Writing 17:19 Cursor and OpenAI 28:00 Model Loyalty 30:38 Open-Weight Models 45:05 Cloud Coding Agents 56:26 GitHub Under Siege 01:04:05 What We’ve Learned 01:15:05 Vibe vs Craft Ben’s cyclomatic-complexity post — https://x.com/bentlegen/status/2092606355685216425 Codeberg — https://codeberg.org SourceHut — https://sr.ht Tangled — https://tangled.sh Omarchy — https://omarchy.org hunk - https://hunk.dev pi -",
       "thumbnail": "https://i2.ytimg.com/vi/9UAxrdcDjjU/hqdefault.jpg",
       "themes": [
         "Agents",
+        "LLMs",
         "Coding"
       ]
     },
@@ -3186,9 +3283,12 @@
       "channel": "Julia Turc",
       "date": "2026-09-02",
       "url": "https://www.youtube.com/watch?v=B48IB_ndEoc",
-      "description": "",
+      "description": "In 2021, human listeners in the Blizzard Challenge could no longer tell AI-generated speech from a real voice actor. That's when the classic text-to-speech benchmark saturated. Since then, the field has moved to a harder target: expressiveness. This video is a deep dive into how voice AI labs define, measure, and train for expressive speech. It covers the mean opinion score (MOS), LLM-style arenas and Elo rankings for TTS, AI judges like UTMOS and DNSMOS, whether speech language models (Gemini,",
       "thumbnail": "https://i3.ytimg.com/vi/B48IB_ndEoc/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs",
+        "Evaluation"
+      ]
     },
     {
       "id": "c1L12iSM5p8",
@@ -3196,7 +3296,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-08-17",
       "url": "https://www.youtube.com/watch?v=c1L12iSM5p8",
-      "description": "",
+      "description": "0:00 Welcome back 1:48 New Model Names, New Security Holes 8:52 When \"Review This PR\" Means \"Merge It\" 17:08 The Overton Window of Agent Autonomy 28:34 You Don't Know What You're Buying 42:38 The $500 Side Project 53:02 The AI in Your Car Is Bad for a Reason 55:36 Revenge of the Terminal 1:07:10 Free Tokens Are Money 1:18:26 Laptops as Thin Clients 🆕 SoAC website: https://soac.dev Hugging Face agent intrusion timeline: https://huggingface.co/blog/agent-intrusion-technical-timeline Simon",
       "thumbnail": "https://i4.ytimg.com/vi/c1L12iSM5p8/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -3209,7 +3309,7 @@
       "channel": "Julia Turc",
       "date": "2026-08-07",
       "url": "https://www.youtube.com/watch?v=rci4wP93I14",
-      "description": "",
+      "description": "ChatGPT Voice, despite its general intelligence and audio fluency, fails in unexpected (and often trivial) ways, including counting letters or keeping track of time. Even the newest update (GPT-Live) suffers from many of these issues. Jiameng Gao is a voice AI expert, who has built two startups in the space. We watch videos from @HuskIRL with ChatGPT failures and hypothesize what could be causing them. 🔗 Jiameng Gao: https://www.linkedin.com/in/jiameng-gao-9bba7378/ https://router.audio/ 00:00",
       "thumbnail": "https://i3.ytimg.com/vi/rci4wP93I14/hqdefault.jpg",
       "themes": []
     },
@@ -3219,10 +3319,11 @@
       "channel": "Agent Zero",
       "date": "2026-07-27",
       "url": "https://www.youtube.com/shorts/qVy9ngO8vDE",
-      "description": "",
+      "description": "Interested in quality and efficiency of your coding AI agents? Maybe it's time to switch from Claude Code to Agent Zero... Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i2.ytimg.com/vi/qVy9ngO8vDE/hqdefault.jpg",
       "themes": [
-        "Agents"
+        "Agents",
+        "Coding"
       ]
     },
     {
@@ -3231,9 +3332,11 @@
       "channel": "Julia Turc",
       "date": "2026-07-24",
       "url": "https://www.youtube.com/watch?v=kOD9rMhn4f4",
-      "description": "",
+      "description": "This video discusses full duplex models. This is the new voice AI paradigm behind recent voice assistant launches, including OpenAI's ChatGPT Live and Thinking Machine's interaction models. We dissect Moshi, the very first full duplex assistant, which was (thankfully!) open-sourced by Kyutai, a non-profit research lab in Paris. We are joined by Neil Zeghidour, its founder and CEO (who recently spun off Gradium, a for-profit arm with backing from NVIDIA). We also discuss the practical trade-offs",
       "thumbnail": "https://i4.ytimg.com/vi/kOD9rMhn4f4/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "_lfpEy_9vf0",
@@ -3241,7 +3344,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-07-13",
       "url": "https://www.youtube.com/watch?v=_lfpEy_9vf0",
-      "description": "",
+      "description": "00:00 Cold Open 00:50 Live-ish from Vienna: Meet Mario Zechner 06:43 Vibe-Checking Fable 21:35 RL 101 & How Harnesses Normalize Model Jank 36:56 When Models Get Worse, Will You Know? 47:21 GLM-5.2 and Open Weights 51:18 Agent Loops, Trust, and ROI 01:09:00 AI Taxed Your Nintendo Switch 01:17:23 Handling AI FOMO & Closing Pi: https://pi.dev hunk (terminal diffs): https://hunk.dev Sideshow: https://sideshow.sh The original Ralph loop — https://ghuntley.com/ralph/ Mario Zechner on X:",
       "thumbnail": "https://i4.ytimg.com/vi/_lfpEy_9vf0/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -3254,7 +3357,7 @@
       "channel": "Julia Turc",
       "date": "2026-06-22",
       "url": "https://www.youtube.com/watch?v=hyhANozV9Nw",
-      "description": "",
+      "description": "This video dissects Voxtral Realtime and Voxtral TTS from Mistral as case studies for modern *realtime* voice models. Mistral Studio: https://mistr.al/audio-juliaturc-yt Voxtral Realtime: https://arxiv.org/abs/2602.11298 Voxtral TTS: https://arxiv.org/abs/2603.25551 We also cover important milestones in the history of speech models, including: • OpenAI's Whisper • Whisper Streaming • WaveNet And a few foundational concepts: • Audio samples vs frames • Audio quantization: →Vector Quantization /",
       "thumbnail": "https://i1.ytimg.com/vi/hyhANozV9Nw/hqdefault.jpg",
       "themes": []
     },
@@ -3264,7 +3367,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-06-12",
       "url": "https://www.youtube.com/watch?v=QqtW2q9ftu0",
-      "description": "",
+      "description": "00:00:00 Introduction 7:00 Looping & the token haves and have nots 17:59 They really want you to buy tokens 34:34 Will Bun be the first truly valuable slop fork? 52:30 Open-weight models and running locally 1:05:32 Year out predictions 1:18:01 Dead internet & where the good software went 1:32:05 Open source, copyright & the concentration of power \"AI Changes Everything\" (Armin's June 2025 blog post): https://lucumr.pocoo.org/2025/6/4/changes/ Claude Code subscription changes:",
       "thumbnail": "https://i2.ytimg.com/vi/QqtW2q9ftu0/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -3277,9 +3380,11 @@
       "channel": "Agent Zero",
       "date": "2026-06-11",
       "url": "https://www.youtube.com/watch?v=QpgQnShtBcI",
-      "description": "",
+      "description": "Agent Zero has a live bounty challenge on X: convince the real @hackingA0 bot to reveal its hidden secret phrase and you can win a prize. In this video I explain how the bounty works, what the rules are, how the Agent Zero Twitter bot is connected to a real Agent Zero instance, and why extracting the secret is harder than simply jailbreaking a prompt. I also reveal an important hint about how the secret is protected internally, then try a few attacks myself to see how far we can get. Bounty",
       "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "hzpAKA67dX0",
@@ -3287,9 +3392,13 @@
       "channel": "Julia Turc",
       "date": "2026-06-11",
       "url": "https://www.youtube.com/watch?v=hzpAKA67dX0",
-      "description": "",
+      "description": "Jonathan Ross is the founder of Groq, a hardware chip specifically designed for LLM inference, which entered a $20 billion strategic agreement with NVIDIA. Topics covered: • The \"success disaster\" at Google that led to the TPU and eventually Groq • LPU vs. GPU: Pareto curves, cost-per-token, and when each wins • Static scheduling • Mixture-of-experts models • Auto-regressive vs. diffusion models • How Groq and NVIDIA's Vera Rubin work together at inference time • Jevons Paradox: why cheaper AI",
       "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs",
+        "Inference",
+        "Hardware"
+      ]
     },
     {
       "id": "NVkRkioBXQc",
@@ -3297,9 +3406,10 @@
       "channel": "Agent Zero",
       "date": "2026-06-08",
       "url": "https://www.youtube.com/watch?v=NVkRkioBXQc",
-      "description": "",
+      "description": "DOX GitHub: https://github.com/agent0ai/dox DOX is a self-documenting AGENTS.md framework that makes AI coding agents more efficient, reliable, and context-aware in large codebases. Instead of dumping the entire repository into the agent’s context window, DOX gives the agent a map: a tree of local AGENTS.md files coupled directly to your code structure. The idea is simple. Your codebase is already organized into folders like API, frontend, tools, plugins, helpers, and services. DOX attaches",
       "thumbnail": "https://i3.ytimg.com/vi/NVkRkioBXQc/hqdefault.jpg",
       "themes": [
+        "Agents",
         "Coding"
       ]
     },
@@ -3309,9 +3419,12 @@
       "channel": "Julia Turc",
       "date": "2026-05-23",
       "url": "https://www.youtube.com/watch?v=MqjvfJTCuqw",
-      "description": "",
+      "description": "In this video, we answer a question that should be easy, but it’s actually hard: What are world models? We look at the two main schools of thought (generative and predictive) and the three main categories of applications (synthetic data generation, interactive environments, and autonomous agents). ▶️ Full interview with TJ Galda (senior director at NVIDIA Cosmos): https://youtu.be/az27Vbi8SCg?si=1PEC3wZxsBEnZBit 📚 Full reading list (free): https://www.patreon.com/posts/159215172 Models,",
       "thumbnail": "https://i2.ytimg.com/vi/MqjvfJTCuqw/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Hardware"
+      ]
     },
     {
       "id": "JM1sIVIZYRg",
@@ -3319,7 +3432,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-05-11",
       "url": "https://www.youtube.com/watch?v=JM1sIVIZYRg",
-      "description": "",
+      "description": "00:00:00 Introduction 00:02:14 AI Engineer Europe and Miami recap 00:10:04 RAM, SSDs, and the rising cost of compute 00:17:05 AI security harnesses and slop vulnerabilities 00:22:37 Enterprises clamp down on token spend 00:26:23 The beginning of the end of subsidies 00:36:33 Why Pi got acquired 00:45:29 xAI, Cursor, and why traces are gold 00:57:25 GitHub outages and leaving the platform 01:03:33 CVS, Subversion, and how GitHub won 01:20:06 Side projects w/ Kids, Pi Draw, and Termdraw 01:25:24",
       "thumbnail": "https://i3.ytimg.com/vi/JM1sIVIZYRg/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -3332,7 +3445,7 @@
       "channel": "Agent Zero",
       "date": "2026-04-21",
       "url": "https://www.youtube.com/watch?v=CNRHxEZ8yqs",
-      "description": "",
+      "description": "Space Agent is a browser-first AI agent runtime and open source AI workspace built for people who want more than a fixed chatbot UI. Instead of trapping the agent inside a static app, Space Agent lets the AI reshape the interface, build tools and workflows directly into the running workspace, and extend itself through simple SKILL.md files. It is modular, token-efficient, and designed for real AI agent development, custom AI tools, workflow automation, and browser-based AI experiences. You can",
       "thumbnail": "https://i4.ytimg.com/vi/CNRHxEZ8yqs/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3344,7 +3457,7 @@
       "channel": "Agent Zero",
       "date": "2026-04-16",
       "url": "https://www.youtube.com/watch?v=a6ScblkHEx4",
-      "description": "",
+      "description": "How to Install AgentZero: https://www.youtube.com/watch?v=k78HX_RA9Q0 How to Update AgentZero: https://youtu.be/t9gb9KcSzQ8?t=23 Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i2.ytimg.com/vi/a6ScblkHEx4/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3356,7 +3469,7 @@
       "channel": "Julia Turc",
       "date": "2026-04-12",
       "url": "https://www.youtube.com/watch?v=3mFNpeJQjmw",
-      "description": "",
+      "description": "In-depth analysis of the Flow Matching training algorithm. 🎮 Companion interactive tutorial (free, no sign-in): https://diffusion.fyi ▶️ Diffusion models playlist: https://youtube.com/playlist?list=PL4bm2lr9UVG3SN79Y6WBe4OOlEiO88vie&si=S6yXhaPK-H0T75MA 📚 Papers: (These are concurrent works, all credited for the algorithm) Flow Matching: https://arxiv.org/abs/2210.02747 Rectified Flow: https://arxiv.org/abs/2209.03003 Stochastic Interpolants: https://arxiv.org/abs/2209.15571 00:00 Intro 01:13",
       "thumbnail": "https://i4.ytimg.com/vi/3mFNpeJQjmw/hqdefault.jpg",
       "themes": []
     },
@@ -3366,7 +3479,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-04-10",
       "url": "https://www.youtube.com/watch?v=qCpY4K9jtOg",
-      "description": "",
+      "description": "00:00 Welcome back 02:34 The end of the IDE is premature 10:36 Cloudflare: the slop fork kings? 15:50 The looming quality problem 31:15 Agents: good at finding vulnerabilities 43:00 Time to slow down? 45:20 Token substance abuse 01:04:00 Will new models fix everything? 01:28:00 The growing tech disparity Hunk terminal diffs: https://github.com/modem-dev/hunk Emdash: https://blog.cloudflare.com/emdash-wordpress/ Thoughts on slowing the *** down:",
       "thumbnail": "https://i2.ytimg.com/vi/qCpY4K9jtOg/hqdefault.jpg",
       "themes": [
         "Agents",
@@ -3379,7 +3492,7 @@
       "channel": "Agent Zero",
       "date": "2026-04-06",
       "url": "https://www.youtube.com/watch?v=t9gb9KcSzQ8",
-      "description": "",
+      "description": "Google Account App Password Link: https://myaccount.google.com/apppasswords Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i1.ytimg.com/vi/t9gb9KcSzQ8/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3391,7 +3504,7 @@
       "channel": "Armin Ronacher",
       "date": "2026-03-29",
       "url": "https://www.youtube.com/watch?v=2XhV3DsGm8Y",
-      "description": "",
+      "description": "Yury shows me his lat.md project which attemps to combine spec driven development with a knowledge graph. Links: - Website: https://lat.md/ - On Github: https://github.com/1st1/lat.md",
       "thumbnail": "https://i3.ytimg.com/vi/2XhV3DsGm8Y/hqdefault.jpg",
       "themes": []
     },
@@ -3401,7 +3514,7 @@
       "channel": "Agent Zero",
       "date": "2026-03-27",
       "url": "https://www.youtube.com/watch?v=wv8smHIuiyg",
-      "description": "",
+      "description": "Docker Pull Command: docker pull agent0ai/agent-zero:latest Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i4.ytimg.com/vi/wv8smHIuiyg/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3413,7 +3526,7 @@
       "channel": "Agent Zero",
       "date": "2026-03-25",
       "url": "https://www.youtube.com/watch?v=k78HX_RA9Q0",
-      "description": "",
+      "description": "Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i4.ytimg.com/vi/k78HX_RA9Q0/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3425,9 +3538,12 @@
       "channel": "Armin Ronacher",
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=emCELbzi0LY",
-      "description": "",
+      "description": "Livestream from New Systems (NYC) — Pi is the extensible coding agent behind OpenClaw. Featuring a talk from Daniel Griesser on his journey with Pi, a live AMA with Pi creator Mario Zechner and Armin Ronacher, plus a Pi extensions tour with Ben Vinegar. March 14, 12pm–4pm EST.",
       "thumbnail": "https://i2.ytimg.com/vi/emCELbzi0LY/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "cQ0J3g6jRHc",
@@ -3435,9 +3551,12 @@
       "channel": "Armin Ronacher",
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=cQ0J3g6jRHc",
-      "description": "",
+      "description": "Livestream from New Systems (NYC) — Pi is the extensible coding agent behind OpenClaw. Featuring a talk from Daniel Griesser on his journey with Pi, a live AMA with Pi creator Mario Zechner and Armin Ronacher, plus a Pi extensions tour with Ben Vinegar. March 14, 12pm–4pm EST.",
       "thumbnail": "https://i4.ytimg.com/vi/cQ0J3g6jRHc/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "0RLIlNWv1xo",
@@ -3445,9 +3564,12 @@
       "channel": "Armin Ronacher",
       "date": "2026-03-14",
       "url": "https://www.youtube.com/watch?v=0RLIlNWv1xo",
-      "description": "",
+      "description": "Livestream from New Systems (NYC) — Pi is the extensible coding agent behind OpenClaw. Featuring a talk from Daniel Griesser on his journey with Pi, a live AMA with Pi creator Mario Zechner and Armin Ronacher, plus a Pi extensions tour with Ben Vinegar. March 14, 12pm–4pm EST.",
       "thumbnail": "https://i1.ytimg.com/vi/0RLIlNWv1xo/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
     },
     {
       "id": "R_JSATvB4GQ",
@@ -3465,7 +3587,7 @@
       "channel": "Agent Zero",
       "date": "2026-03-06",
       "url": "https://www.youtube.com/watch?v=INswon-oa3A",
-      "description": "",
+      "description": "Telegram Bot Repository: https://github.com/nicolasleao/agent-zero-telegram Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i2.ytimg.com/vi/INswon-oa3A/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3477,10 +3599,11 @@
       "channel": "Julia Turc",
       "date": "2026-03-03",
       "url": "https://www.youtube.com/watch?v=BSzhrZOp2x8",
-      "description": "",
+      "description": "Why can an NVIDIA H100 GPU theoretically generate 62,000 tokens per second when in practice even the best inference engines struggle to reach 200 tokens per second? The answer lies in the memory wall. In this video, we break down why traditional auto-regressive LLMs are memory-bound. Using the roofline model, we analyze how GPU memory bandwidth, arithmetic intensity, and model architecture determine real-world LLM inference performance. We'll cover: • Why an 8B parameter LLM must stream its",
       "thumbnail": "https://i3.ytimg.com/vi/BSzhrZOp2x8/hqdefault.jpg",
       "themes": [
         "LLMs",
+        "Inference",
         "Hardware"
       ]
     },
@@ -3490,7 +3613,7 @@
       "channel": "Agent Zero",
       "date": "2026-02-27",
       "url": "https://www.youtube.com/watch?v=sLjkORuZFAY",
-      "description": "",
+      "description": "Web: https://agent-zero.ai Skool: https://www.skool.com/agent-zero Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai WarpCast: https://warpcast.com/agent-zero Docker image: agent0ai/agent-zero",
       "thumbnail": "https://i4.ytimg.com/vi/sLjkORuZFAY/hqdefault.jpg",
       "themes": [
         "Agents"
@@ -3524,7 +3647,7 @@
       "channel": "Julia Turc",
       "date": "2026-02-09",
       "url": "https://www.youtube.com/watch?v=-VGeHZqOk_s",
-      "description": "",
+      "description": "This video discusses techniques for making diffusion LLMs faster, including: • Self-Distillation Through Time • Curriculum Learning • Confidence scores for unmasking • Guided diffusion (FlashDLM) • Approximate KV caching (dLLM-Cache, dKV-Cache) • Block diffusion 🔗 Inception: Home: https://www.inceptionlabs.ai/ API: https://docs.inceptionlabs.ai/ X: https://x.com/_inception_ai Stefano Ermon, cofounder & CEO: https://cs.stanford.edu/~ermon/ 📚 Papers Self-Distillation Through Time:",
       "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg",
       "themes": [
         "LLMs"
@@ -3536,7 +3659,7 @@
       "channel": "Julia Turc",
       "date": "2026-02-03",
       "url": "https://www.youtube.com/watch?v=jNPmSjrxGtY",
-      "description": "",
+      "description": "This video covers the Vision Transformer (ViT), Diffusion Transformer (DiT) and Multimodal Diffusion Transformer (MMDiT). This is the architectural evolution that enabled the original Transformer model (initially designed for machine translation and language modeling) to replace the de-facto model for vision, the Convolutional Neural Networks (CNN). ▶️ Companion videos: - Transformers in language: https://youtu.be/SFi9KsnidNc?si=XmQpBqd0_KH7Vmcl - Diffusion fundamentals:",
       "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg",
       "themes": []
     },
@@ -3568,7 +3691,7 @@
       "channel": "Andrej Karpathy",
       "date": "2025-02-27",
       "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
-      "description": "",
+      "description": "The example-driven, practical walkthrough of Large Language Models and their growing list of related features, as a new entry to my general audience series on LLMs. In this more practical followup, I take you through the many ways I use LLMs in my own life. Chapters 00:00:00 Intro into the growing LLM ecosystem 00:02:54 ChatGPT interaction under the hood 00:13:12 Basic LLM interactions examples 00:18:03 Be aware of the model you're using, pricing tiers 00:22:54 Thinking models and when to use",
       "thumbnail": "https://i2.ytimg.com/vi/EWvNQjAaOHw/hqdefault.jpg",
       "themes": [
         "LLMs"
@@ -3580,7 +3703,7 @@
       "channel": "Andrej Karpathy",
       "date": "2025-02-05",
       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-      "description": "",
+      "description": "This is a general audience deep dive into the Large Language Model (LLM) AI technology that powers ChatGPT and related products. It is covers the full training stack of how the models are developed, along with mental models of how to think about their \"psychology\", and how to get the best use them in practical applications. I have one \"Intro to LLMs\" video already from ~year ago, but that is just a re-recording of a random talk, so I wanted to loop around and do a lot more comprehensive",
       "thumbnail": "https://i4.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
       "themes": [
         "LLMs"
@@ -3592,7 +3715,7 @@
       "channel": "Andrej Karpathy",
       "date": "2024-06-09",
       "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
-      "description": "",
+      "description": "We reproduce the GPT-2 (124M) from scratch. This video covers the whole process: First we build the GPT-2 network, then we optimize its training to be really fast, then we set up the training run following the GPT-2 and GPT-3 paper and their hyperparameters, then we hit run, and come back the next morning to see our results, and enjoy some amusing model generations. Keep in mind that in some places this video builds on the knowledge from earlier videos in the Zero to Hero Playlist (see my",
       "thumbnail": "https://i1.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg",
       "themes": []
     },
@@ -3602,9 +3725,11 @@
       "channel": "Andrej Karpathy",
       "date": "2024-02-20",
       "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
-      "description": "",
+      "description": "The Tokenizer is a necessary and pervasive component of Large Language Models (LLMs), where it translates between strings and tokens (text chunks). Tokenizers are a completely separate stage of the LLM pipeline: they have their own training sets, training algorithms (Byte Pair Encoding), and after training implement two fundamental functions: encode() from strings to tokens, and decode() back from tokens to strings. In this lecture we build from scratch the Tokenizer used in the GPT series from",
       "thumbnail": "https://i3.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs"
+      ]
     },
     {
       "id": "zjkBMFhNj_g",
@@ -3612,7 +3737,7 @@
       "channel": "Andrej Karpathy",
       "date": "2023-11-22",
       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-      "description": "",
+      "description": "This is a 1 hour general-audience introduction to Large Language Models: the core technical component behind systems like ChatGPT, Claude, and Bard. What they are, where they are headed, comparisons and analogies to present-day operating systems, and some of the security-related challenges of this new computing paradigm. As of November 2023 (this field moves fast!). Context: This video is based on the slides of a talk I gave recently at the AI Security Summit. The talk was not recorded but a",
       "thumbnail": "https://i3.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg",
       "themes": [
         "LLMs"
@@ -3624,7 +3749,7 @@
       "channel": "Andrej Karpathy",
       "date": "2023-01-17",
       "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
-      "description": "",
+      "description": "We build a Generatively Pretrained Transformer (GPT), following the paper \"Attention is All You Need\" and OpenAI's GPT-2 / GPT-3. We talk about connections to ChatGPT, which has taken the world by storm. We watch GitHub Copilot, itself a GPT, help us write a GPT (meta :D!) . I recommend people watch the earlier makemore videos to get comfortable with the autoregressive language modeling framework and basics of tensors and PyTorch nn, which we take for granted in this video. Links: - Google",
       "thumbnail": "https://i4.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg",
       "themes": []
     },
@@ -3634,7 +3759,7 @@
       "channel": "Andrej Karpathy",
       "date": "2022-11-20",
       "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
-      "description": "",
+      "description": "We take the 2-layer MLP from previous video and make it deeper with a tree-like structure, arriving at a convolutional neural network architecture similar to the WaveNet (2016) from DeepMind. In the WaveNet paper, the same hierarchical architecture is implemented more efficiently using causal dilated convolutions (not yet covered). Along the way we get a better sense of torch.nn and what it is and how it works under the hood, and what a typical deep learning development process looks like (a",
       "thumbnail": "https://i1.ytimg.com/vi/t3YJ5hKiMQ0/hqdefault.jpg",
       "themes": []
     },
@@ -3644,7 +3769,7 @@
       "channel": "Andrej Karpathy",
       "date": "2022-10-11",
       "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
-      "description": "",
+      "description": "We take the 2-layer MLP (with BatchNorm) from the previous video and backpropagate through it manually without using PyTorch autograd's loss.backward(): through the cross entropy loss, 2nd linear layer, tanh, batchnorm, 1st linear layer, and the embedding table. Along the way, we get a strong intuitive understanding about how gradients flow backwards through the compute graph and on the level of efficient Tensors, not just individual scalars like in micrograd. This helps build competence and",
       "thumbnail": "https://i2.ytimg.com/vi/q8SA3rM6ckI/hqdefault.jpg",
       "themes": []
     },
@@ -3654,7 +3779,7 @@
       "channel": "Andrej Karpathy",
       "date": "2022-10-04",
       "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
-      "description": "",
+      "description": "We dive into some of the internals of MLPs with multiple layers and scrutinize the statistics of the forward pass activations, backward pass gradients, and some of the pitfalls when they are improperly scaled. We also look at the typical diagnostic tools and visualizations you'd want to use to understand the health of your deep network. We learn why training deep neural nets can be fragile and introduce the first modern innovation that made doing so much easier: Batch Normalization. Residual",
       "thumbnail": "https://i1.ytimg.com/vi/P6sfmUTpUmc/hqdefault.jpg",
       "themes": []
     },
@@ -3664,9 +3789,12 @@
       "channel": "Andrej Karpathy",
       "date": "2022-09-12",
       "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
-      "description": "",
+      "description": "We implement a multilayer perceptron (MLP) character-level language model. In this video we also introduce many basics of machine learning (e.g. model training, learning rate tuning, hyperparameters, evaluation, train/dev/test splits, under/overfitting, etc.). Links: - makemore on github: https://github.com/karpathy/makemore - jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part2_mlp.ipynb - collab notebook (new)!!!:",
       "thumbnail": "https://i1.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs",
+        "Evaluation"
+      ]
     },
     {
       "id": "PaCmpygFfXo",
@@ -3674,9 +3802,12 @@
       "channel": "Andrej Karpathy",
       "date": "2022-09-07",
       "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
-      "description": "",
+      "description": "We implement a bigram character-level language model, which we will further complexify in followup videos into a modern Transformer language model, like GPT. In this video, the focus is on (1) introducing torch.Tensor and its subtleties and use in efficiently evaluating neural networks and (2) the overall framework of language modeling that includes model training, sampling, and the evaluation of a loss (e.g. the negative log likelihood for classification). Links: - makemore on github:",
       "thumbnail": "https://i1.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "LLMs",
+        "Evaluation"
+      ]
     },
     {
       "id": "kVpDARqZdrQ",
@@ -3684,9 +3815,11 @@
       "channel": "Andrej Karpathy",
       "date": "2022-08-19",
       "url": "https://www.youtube.com/watch?v=kVpDARqZdrQ",
-      "description": "",
+      "description": "Prompt: \"psychedelic faces\" Stable diffusion takes a noise vector as input and samples an image. To create this video I smoothly (spherically) interpolate between randomly chosen noise vectors and render frames along the way. This video was produced by one A100 GPU taking about 10 tabs and dreaming about the prompt overnight (~8 hours). While I slept and dreamt about other things. Music: Stars by JVNA Links: - Stable diffusion: https://stability.ai/blog - Code used to make this video:",
       "thumbnail": "https://i4.ytimg.com/vi/kVpDARqZdrQ/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "2oKjtvYslMY",
@@ -3694,9 +3827,11 @@
       "channel": "Andrej Karpathy",
       "date": "2022-08-17",
       "url": "https://www.youtube.com/watch?v=2oKjtvYslMY",
-      "description": "",
+      "description": "Prompt: \"ultrarealistic steam punk neural network machine in the shape of a brain, placed on a pedestal, covered with neurons made of gears. dramatic lighting. #unrealengine\" Stable diffusion takes a noise vector as input and samples an image. To create this video I smoothly (spherically) interpolate between randomly chosen noise vectors and render frames along the way. This video was produced by one A100 GPU dreaming about the prompt overnight (~8 hours). While I slept and dreamt about other",
       "thumbnail": "https://i3.ytimg.com/vi/2oKjtvYslMY/hqdefault.jpg",
-      "themes": []
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "VMj-3S1tku0",
@@ -3704,7 +3839,7 @@
       "channel": "Andrej Karpathy",
       "date": "2022-08-16",
       "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
-      "description": "",
+      "description": "This is the most step-by-step spelled-out explanation of backpropagation and training of neural networks. It only assumes basic knowledge of Python and a vague recollection of calculus from high school. Links: - micrograd on github: https://github.com/karpathy/micrograd - jupyter notebooks I built in this video: https://github.com/karpathy/nn-zero-to-hero/tree/master/lectures/micrograd - my website: https://karpathy.ai - my twitter: https://twitter.com/karpathy - \"discussion forum\": nvm, use",
       "thumbnail": "https://i3.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg",
       "themes": []
     },
@@ -3714,7 +3849,7 @@
       "channel": "Andrej Karpathy",
       "date": "2022-08-16",
       "url": "https://www.youtube.com/watch?v=sM9bozW295Q",
-      "description": "",
+      "description": "Dreams of tattoos. (There are a few discrete jumps in the video because I had to erase portions that got just a little 🌶️, believe I got most of it) Links - Stable diffusion: https://stability.ai/blog - Code used to make this video: https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355 - My twitter: https://twitter.com/karpathy",
       "thumbnail": "https://i4.ytimg.com/vi/sM9bozW295Q/hqdefault.jpg",
       "themes": []
     }

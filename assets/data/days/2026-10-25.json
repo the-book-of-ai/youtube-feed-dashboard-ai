@@ -54,7 +54,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-10-25T12:00:30+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/ug9el1OGGEw/hqdefault.jpg",
+      "description": "Fireworks is offering $100 in free credits for 1,000 of my Patreon members (including free tier). Claim your free Fireworks credits here: https://forms.gle/vmQ5Xhv4EaxHuhLJA Why does LoRA work with rank 1? Fine-tuning, intrinsic dimension, and the geometry of low-rank adaptation LoRA (Low-Rank Adaptation) is the most popular way to fine-tune LLMs — it can teach a 2.8-trillion-parameter model like Kimi K3 a new skill by training less than 0.2% of its weights. But why does such a tiny rank work?"
     }
   ]
 }

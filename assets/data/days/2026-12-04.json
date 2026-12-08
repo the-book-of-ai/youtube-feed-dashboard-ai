@@ -9,7 +9,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-05T00:00:29+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jluFLznjXSo/hqdefault.jpg",
+      "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts. Speaker info: -"
     },
     {
       "id": "OU0iA4Xo3Xw",
@@ -18,7 +19,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-04T20:00:27+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/OU0iA4Xo3Xw/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/OU0iA4Xo3Xw/hqdefault.jpg",
+      "description": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks. Speaker info: Ross Cefalu: - https://www.linkedin.com/in/rcefalu/ Dex"
     },
     {
       "id": "XXQ0UUxUV90",
@@ -27,7 +29,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-04T17:00:10+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg",
+      "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM →"
     },
     {
       "id": "3P1VIw47tgQ",
@@ -36,7 +39,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-04T15:30:24+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/3P1VIw47tgQ/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/3P1VIw47tgQ/hqdefault.jpg",
+      "description": "What does it really cost to run Qwen 4 35B locally? Qwen4-35B-A3B fits on almost any GPU or Mac, but your real bill depends on how fast your machine reads (prefill), not whether the model fits. Alibaba released Qwen4-35B-A3B on December 4th under Apache 2.0. Every launch video answered \"will it fit on my card?\" It will. The 113.7 GB download is really 57B parameters: a 3B-active mixture-of-experts model plus a 20B n-gram table (the \"engram\") and a 2B draft head. The engram can stay on your SSD,"
     },
     {
       "id": "9E-5twUHNTM",
@@ -45,7 +49,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-04T14:00:22+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/9E-5twUHNTM/hqdefault.jpg",
+      "description": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "Hs6nyeN5-bw",
@@ -54,7 +59,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-12-04T14:00:02+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/Hs6nyeN5-bw/hqdefault.jpg",
+      "description": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system. Speaker"
     },
     {
       "id": "nPVx2GXAG4Y",
@@ -63,7 +69,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-04T09:30:31+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~0PDbQslg1 This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tracing how a paper from 1966 found new applications in machine learning decades later. Then, David and"
     }
   ]
 }

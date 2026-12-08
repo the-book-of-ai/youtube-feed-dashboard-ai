@@ -9,7 +9,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-06-11T16:33:41+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/QpgQnShtBcI/hqdefault.jpg",
+      "description": "Agent Zero has a live bounty challenge on X: convince the real @hackingA0 bot to reveal its hidden secret phrase and you can win a prize. In this video I explain how the bounty works, what the rules are, how the Agent Zero Twitter bot is connected to a real Agent Zero instance, and why extracting the secret is harder than simply jailbreaking a prompt. I also reveal an important hint about how the secret is protected internally, then try a few attacks myself to see how far we can get. Bounty"
     },
     {
       "id": "hzpAKA67dX0",
@@ -18,7 +19,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-06-11T12:00:30+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hzpAKA67dX0/hqdefault.jpg",
+      "description": "Jonathan Ross is the founder of Groq, a hardware chip specifically designed for LLM inference, which entered a $20 billion strategic agreement with NVIDIA. Topics covered: • The \"success disaster\" at Google that led to the TPU and eventually Groq • LPU vs. GPU: Pareto curves, cost-per-token, and when each wins • Static scheduling • Mixture-of-experts models • Auto-regressive vs. diffusion models • How Groq and NVIDIA's Vera Rubin work together at inference time • Jevons Paradox: why cheaper AI"
     }
   ]
 }

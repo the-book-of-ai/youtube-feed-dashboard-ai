@@ -27,7 +27,8 @@
       "channel": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "published": "2026-11-17T16:12:50+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/BwijQwOVe2E/hqdefault.jpg",
+      "description": "Chadwick (aka Terminally Lazy) explores the Open UI plugin for Agent Zero, turning chat requests into interactive interfaces with buttons, tabs, cards, charts, and graphs. The demo starts with checking a connected inbox, building an agenda, and sending it by email. Then things get playful with a button you’re told not to press, a choose-your-own-adventure game, and a fictional dragon adoption catalog. Finally, Chad tries a spaceship mission control dashboard with interactive charts and asks"
     },
     {
       "id": "dXgQ6dO30zA",
@@ -54,7 +55,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-11-17T14:30:03+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/YFEYYCQIR9A/hqdefault.jpg",
+      "description": "with Titus Winters, co-author of Software Engineering at Google See the full episode on The Pragmatic Engineer Podcast"
     },
     {
       "id": "0MvcuIrects",

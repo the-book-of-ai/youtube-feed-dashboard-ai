@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-02-03T13:01:31+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/jNPmSjrxGtY/hqdefault.jpg",
+      "description": "This video covers the Vision Transformer (ViT), Diffusion Transformer (DiT) and Multimodal Diffusion Transformer (MMDiT). This is the architectural evolution that enabled the original Transformer model (initially designed for machine translation and language modeling) to replace the de-facto model for vision, the Convolutional Neural Networks (CNN). ▶️ Companion videos: - Transformers in language: https://youtu.be/SFi9KsnidNc?si=XmQpBqd0_KH7Vmcl - Diffusion fundamentals:"
     }
   ]
 }

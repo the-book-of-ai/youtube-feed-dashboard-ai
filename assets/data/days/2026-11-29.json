@@ -18,7 +18,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-11-29T15:30:04+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wpla6WXxUbY/hqdefault.jpg",
+      "description": "Heretic, the uncensored AI tool behind 9,827 abliterated models on Hugging Face, just got archived. Here is what to save tonight, and why the backup everyone is sharing covers only 0.23% of what people actually download. Philipp Emanuel Weidmann (p-e-w) archived Heretic on November 28, 2026 and named no successor. Nothing was deleted: every uncensored model is still on Hugging Face, and Heretic 2.1.0 still installs. What stopped is the merge button. Every architecture fix this year (Qwen 3.5"
     },
     {
       "id": "aHcf51UADUY",
@@ -27,7 +28,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-29T15:00:48+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/aHcf51UADUY/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/"
     },
     {
       "id": "HIVVDNNb_24",
@@ -36,7 +38,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-29T15:00:34+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/HIVVDNNb_24/hqdefault.jpg",
+      "description": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian Git gives us a way to automate just about anything. With Git hooks and off-the-shelf security tools, developers have been able to weave all sorts of checks into their Git rituals, 'shifting left' in order to eliminate security rework later. But Git was made for humans, and only the commit was meant to be shared. Today, coding assistants like Cursor, Claude Code, and Copilot can read files, propose"
     },
     {
       "id": "qgA9xm4GuS4",
@@ -45,7 +48,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-29T15:00:11+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/qgA9xm4GuS4/hqdefault.jpg",
+      "description": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000 PRs a Week - Joris Bonnefoy, Datadog At Datadog, we ship more than 10,000 pull requests a week. At that scale, human reviewers can't catch every ticking time bomb — the missing timeout that causes a cascading failure, the silent behavioral change that breaks every caller at once, the cold cache that thundering-herds a dependency into the ground. In this talk, we share how we built an agentic review system that catches these"
     },
     {
       "id": "y9dJET0EOvI",
@@ -54,7 +58,8 @@
       "channel": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "published": "2026-11-29T15:00:10+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/y9dJET0EOvI/hqdefault.jpg",
+      "description": "Is Your Agent Any Good? Lessons From a Wide and a Deep Deployment - Ethan Lo & Jason Jiang, Adaptive Security One of our agents knows its false positive rate to the decimal. For the other few hundred, 🤷‍♂️ That's the gap between two teams at Adaptive Security, an AI cybersecurity startup. AI Enablement (Ethan) rolled out agents to 200+ people in every department. One of the most popular was built by our head of CS over a weekend, and it ran on a Mac mini until it kept falling over. Email"
     },
     {
       "id": "438fSpJ-FjE",
@@ -72,7 +77,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-11-29T12:00:11+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
+      "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems. 00:00 – See Why Powerful AI Agents Create Security Risk 00:30 – Understand Prompt Injection Against AI Agents 00:56 – Sandbox AI Agents with Policy Controls 01:32 – Restrict"
     },
     {
       "id": "hUCn9ZnXujQ",
@@ -81,7 +87,8 @@
       "channel": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "published": "2026-11-29T10:09:13+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/hUCn9ZnXujQ/hqdefault.jpg"
+      "thumbnail": "https://i1.ytimg.com/vi/hUCn9ZnXujQ/hqdefault.jpg",
+      "description": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application. Speaker info: - https://x.com/TejasKumar_ - https://www.linkedin.com/in/tejasq/ -"
     }
   ]
 }

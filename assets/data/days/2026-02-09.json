@@ -9,7 +9,8 @@
       "channel": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "published": "2026-02-09T13:00:00+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg"
+      "thumbnail": "https://i2.ytimg.com/vi/-VGeHZqOk_s/hqdefault.jpg",
+      "description": "This video discusses techniques for making diffusion LLMs faster, including: • Self-Distillation Through Time • Curriculum Learning • Confidence scores for unmasking • Guided diffusion (FlashDLM) • Approximate KV caching (dLLM-Cache, dKV-Cache) • Block diffusion 🔗 Inception: Home: https://www.inceptionlabs.ai/ API: https://docs.inceptionlabs.ai/ X: https://x.com/_inception_ai Stefano Ermon, cofounder & CEO: https://cs.stanford.edu/~ermon/ 📚 Papers Self-Distillation Through Time:"
     }
   ]
 }

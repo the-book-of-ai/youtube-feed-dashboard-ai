@@ -27,7 +27,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-02T17:00:13+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
+      "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. #aiagents #agentsecurity #aitrust #aiauthorization #aigovernance --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: https://www.youtube.com/@IBMTechnology 🔵 IBM: https://www.youtube.com/@IBM 🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates"
     },
     {
       "id": "wFj0jbgSJmU",
@@ -36,7 +37,8 @@
       "channel": "The Pragmatic Engineer",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "published": "2026-12-02T16:54:43+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
+      "description": "Why did a fintech company build its own coding agent, managed agent platform, and model router? And what made it decide to start selling some of these tools externally? Today’s guests are Rahul Sengottuvelu, CTO of Ramp, and Veeral Patel, a founding engineer and the Head of Applied AI there. We start with how Rahul merges hundreds of pull requests in his busiest months as CTO, and how Ramp uses AI for everyday office activities like pre-filling forms and cleaning up merchant names on card"
     },
     {
       "id": "3xAs2koqpbA",
@@ -45,7 +47,8 @@
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "published": "2026-12-02T15:30:22+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg"
+      "thumbnail": "https://i4.ytimg.com/vi/3xAs2koqpbA/hqdefault.jpg",
+      "description": "Google DeepMind's chief told the Financial Times that Gemini now helps build the next Gemini, and called it recursive self-improvement. Six weeks earlier, Google's own Gemini 4 safety report said the pace of AI progress hadn't measurably changed. So which one is right? Google shipped four Gemini 4 models in 36 days: Argon (October 13), Carbon (November 10), Hydrogen (November 12) and Neon (November 18). On November 29, Koray Kavukcuoglu credited RSI for both the capability jump and the faster"
     },
     {
       "id": "L7hEflQAQeg",
@@ -63,7 +66,8 @@
       "channel": "IBM Technology",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
       "published": "2026-12-02T09:30:39+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg"
+      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg",
+      "description": "Visit Security Intelligence podcast page to get more cybersecurity content → https://ibm.biz/~EbIZ7tM1D Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host Amber Forrest to break down three stories about the limits of our security controls. First, Anthropic's Siren puts AI agents in deliberately vulnerable sandboxes to see what tempts them to break out. Turns out,"
     }
   ]
 }
