@@ -42,7 +42,6 @@ Scheduled runs only happen after this workflow is on the default branch (`main`)
 3. If the workflow cannot push the data commit: **Settings → Actions → General → Workflow permissions → Read and write permissions**. The workflow asks for `contents: write`, which is what allows that commit.
 4. Open **Actions → Update dashboard → Run workflow** once, to confirm the fetch and the Pages deploy. The first scheduled run can also be delayed; GitHub does not guarantee the exact minute.
 
-The dashboard URL is [https://davidgeeraerts.github.io/youtube-feed-dashboard-ai/](https://davidgeeraerts.github.io/youtube-feed-dashboard-ai/).
 
 ## Change the schedule
 
