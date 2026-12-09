@@ -1,6 +1,6 @@
 {
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-12-09T04:11:43+00:00",
+  "generated_at": "2026-12-09T05:59:37+00:00",
   "today": "2026-12-08",
   "source": "https://raw.githubusercontent.com/DavidGeeraerts/AI/main/chapters/_07.1-youtube-xml-feeds.qmd",
   "section_found": true,
@@ -36,10 +36,10 @@
       "name": "Andrej Karpathy",
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ",
-      "feed_name": "Andrej Karpathy",
-      "status": "ok",
-      "videos": 15,
-      "error": null
+      "feed_name": null,
+      "status": "error",
+      "videos": 0,
+      "error": "HTTP 503 after 5 attempts"
     },
     {
       "name": "Armin Ronacher",
