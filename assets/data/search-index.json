@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:59:37+00:00",
+  "generated_at": "2026-12-09T21:30:02+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,88 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "_S9hfFa-REU",
+      "title": "Quantum deadlines move up, and AI targets government agencies",
+      "channel": "IBM Technology",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+      "description": "Visit Security Intelligence podcast page to get more security content → https://ibm.biz/~GXzfIqeHR If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one-on-one on post-quantum cryptography. First, CISA says it has responded to numerous incidents",
+      "thumbnail": "https://i4.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "egSAirqilOc",
+      "title": "Microsoft one of the top contributors to open source?",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/egSAirqilOc",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i2.ytimg.com/vi/egSAirqilOc/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "S6r0rjsbcGg",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=S6r0rjsbcGg",
+      "description": "How do you build a cloud provider from scratch, running bare metal servers, in 2026? Today’s guest is Jake Cooper, founder and CEO of Railway, a startup founded in 2020 which has racked up more than 5 million users, and is the 11th fastest-growing startup by revenue on the Ramp 100 list. After leaving Uber, Jake built a simple tool to spin up Postgres instances; fast forward to today and Railway designs its own racks, runs them remotely, and rents cloud capacity when demand outpaces purchasable",
+      "thumbnail": "https://i4.ytimg.com/vi/S6r0rjsbcGg/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "-W2aW2kKXEA",
+      "title": "Best Ways to Get 32GB VRAM for Qwen4 35B A3B (Full Context)",
+      "channel": "Kai",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=-W2aW2kKXEA",
+      "description": "Qwen4-35B-A3B fits its full 1M context on 32GB VRAM, and that's the wrong thing to shop for: a 24GB RTX 4090 read the whole million in 3.4 minutes, while a 32GB RTX PRO 4500 Blackwell on llama.cpp took 13.2. Every guide to the best 32GB GPU for Qwen 4 asks whether the model plus the full context fits. It already does. Only 10 of Qwen 4 35B's 40 layers keep a KV cache, and the model was trained for a 4-bit cache: vLLM puts the full 1,048,576 tokens at 8 GiB instead of 80. Owners have run the",
+      "thumbnail": "https://i2.ytimg.com/vi/-W2aW2kKXEA/hqdefault.jpg",
+      "themes": [
+        "Inference",
+        "Hardware"
+      ]
+    },
+    {
+      "id": "G1vNAkHrKIQ",
+      "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+      "description": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control. Speaker info: - https://thorweb.dev/ -",
+      "thumbnail": "https://i4.ytimg.com/vi/G1vNAkHrKIQ/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "8y9S9nh60zQ",
+      "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+      "description": "A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, then explains how the Credentials API and an egress proxy keep secrets outside the sandbox while allowing the agent to call external services. Speaker info: - https://www.philschmid.de/philipp-schmid -",
+      "thumbnail": "https://i1.ytimg.com/vi/8y9S9nh60zQ/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "MCP",
+        "Coding"
+      ]
+    },
+    {
+      "id": "GURwzKssTnk",
+      "title": "AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind",
+      "channel": "AI Engineer",
+      "date": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+      "description": "Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help agents handle everyday tasks, while keeping human judgment focused on goals, verification and improving the process. Speaker info: - https://ivanleo.com/ - https://github.com/ivanleomk -",
+      "thumbnail": "https://i4.ytimg.com/vi/GURwzKssTnk/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
     {
       "id": "SGh85p5WEQg",
       "title": "Why is Everyone Suddenly Looking At Amazon Ergo?",
