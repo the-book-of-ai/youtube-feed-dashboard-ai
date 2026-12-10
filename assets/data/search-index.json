@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:30:02+00:00",
+  "generated_at": "2026-12-10T09:55:22+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -572,6 +572,18 @@
         "Agents",
         "Evaluation",
         "MCP"
+      ]
+    },
+    {
+      "id": "1w44xzGvPtc",
+      "title": "AAIF First Anniversary Party - LIVE from San Francisco",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-03",
+      "url": "https://www.youtube.com/watch?v=1w44xzGvPtc",
+      "description": "​One year of building the foundation for agentic AI. One evening to celebrate the people making it happen. ​Join us virtually in San Francisco as we celebrate the first anniversary of the Agentic AI Foundation (AAIF). ​Over the past year, AAIF has brought together organizations, developers, researchers, and open source communities working to advance open and interoperable agentic AI. This milestone is an opportunity to reflect on how far we've come, recognize the people behind the progress, and",
+      "thumbnail": "https://i2.ytimg.com/vi/1w44xzGvPtc/hqdefault.jpg",
+      "themes": [
+        "Agents"
       ]
     },
     {
