@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:55:22+00:00",
+  "generated_at": "2026-12-11T03:42:43+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,105 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "FjtrS3hzXh0",
+      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+      "channel": "IBM Technology",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+      "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop escalation. 00:00 – See What Happens When an AI Agent Call Times Out 00:39 – Understand Why AI",
+      "thumbnail": "https://i3.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "4P4T9fvAsmA",
+      "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+      "channel": "AI Engineer",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+      "description": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent. Speaker info: - https://www.linkedin.com/in/jeff-pinner/ - https://exa.ai/blog/atlas-benchmark",
+      "thumbnail": "https://i1.ytimg.com/vi/4P4T9fvAsmA/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Hardware",
+        "Evaluation"
+      ]
+    },
+    {
+      "id": "C2cUt8y7uo4",
+      "title": "Stop Hardcoding Your Credentials",
+      "channel": "IBM Technology",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/C2cUt8y7uo4",
+      "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐 Security news moves fast. Sign up for a monthly newsletter for security updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI was used in the creation of the transcript and metadata for this video. #SecureCoding #CyberSecurity #DevSecOps #ApplicationSecurity #IBM",
+      "thumbnail": "https://i4.ytimg.com/vi/C2cUt8y7uo4/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "f2myfCwnxg4",
+      "title": "State of Agentic Coding #13 with David, Armin, and Ben",
+      "channel": "Armin Ronacher",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=f2myfCwnxg4",
+      "description": "00:00 Cold Open 00:12 Intro 04:28 What's in the News 13:21 Let's Talk About GTA 20:26 Problems Are Falling 27:03 Talk About Cursor? 40:19 Other Models 42:42 Opus 5.5 Just Works 52:34 Armin's Talk 59:40 Is AI Being Adopted? 01:13:47 Your Fiftieth Sub 01:21:43 Declaring a Bubble 01:27:35 Meet Junior 01:33:48 A Year Ago 01:40:55 Codified Practices 01:48:30 Bubble Predictions 01:51:47 Christmas Calls David Cramer — https://cra.mr David on X — https://x.com/zeeg Sentry — https://sentry.io Junior —",
+      "thumbnail": "https://i3.ytimg.com/vi/f2myfCwnxg4/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
+    {
+      "id": "0m7SvSIeZYs",
+      "title": "Seriously, whats the difference? Praneeth Kamalaksha Patil, CoreWeave",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=0m7SvSIeZYs",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Agentic Workflows Are Distributed Systems: The Multi-Cloud Production Patterns You Cannot Avoid",
+      "thumbnail": "https://i1.ytimg.com/vi/0m7SvSIeZYs/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Evaluation",
+        "MCP"
+      ]
+    },
+    {
+      "id": "PfL1_K4_rp0",
+      "title": "Qwen 4 + Hermes Agent 1.0 is INSANE (Why I Dropped Claude Code)",
+      "channel": "Kai",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=PfL1_K4_rp0",
+      "description": "Hermes Agent 1.0 + Qwen 4 35B A3B can be a free local AI agent that you leave running overnight. But with Hermes's default settings, Qwen 4 scored 2 out of 15. Switching off one tool took it to 15 out of 15 on the same task, the same Mac and the same model. Every Hermes agent setup video grades this pairing on tokens per second, which measures writing speed. An agent spends most of its time reading. On Artificial Analysis's agent tasks, Qwen 4 reads 27 million tokens and writes 205,000, about",
+      "thumbnail": "https://i1.ytimg.com/vi/PfL1_K4_rp0/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "c3Zw3I_aowU",
+      "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+      "channel": "AI Engineer",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+      "description": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the product intent behind the work. Speaker info: -",
+      "thumbnail": "https://i4.ytimg.com/vi/c3Zw3I_aowU/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "3wXJbjV6YAE",
+      "title": "Beyond Pass/Fail: Measuring the Full Agent Experience - Sean Roberts, Netlify",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=3wXJbjV6YAE",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Beyond Pass/Fail: Measuring the Full Agent Experience - Sean Roberts, Netlify Teams are",
+      "thumbnail": "https://i4.ytimg.com/vi/3wXJbjV6YAE/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Evaluation",
+        "MCP"
+      ]
+    },
     {
       "id": "_S9hfFa-REU",
       "title": "Quantum deadlines move up, and AI targets government agencies",
