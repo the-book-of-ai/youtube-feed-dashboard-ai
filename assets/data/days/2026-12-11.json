@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "-ZQHi-OiED0",
+      "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-11T20:00:09+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/-ZQHi-OiED0/hqdefault.jpg",
+      "description": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving the problems already slowing you down. Speaker info: - https://lucasmeijer.com/ -"
+    },
+    {
+      "id": "RJLJ9Uz0x98",
+      "title": "The Context ft. OpenSandbox",
+      "url": "https://www.youtube.com/watch?v=RJLJ9Uz0x98",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-11T19:10:43+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/RJLJ9Uz0x98/hqdefault.jpg",
+      "description": "​On Thursday, Dec 17th at 4pm PT we'll be hosting our next episode of The Context - a live stream focused on the MCP ecosystem. This episode will feature: ​➡️ OpenSandbox Project Yutian (Sky) Tao, Sandbox Infrastructure Lead, Alibaba & Core Maintainer, OpenSandbox https://open-sandbox.ai/ https://www.linkedin.com/in/yutian-tao-179142a/ ​Join us for an hour of incredible presentations on how the MCP project is enabling the next generation of AI! Every episode features individuals and"
+    },
+    {
+      "id": "8dj2yt1O2hg",
+      "title": "Anthropic got rid of coding interviews",
+      "url": "https://www.youtube.com/shorts/8dj2yt1O2hg",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-11T16:31:02+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8dj2yt1O2hg/hqdefault.jpg",
+      "description": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "lTtug9ZOCbE",
+      "title": "Before You Spend Thousands on Local AI, Watch This",
+      "url": "https://www.youtube.com/watch?v=lTtug9ZOCbE",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-11T15:30:17+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/lTtug9ZOCbE/hqdefault.jpg",
+      "description": "I tested one question before you spend thousands on local AI hardware: what happens to your speed the day a new model ships? AMD's $3,999 Ryzen AI Halo (Strix Halo) beat NVIDIA's $6,950 DGX Spark running the same local LLM. Then Qwen 4 dropped, and the engine that made it win couldn't run it. Alex Ziskind ran one Qwen 3.8 Flash-Next file and one 133,000-token prompt on four 128GB machines: a Beelink mini PC, the AMD Ryzen AI Halo, Dell's GB10 (the chip inside the DGX Spark) and a Mac Studio M5"
+    },
+    {
+      "id": "dhlpFrzDyoU",
+      "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+      "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-11T14:00:16+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/dhlpFrzDyoU/hqdefault.jpg",
+      "description": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping useful software. Speaker info: - https://www.linkedin.com/in/doug-clauson - https://kiro.dev/crew/"
+    },
+    {
+      "id": "6myESl3F-54",
+      "title": "Teaching Agent Zero Roller Coaster Tycoon 2",
+      "url": "https://www.youtube.com/watch?v=6myESl3F-54",
+      "channel": "Agent Zero",
+      "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
+      "published": "2026-12-11T13:46:24+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/6myESl3F-54/hqdefault.jpg",
+      "description": "Chadwick puts Agent Zero to the test in RollerCoaster Tycoon 2, letting GPT‑6.2 Sol tackle the Electric Fields scenario autonomously. After missing the park’s first-year-two targets, Agent Zero gets another shot to learn from its mistakes and build a thriving park. Web: https://agent-zero.ai Discord: https://discord.gg/B8KZKNsPpj GitHub: https://github.com/agent0ai/agent-zero X: https://x.com/Agent0ai Docker image: agent0ai/agent-zero"
+    },
+    {
+      "id": "_Vqvqbg3s9o",
+      "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+      "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-11T09:30:11+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~8QgfmO94f What would it take to slow down AI development? This week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands to gain and lose from a pause. Next, NVIDIA, OpenAI, Microsoft and Notion push for greater"
+    }
+  ]
+}
