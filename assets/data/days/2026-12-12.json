@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "gboSk6VDdxU",
+      "title": "Uber's AI Fixed It Mid-Ride",
+      "url": "https://www.youtube.com/shorts/gboSk6VDdxU",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-12T22:17:49+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/gboSk6VDdxU/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/"
+    },
+    {
+      "id": "UexsaUJzmjg",
+      "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-12T20:00:22+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/UexsaUJzmjg/hqdefault.jpg",
+      "description": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms. Speaker info: - https://kvaidya.com/ -"
+    },
+    {
+      "id": "EAUsj_9fHiw",
+      "title": "Your Local AI Is Only a Year Behind ChatGPT and Claude",
+      "url": "https://www.youtube.com/watch?v=EAUsj_9fHiw",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-12T15:30:21+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/EAUsj_9fHiw/hqdefault.jpg",
+      "description": "Your local AI is a year behind ChatGPT and Claude. That's true, but it only holds against one model on one setting. Once you know which plan and which effort setting the \"year\" is measured against, the gap looks a lot more like a price than a distance. In this video I put a real number on how far behind local LLMs are, with dates attached. A 16 GB download, Qwen 3.8 27B, scores 152.6 on Epoch AI's Capabilities Index. Claude Opus 4.5 scored 151.7, so they're tied. Free ChatGPT (GPT-6 Luna) is"
+    },
+    {
+      "id": "PEkRWqhBbl4",
+      "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+      "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-12T14:00:33+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/PEkRWqhBbl4/hqdefault.jpg",
+      "description": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis is measurable quality and accountable autonomy. Speaker info: - https://github.com/lukealvoeiro -"
+    }
+  ]
+}
