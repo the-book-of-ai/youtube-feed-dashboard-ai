@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:06:23+00:00",
+  "generated_at": "2026-12-13T18:11:31+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,71 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "EUEYiNAKgDU",
+      "title": "Why GitHub Copilot had no response to Claude Code",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/EUEYiNAKgDU",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i2.ytimg.com/vi/EUEYiNAKgDU/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "8CGOcXDFyls",
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "channel": "IBM Technology",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails. 00:00 – What Is AI’s Dark Genie Problem? 00:49 – See How AI Agents Grant Your Wishes 01:35 – Find the Gap Between Instructions and Intent 02:13 – Understand the King Midas",
+      "thumbnail": "https://i1.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "3JV_8rx8d2A",
+      "title": "Uber's Fix for Hallucinating AI Agents: Don't Let the LLM Plan",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/3JV_8rx8d2A",
+      "description": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ #agenticaifoundation",
+      "thumbnail": "https://i4.ytimg.com/vi/3JV_8rx8d2A/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "LLMs",
+        "MCP"
+      ]
+    },
+    {
+      "id": "dgBarn8aUYg",
+      "title": "The Most Underrated Feature of Your Gemini Plan",
+      "channel": "Kai",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=dgBarn8aUYg",
+      "description": "Google AI Pro's 200 Colab compute units bought 22 hours on a 96GB NVIDIA GPU in July, and this week they buy 16. Every popular Google Colab video right now says the same thing: connect your coding agent through the Colab MCP server and you get a free cloud GPU with your Gemini plan. Travis Automates rendered a Blender scene that way from an 8GB Mac. Mark Kashef ran a private chatbot. Both are real, but the GPU isn't free, and the reason why is the most useful thing in the whole plan. Every",
+      "thumbnail": "https://i1.ytimg.com/vi/dgBarn8aUYg/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Hardware",
+        "MCP",
+        "Coding"
+      ]
+    },
+    {
+      "id": "8qaJcrhTraA",
+      "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+      "channel": "AI Engineer",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+      "description": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could support larger fleets of agents. Speaker info: - https://franciscojavierarceo.dev/ -",
+      "thumbnail": "https://i1.ytimg.com/vi/8qaJcrhTraA/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Inference",
+        "Coding"
+      ]
+    },
     {
       "id": "EAUsj_9fHiw",
       "title": "Your Local AI Is Only a Year Behind ChatGPT and Claude",

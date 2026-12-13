@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "3JV_8rx8d2A",
+      "title": "Uber's Fix for Hallucinating AI Agents: Don't Let the LLM Plan",
+      "url": "https://www.youtube.com/shorts/3JV_8rx8d2A",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-13T16:54:02+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/3JV_8rx8d2A/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ #agenticaifoundation"
+    },
+    {
+      "id": "EUEYiNAKgDU",
+      "title": "Why GitHub Copilot had no response to Claude Code",
+      "url": "https://www.youtube.com/shorts/EUEYiNAKgDU",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-13T15:30:22+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/EUEYiNAKgDU/hqdefault.jpg",
+      "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "dgBarn8aUYg",
+      "title": "The Most Underrated Feature of Your Gemini Plan",
+      "url": "https://www.youtube.com/watch?v=dgBarn8aUYg",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-13T15:30:18+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/dgBarn8aUYg/hqdefault.jpg",
+      "description": "Google AI Pro's 200 Colab compute units bought 22 hours on a 96GB NVIDIA GPU in July, and this week they buy 16. Every popular Google Colab video right now says the same thing: connect your coding agent through the Colab MCP server and you get a free cloud GPU with your Gemini plan. Travis Automates rendered a Blender scene that way from an 8GB Mac. Mark Kashef ran a private chatbot. Both are real, but the GPU isn't free, and the reason why is the most useful thing in the whole plan. Every"
+    },
+    {
+      "id": "8qaJcrhTraA",
+      "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-13T14:00:29+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8qaJcrhTraA/hqdefault.jpg",
+      "description": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could support larger fleets of agents. Speaker info: - https://franciscojavierarceo.dev/ -"
+    },
+    {
+      "id": "8CGOcXDFyls",
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-13T12:00:04+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+      "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails. 00:00 – What Is AI’s Dark Genie Problem? 00:49 – See How AI Agents Grant Your Wishes 01:35 – Find the Gap Between Instructions and Intent 02:13 – Understand the King Midas"
+    }
+  ]
+}
