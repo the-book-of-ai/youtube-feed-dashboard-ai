@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "TqWEJhxcWzk",
+      "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-13T20:00:15+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/TqWEJhxcWzk/hqdefault.jpg",
+      "description": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sandboxing fit into the workflow. Speaker info: Elise Gonzales -"
+    },
+    {
       "id": "3JV_8rx8d2A",
       "title": "Uber's Fix for Hallucinating AI Agents: Don't Let the LLM Plan",
       "url": "https://www.youtube.com/shorts/3JV_8rx8d2A",
