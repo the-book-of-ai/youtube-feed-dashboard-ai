@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-14",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "9CW96_X7LIk",
+      "title": "Uber's AI Takes On 9,000 Bugs a Month",
+      "url": "https://www.youtube.com/shorts/9CW96_X7LIk",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-14T22:31:09+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/9CW96_X7LIk/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/"
+    },
+    {
+      "id": "jff02Et8VvA",
+      "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+      "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-14T20:00:04+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/jff02Et8VvA/hqdefault.jpg",
+      "description": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product choices and the evolving delivery stack. Speaker info:"
+    },
+    {
+      "id": "D5ZysJtS93w",
+      "title": "They Don't Want You Downloading AI Models Anonymously",
+      "url": "https://www.youtube.com/watch?v=D5ZysJtS93w",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-14T15:30:30+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/D5ZysJtS93w/hqdefault.jpg",
+      "description": "Congress wants your name and a verified phone number before you download certain local AI models, and the files that lose their anonymity first are the ones honest enough to say where they came from. The \"they\" is Reps. Josh Gottheimer and John Moolenaar, who filed the TRACE Act on December 9, 2026. This Congress AI bill is reported as H.R. 11301, though the posted text leaves the number blank. The 11-page text is public. To download a covered open weight model from Hugging Face, GitHub or"
+    },
+    {
+      "id": "ekjWZNXcfCk",
+      "title": "Don't use Pi, save 40% tokens with A0 Lite.",
+      "url": "https://www.youtube.com/watch?v=ekjWZNXcfCk",
+      "channel": "Agent Zero",
+      "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
+      "published": "2026-12-14T15:21:53+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/ekjWZNXcfCk/hqdefault.jpg",
+      "description": "Introducing Agent Zero Lite — a lightweight, fully extensible terminal AI agent with zero external dependencies. It uses just 34 MB of RAM, consumes 40% fewer tokens than Pi on average, and is small enough to run on an iPhone without a jailbreak. In this video, I compare A0 Lite and Pi head-to-head, run a live benchmark using the same model, and demonstrate how A0 Lite can extend its own functionality simply by asking it to. GitHub: https://github.com/agent0ai/a0lite Web: https://agent-zero.ai"
+    },
+    {
+      "id": "j5fVujCZtu8",
+      "title": "Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind",
+      "url": "https://www.youtube.com/watch?v=j5fVujCZtu8",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-14T15:00:10+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/j5fVujCZtu8/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind Sutando is an open-source personal AI"
+    },
+    {
+      "id": "8IwsoNrZW1U",
+      "title": "Keynote: The Agentic Web - Sarah Drasner, Google",
+      "url": "https://www.youtube.com/watch?v=8IwsoNrZW1U",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-14T15:00:10+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/8IwsoNrZW1U/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: The Agentic Web - Sarah Drasner, Google AI is reshaping the web from a place we"
+    },
+    {
+      "id": "G5HSZdJKzCQ",
+      "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-14T14:00:26+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/G5HSZdJKzCQ/hqdefault.jpg",
+      "description": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful. Speaker info:"
+    },
+    {
+      "id": "-Mip_TAht3M",
+      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+      "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-14T12:00:00+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg",
+      "description": "Learn more about AI Agent Frameworks here → https://ibm.biz/~Xw201uJfA Big coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither. 00:00 – See Why Large Agentic Coding Tasks Break Down 00:29 – Compare BMAD vs. GSD for AI Coding 01:15 – Understand the BMAD Method 02:19 – Use Spec-Driven Development to Ground AI Agents"
+    }
+  ]
+}
