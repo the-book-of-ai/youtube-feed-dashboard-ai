@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:27:50+00:00",
+  "generated_at": "2026-12-16T12:47:09+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,18 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "WL6ADemWSUM",
+      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+      "channel": "IBM Technology",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe Why would an attacker go after your most secure system when your supplier is easier to reach? On this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027. First, Sophie revisits the trends that defined the year: npm supply chain compromises, AI agents with more reach than guardrails and a",
+      "thumbnail": "https://i4.ytimg.com/vi/WL6ADemWSUM/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "K-ZKr2Icgfg",
       "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",

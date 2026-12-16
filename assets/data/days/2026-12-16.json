@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "WL6ADemWSUM",
+      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+      "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-16T09:30:03+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/WL6ADemWSUM/hqdefault.jpg",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe Why would an attacker go after your most secure system when your supplier is easier to reach? On this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027. First, Sophie revisits the trends that defined the year: npm supply chain compromises, AI agents with more reach than guardrails and a"
+    }
+  ]
+}
