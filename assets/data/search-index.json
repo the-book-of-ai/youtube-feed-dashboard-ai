@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:27:54+00:00",
+  "generated_at": "2026-12-16T01:27:50+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,63 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "K-ZKr2Icgfg",
+      "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+      "channel": "IBM Technology",
+      "date": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
+      "description": "Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain. 00:00 – What Is AI Existential Risk? 00:54 – Risk 1: AI Misalignment & Specification Gaming 03:32 – Safeguard 1: AI Interpretability 04:24 – Risk 2: Recursive",
+      "thumbnail": "https://i4.ytimg.com/vi/K-ZKr2Icgfg/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "8DEN90VhnRo",
+      "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+      "channel": "AI Engineer",
+      "date": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+      "description": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR quality while reducing token costs. Speaker info: Stephen Chin, Neo4j: - https://github.com/steveonjava Cassandra",
+      "thumbnail": "https://i1.ytimg.com/vi/8DEN90VhnRo/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "484DoByJwS8",
+      "title": "Uber’s AI Fixed it Mid-Ride (Part2)",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/484DoByJwS8",
+      "description": "",
+      "thumbnail": "https://i1.ytimg.com/vi/484DoByJwS8/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "KdHxXw0Pul0",
+      "title": "Qwen 4 Air: What to Expect from the next local LLM King?",
+      "channel": "Kai",
+      "date": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=KdHxXw0Pul0",
+      "description": "Qwen 4 Air scored 80.47 on Qwen's own computer-use test, 4 points behind GPT-6.1 Sol, and it took 192 requests per task to get there. Here is what to expect when the next Qwen 4 model lands as a local LLM on 16GB, 64GB and 128GB machines. On December 9th, a release note in Qwen's open-computer-use GitHub repository listed qwen4-air next to GPT-6.1 Sol (84.74) and DeepSeek V4.1 Flash 1017 (71.72) on OPCBench, 100 macOS tasks scored 0 to 100. About ten hours later the main branch was rewritten",
+      "thumbnail": "https://i4.ytimg.com/vi/KdHxXw0Pul0/hqdefault.jpg",
+      "themes": [
+        "LLMs"
+      ]
+    },
+    {
+      "id": "bQp756z71R0",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "channel": "AI Engineer",
+      "date": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+      "description": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping. Speaker info: - https://github.com/sortafreel -",
+      "thumbnail": "https://i3.ytimg.com/vi/bQp756z71R0/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Hardware"
+      ]
+    },
     {
       "id": "9CW96_X7LIk",
       "title": "Uber's AI Takes On 9,000 Bugs a Month",
@@ -35,6 +92,20 @@
       "themes": []
     },
     {
+      "id": "j5fVujCZtu8",
+      "title": "Sutando: My AI Stand - Chi Wang, AG2",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=j5fVujCZtu8",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind Sutando is an open-source personal AI",
+      "thumbnail": "https://i3.ytimg.com/vi/j5fVujCZtu8/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Evaluation",
+        "MCP"
+      ]
+    },
+    {
       "id": "jff02Et8VvA",
       "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
       "channel": "AI Engineer",
@@ -55,20 +126,6 @@
       "url": "https://www.youtube.com/watch?v=8IwsoNrZW1U",
       "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: The Agentic Web - Sarah Drasner, Google AI is reshaping the web from a place we",
       "thumbnail": "https://i1.ytimg.com/vi/8IwsoNrZW1U/hqdefault.jpg",
-      "themes": [
-        "Agents",
-        "Evaluation",
-        "MCP"
-      ]
-    },
-    {
-      "id": "j5fVujCZtu8",
-      "title": "Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind",
-      "channel": "Agentic AI Foundation",
-      "date": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=j5fVujCZtu8",
-      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind Sutando is an open-source personal AI",
-      "thumbnail": "https://i3.ytimg.com/vi/j5fVujCZtu8/hqdefault.jpg",
       "themes": [
         "Agents",
         "Evaluation",
