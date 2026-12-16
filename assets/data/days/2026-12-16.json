@@ -3,6 +3,75 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "d9EXwn1Eshs",
+      "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+      "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-16T20:00:29+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/d9EXwn1Eshs/hqdefault.jpg",
+      "description": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositories and pull requests. Speaker info: - https://ai.engineer/speakers/taylor-luttrell-williams -"
+    },
+    {
+      "id": "2IMs1v3t7tc",
+      "title": "Uber’s engineers take 1 month to fix 1 issue",
+      "url": "https://www.youtube.com/shorts/2IMs1v3t7tc",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-16T19:34:48+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/2IMs1v3t7tc/hqdefault.jpg"
+    },
+    {
+      "id": "Nw1gbMhA894",
+      "title": "AI-Powered Phishing Explained",
+      "url": "https://www.youtube.com/shorts/Nw1gbMhA894",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-16T17:00:27+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/Nw1gbMhA894/hqdefault.jpg",
+      "description": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI was used in the creation of the transcript and metadata for this video. #AIPhishing #Cybersecurity #AIThreats #EnterpriseSecurity #phishingattacks"
+    },
+    {
+      "id": "ASQOSHacnS8",
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-16T16:56:31+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/ASQOSHacnS8/hqdefault.jpg",
+      "description": "Almost all engineers at Block used AI – but it didn’t make shipping to production faster. How come? Today’s guest is Angie Jones, VP of Developer Experience at the Agentic AI Foundation, who’s also a Java Champion, and a maintainer of Goose, an open-source AI agent. At Block, she headed up AI education, teaching engineers and non-engineers how to use agents. She reflects on what high adoption numbers fail to capture, how Block heavily influenced the MCP protocol as an early design partner, and"
+    },
+    {
+      "id": "-pjvR6tIgMA",
+      "title": "OpenAI’s Skydive Just Obsolete So Many Startups",
+      "url": "https://www.youtube.com/watch?v=-pjvR6tIgMA",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-16T15:30:20+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/-pjvR6tIgMA/hqdefault.jpg",
+      "description": "OpenAI's Skydive in ChatGPT bills by the second at $120 an hour on OpenAI's own credit rate, and every ChatGPT Pro plan sells that same hour for $4.62. That 26x gap, not the feature list, decides which startups ChatGPT Skydive actually killed. Skydive streams your whole Mac desktop into GPT-6.1 Terra as live video and your voice in as audio, which is why it reacts 17x faster than ChatGPT's old screenshot-loop computer use (26x on Fastest, over 300 clicks a minute). It's also why it costs money"
+    },
+    {
+      "id": "5jxA7FRxFso",
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-16T14:00:25+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5jxA7FRxFso/hqdefault.jpg",
+      "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend. Speaker info: - https://ai.engineer/speakers/arundeep-nagaraj - https://github.com/nadetastic -"
+    },
+    {
+      "id": "xG8Y5wtiut4",
+      "title": "This can't be running on a phone...",
+      "url": "https://www.youtube.com/watch?v=xG8Y5wtiut4",
+      "channel": "Agent Zero",
+      "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
+      "published": "2026-12-16T12:54:10+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/xG8Y5wtiut4/hqdefault.jpg",
+      "description": "I ran Agent Zero Lite natively on my iPhone using Pocket Distro, with no jailbreak required. In 10 minutes, it built a cartoon Viking in a Clash of Clans style. Another 5 minutes later, it had added a walking animation and served everything in a locally hosted web gallery on the iPhone, complete with an interactive 3D viewer. GitHub: https://github.com/agent0ai/a0lite Web: https://agent-zero.ai Discord: https://discord.gg/B8KZKNsPpj X: https://x.com/Agent0ai Docker image: agent0ai/agent-zero"
+    },
+    {
       "id": "WL6ADemWSUM",
       "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
       "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
