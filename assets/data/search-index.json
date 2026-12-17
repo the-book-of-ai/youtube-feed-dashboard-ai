@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:47:01+00:00",
+  "generated_at": "2026-12-17T21:25:38+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -36,6 +36,16 @@
         "Evaluation",
         "MCP"
       ]
+    },
+    {
+      "id": "1AbJDzpefWo",
+      "title": "Engineer Built the First Canine Cancer Vaccine!",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/1AbJDzpefWo",
+      "description": "When vets said there was nothing left they could do for his rescue pup Rosie, an Australian data engineer teamed up with scientists, fed her tumor's DNA into ChatGPT and AlphaFold, and designed a custom mRNA vaccine. Weeks later, her tumors shrunk dramatically.",
+      "thumbnail": "https://i2.ytimg.com/vi/1AbJDzpefWo/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "ENfIOhcxbWg",
