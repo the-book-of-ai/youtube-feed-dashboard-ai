@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "zJ1hzQ2DZSA",
+      "title": "Stop Looking for DeepSeek V4.1 Flash 1214 Quants: I Just Found the Best One",
+      "url": "https://www.youtube.com/watch?v=zJ1hzQ2DZSA",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-17T15:30:13+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/zJ1hzQ2DZSA/hqdefault.jpg",
+      "description": "229 DeepSeek V4.1 Flash 1214 quants are on Hugging Face, and the best one to run locally is Unsloth's 1-bit UD-IQ1_M. It needs the same 139 GB of memory as AtomicChat's 2-bit file, and on the only test that ran both recipes at that size, the 1-bit one won. Every download page sorts GGUF files by two numbers, the file size and the bit label, and neither one tells you what fits your RAM and VRAM. 44 to 48% of a low-bit DeepSeek 1214 download is the Engram table (110.6 GB in IQ4_NL), which"
+    },
+    {
+      "id": "zUle9hrkafQ",
+      "title": "Keynote: Towards Building Safe & Secure Agentic AI - Dawn Song, UC Berkeley; Berkeley RDI; Meta",
+      "url": "https://www.youtube.com/watch?v=zUle9hrkafQ",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-17T15:00:06+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/zUle9hrkafQ/hqdefault.jpg",
+      "description": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents. --- Keynote: Towards Building Safe & Secure Agentic AI - Dawn Song, UC Berkeley; Berkeley RDI; Meta"
+    },
+    {
+      "id": "ENfIOhcxbWg",
+      "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+      "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-17T14:00:23+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/ENfIOhcxbWg/hqdefault.jpg",
+      "description": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice notes, plus ideas for proactive alerts. Speaker info: - https://www.jakubhojsan.com/ -"
+    },
+    {
+      "id": "czFRwQSDkgw",
+      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+      "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-17T12:00:22+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/czFRwQSDkgw/hqdefault.jpg",
+      "description": "Learn more about AI Safety here → https://ibm.biz/~8l3Cr7Wqy Does smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignment, cybersecurity, defense in depth, and governance can help manage advanced AI risks. 00:00 – Question Whether AI Catastrophic Risk Is Inevitable 01:11 – Separate Real AI Risks from Worst-Case Predictions 02:21 –"
+    }
+  ]
+}
