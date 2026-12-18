@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:56:18+00:00",
+  "generated_at": "2026-12-18T14:12:49+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,18 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "yvkDQRxMd84",
+      "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+      "channel": "IBM Technology",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~JFNZ58yBa Should you trust an AI agent like a spouse or like a new hire? This week on Mixture of Experts, host David Zax is joined by Olivia Buzek, Volkmar Uhlig and Aaron Baughman. First, OpenAI releases GPT-6.3 Astra, which can keep reasoning toward a goal for up to 24 hours, and Skydive, which lets people control a Mac by voice. The panel debates how much access an AI agent should get on a personal computer, and",
+      "thumbnail": "https://i2.ytimg.com/vi/yvkDQRxMd84/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "zJ1hzQ2DZSA",
       "title": "Stop Looking for DeepSeek V4.1 Flash 1214 Quants: I Just Found the Best One",
