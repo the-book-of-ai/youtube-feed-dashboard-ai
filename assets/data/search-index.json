@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:12:49+00:00",
+  "generated_at": "2026-12-18T19:08:56+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,16 @@
   ],
   "videos": [
     {
+      "id": "Ky6YeISP5KY",
+      "title": "Setting AI Ground Rules",
+      "channel": "IBM Technology",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/Ky6YeISP5KY",
+      "description": "AI models are simultaneously toddlers and PhDs—your job is to give them enough context to behave like experts. Discover how setting ground rules and pushing models into \"PhD mode\" transforms AI responses from generic to domain-specific brilliance. This practical approach to prompt engineering shows you how to structure context for better AI programming outcomes. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI was used in",
+      "thumbnail": "https://i4.ytimg.com/vi/Ky6YeISP5KY/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "yvkDQRxMd84",
       "title": "OpenAI's Skydive can run your Mac. Should you let it?",
       "channel": "IBM Technology",
@@ -22,6 +32,29 @@
       "themes": [
         "Agents"
       ]
+    },
+    {
+      "id": "q8Hdh2QSkiU",
+      "title": "CHINA Just Built an 80GB AI Mini PC | Without NVIDIA",
+      "channel": "Kai",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=q8Hdh2QSkiU",
+      "description": "China just built an 80GB AI mini PC that runs local AI without an NVIDIA GPU. Lenovo's AI Host P7 fits in a 300 gram box, draws 30 watts and claims local LLMs up to 125B, but only 48GB of that memory is fast. The P7 pairs a CIX P1 (12-core Arm, 32GB at 102.4 GB/s) with a Houmo M50 NPU (160 INT8 TOPS, 48GB at 153.6 GB/s), joined by a link of about 8 GB/s. It went on sale in China on December 16 for 17,999 yuan (about $2,684). The same 32GB + 48GB layout is already sold in the US as the Tiiny",
+      "thumbnail": "https://i2.ytimg.com/vi/q8Hdh2QSkiU/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
+    },
+    {
+      "id": "SKDx-VO1UXQ",
+      "title": "\"Software factories are going to be expensive\"",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/SKDx-VO1UXQ",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i4.ytimg.com/vi/SKDx-VO1UXQ/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "zJ1hzQ2DZSA",
