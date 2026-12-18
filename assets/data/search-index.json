@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:08:56+00:00",
+  "generated_at": "2026-12-18T22:57:55+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -44,6 +44,19 @@
       "themes": [
         "LLMs",
         "Hardware"
+      ]
+    },
+    {
+      "id": "Ps77ESL9D4g",
+      "title": "@claude Tool Calls Can Now Run for Days!",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/Ps77ESL9D4g",
+      "description": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What if your agent never had to sit and wait on a tool call again? David Soria Parra of Anthropic, co-creator of MCP, shows how MCP Tasks let tool calls run for “minutes, hours, and even days” while Claude keeps working. Ready to retire your polling tools? #AGNTCon #MCPCon #mcp #anthropic #claudecode mcptasks aiagents agenticaifoundation",
+      "thumbnail": "https://i1.ytimg.com/vi/Ps77ESL9D4g/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "MCP"
       ]
     },
     {

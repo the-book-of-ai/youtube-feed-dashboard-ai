@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "Ps77ESL9D4g",
+      "title": "@claude Tool Calls Can Now Run for Days!",
+      "url": "https://www.youtube.com/shorts/Ps77ESL9D4g",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-18T22:00:13+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Ps77ESL9D4g/hqdefault.jpg",
+      "description": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What if your agent never had to sit and wait on a tool call again? David Soria Parra of Anthropic, co-creator of MCP, shows how MCP Tasks let tool calls run for “minutes, hours, and even days” while Claude keeps working. Ready to retire your polling tools? #AGNTCon #MCPCon #mcp #anthropic #claudecode mcptasks aiagents agenticaifoundation"
+    },
+    {
       "id": "SKDx-VO1UXQ",
       "title": "\"Software factories are going to be expensive\"",
       "url": "https://www.youtube.com/shorts/SKDx-VO1UXQ",
