@@ -1,6 +1,6 @@
 {
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-12-19T14:27:13+00:00",
+  "generated_at": "2026-12-19T18:41:12+00:00",
   "today": "2026-12-19",
   "source": "https://raw.githubusercontent.com/DavidGeeraerts/AI/main/chapters/_07.1-youtube-xml-feeds.qmd",
   "section_found": true,
@@ -88,6 +88,7 @@
     }
   ],
   "days": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",

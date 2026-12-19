@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:27:13+00:00",
+  "generated_at": "2026-12-19T18:41:12+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,44 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "8MdOF02DH8w",
+      "title": "I Turned Agent Zero Into a Music Producer",
+      "channel": "Agent Zero",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=8MdOF02DH8w",
+      "description": "“Make a J Dilla style beat, dirty and dusty!” That’s the first prompt I give Agent Zero in this demo of Strudel Studio, a plugin I built that lets you live-code music by chatting with an AI agent. While the beat plays, I ask for a few changes and listen as Agent Zero rewrites the code. Then I try a grimy RZA beat, take a detour into industrial, and wrap up with an MF DOOM-inspired track built from real samples. Web: https://agent-zero.ai Discord: https://discord.gg/B8KZKNsPpj GitHub:",
+      "thumbnail": "https://i1.ytimg.com/vi/8MdOF02DH8w/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "ZEz3wMS1HWM",
+      "title": "GitHub’s Ex-CEO: “No Idea What All That Code Does”",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/shorts/ZEz3wMS1HWM",
+      "description": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What happens when your agents write the code and you open the pull request? Thomas Dohmke, former CEO of GitHub and now co-founder and CEO of Entire, says: ”With teams using coding agents at 57 pull requests a week, who’s reading them all? #AGNTCon #MCPCon #github #thomasdohmke #codingagents",
+      "thumbnail": "https://i3.ytimg.com/vi/ZEz3wMS1HWM/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
+    {
+      "id": "Dy-Jf_v8HFU",
+      "title": "China Just Made Your Cheap SSDs Beat RAM for AI Memory",
+      "channel": "Kai",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=Dy-Jf_v8HFU",
+      "description": "MiniMax MFlashKV puts an AI model's KV cache on $1.25-a-gigabyte SSDs instead of $220-a-gigabyte HBM, and the headlines say cheap SSDs now beat RAM for AI memory. The real story is stranger: the SSD's opponent was never RAM, it was starting over. On December 6th, MiniMax open-sourced MFlashKV, the engine that keeps MiniMax M4's KV cache (the record of every conversation an LLM is holding) on NVMe drives. The headline match, 38,500 tokens a second against 38,800 at 14.2 ms per token, was",
+      "thumbnail": "https://i1.ytimg.com/vi/Dy-Jf_v8HFU/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
+    },
     {
       "id": "Ky6YeISP5KY",
       "title": "Setting AI Ground Rules",
