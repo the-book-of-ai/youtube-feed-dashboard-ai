@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:38:04+00:00",
+  "generated_at": "2026-12-20T18:42:04+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -20,6 +20,18 @@
       "description": "Learn more about Open-Source AI here → https://ibm.biz/~vbgD2mGDk Not every open AI model is truly open source. Jeff Crume explains the differences between open-weight AI, open-source models, and open APIs, including model weights, training-data transparency, and licensing. Learn why access, deployment control, and security assurance aren't the same thing. 00:00 – What Does Open Mean for AI Models? 00:59 – Understand AI Model Weights 02:33 – See What Open-Weight Models Allow 03:30 – Understand",
       "thumbnail": "https://i1.ytimg.com/vi/tIbaq35JIe8/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "3J3ExNrq1cg",
+      "title": "How to Get the Most Tokens Per Second on Qwen 4-35B!",
+      "channel": "Kai",
+      "date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=3J3ExNrq1cg",
+      "description": "On one RTX 5090, Qwen 4 35B (Qwen4-35B-A3B) writes prose at 369 tokens per second and JSON at 1,080, and the only thing that changed was the text. Here's how to get the most tokens per second from Qwen 4 35B running locally on an 8GB to 32GB GPU or a Mac, and why your speed never matches the video. Measure first: what you write, how full the chat is, and peak versus average all move the number (one RTX 3060 guide's 195 tok/s settles to about 75 on real work). Then pull the levers in order: fit",
+      "thumbnail": "https://i4.ytimg.com/vi/3J3ExNrq1cg/hqdefault.jpg",
+      "themes": [
+        "Hardware"
+      ]
     },
     {
       "id": "8MdOF02DH8w",

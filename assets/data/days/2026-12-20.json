@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "3J3ExNrq1cg",
+      "title": "How to Get the Most Tokens Per Second on Qwen 4-35B!",
+      "url": "https://www.youtube.com/watch?v=3J3ExNrq1cg",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-20T15:30:38+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/3J3ExNrq1cg/hqdefault.jpg",
+      "description": "On one RTX 5090, Qwen 4 35B (Qwen4-35B-A3B) writes prose at 369 tokens per second and JSON at 1,080, and the only thing that changed was the text. Here's how to get the most tokens per second from Qwen 4 35B running locally on an 8GB to 32GB GPU or a Mac, and why your speed never matches the video. Measure first: what you write, how full the chat is, and peak versus average all move the number (one RTX 3060 guide's 195 tok/s settles to about 75 on real work). Then pull the levers in order: fit"
+    },
+    {
       "id": "tIbaq35JIe8",
       "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
       "url": "https://www.youtube.com/watch?v=tIbaq35JIe8",
