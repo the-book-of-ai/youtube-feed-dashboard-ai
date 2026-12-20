@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "tIbaq35JIe8",
+      "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
+      "url": "https://www.youtube.com/watch?v=tIbaq35JIe8",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-20T12:00:27+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/tIbaq35JIe8/hqdefault.jpg",
+      "description": "Learn more about Open-Source AI here → https://ibm.biz/~vbgD2mGDk Not every open AI model is truly open source. Jeff Crume explains the differences between open-weight AI, open-source models, and open APIs, including model weights, training-data transparency, and licensing. Learn why access, deployment control, and security assurance aren't the same thing. 00:00 – What Does Open Mean for AI Models? 00:59 – Understand AI Model Weights 02:33 – See What Open-Weight Models Allow 03:30 – Understand"
+    }
+  ]
+}
