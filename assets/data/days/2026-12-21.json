@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "5Jw0WFsRhqg",
+      "title": "Why attackers want to steal AI keys",
+      "url": "https://www.youtube.com/shorts/5Jw0WFsRhqg",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-21T17:56:07+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5Jw0WFsRhqg/hqdefault.jpg",
+      "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
       "id": "Kk25mhGvTsU",
       "title": "JEPA Is this the End of LLMs?",
       "url": "https://www.youtube.com/watch?v=Kk25mhGvTsU",
