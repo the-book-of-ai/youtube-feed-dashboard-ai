@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:20:29+00:00",
+  "generated_at": "2026-12-22T17:03:18+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,28 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "uvnB5U1Iego",
+      "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+      "channel": "IBM Technology",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+      "description": "Learn more about Streamhouse here → https://ibm.biz/~qOZEVD2qd ETL isn't dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-time data pipelines can overcome batch delays while preserving familiar ETL practices. 00:00 – See Why AI Agents Need Current Data 00:34 – Connect AI Agents to Multiple Data Sources 01:05 – Understand Batch ETL and",
+      "thumbnail": "https://i2.ytimg.com/vi/uvnB5U1Iego/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "Q7gbuoaPWWM",
+      "title": "ChatGPT Ada Made Everyone Shocked but...",
+      "channel": "Kai",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",
+      "description": "ChatGPT Ada shocked everyone, but you can't use it. And on an outside exam, a model anyone can buy scored 33.7 to its 33.6. Its real name is GPT-Ada, and it isn't in ChatGPT at all. OpenAI only gives it to companies and research labs it approves, through a new program called OpenAI Voyager. So in this video, we look at what GPT-Ada really did, where public models like Claude Opus 5.6, Claude Sonnet 5.6 and GPT-6.3 Astra already match or beat it, and what it all means for the graphics card in",
+      "thumbnail": "https://i2.ytimg.com/vi/Q7gbuoaPWWM/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "5Jw0WFsRhqg",
       "title": "Why attackers want to steal AI keys",
