@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "lPZQhJBZIHw",
+      "title": "“Fine tuning is a bet against AI model scaling”",
+      "url": "https://www.youtube.com/shorts/lPZQhJBZIHw",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-22T17:00:19+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/lPZQhJBZIHw/hqdefault.jpg",
+      "description": "with Rahul Sengottuvelu, CTO at Ramp See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
       "id": "Q7gbuoaPWWM",
       "title": "ChatGPT Ada Made Everyone Shocked but...",
       "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",

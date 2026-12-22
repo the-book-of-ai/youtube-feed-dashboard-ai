@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:03:18+00:00",
+  "generated_at": "2026-12-22T22:16:33+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "lPZQhJBZIHw",
+      "title": "“Fine tuning is a bet against AI model scaling”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/lPZQhJBZIHw",
+      "description": "with Rahul Sengottuvelu, CTO at Ramp See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i1.ytimg.com/vi/lPZQhJBZIHw/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "uvnB5U1Iego",
       "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
