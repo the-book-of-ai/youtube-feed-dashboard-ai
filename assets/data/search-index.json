@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:41:57+00:00",
+  "generated_at": "2026-12-23T10:38:38+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "g51aR_1GHM0",
+      "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
+      "channel": "IBM Technology",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=g51aR_1GHM0",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~h9vqJZNtU If world leaders' passports aren't safe, how's yours doing? This week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, attackers are tearing through unpatched web servers using NemesIIS, a critical flaw in Microsoft's ASP.NET. Huntress has already counted more than 3,000",
+      "thumbnail": "https://i4.ytimg.com/vi/g51aR_1GHM0/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "lPZQhJBZIHw",
       "title": "“Fine tuning is a bet against AI model scaling”",
