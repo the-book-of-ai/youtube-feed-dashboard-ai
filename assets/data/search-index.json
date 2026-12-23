@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:16:33+00:00",
+  "generated_at": "2026-12-23T02:41:57+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
       "description": "Learn more about Streamhouse here → https://ibm.biz/~qOZEVD2qd ETL isn't dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-time data pipelines can overcome batch delays while preserving familiar ETL practices. 00:00 – See Why AI Agents Need Current Data 00:34 – Connect AI Agents to Multiple Data Sources 01:05 – Understand Batch ETL and",
       "thumbnail": "https://i2.ytimg.com/vi/uvnB5U1Iego/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "7mVeQW_XTGs",
+      "title": "Companies want more Revenue, Not More Agents!",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/7mVeQW_XTGs",
+      "description": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 More agents, more PRs, more features. So why isn't the business impressed? J.R. Storment, Executive Director of the Tokenomics Foundation, shares the side of AI that's \"less cool\" than shipping, and what the industry can learn from cloud. #AGNTCon #MCPCon #Tokenomics #AIEconomics #TokenomicsFoundation",
+      "thumbnail": "https://i4.ytimg.com/vi/7mVeQW_XTGs/hqdefault.jpg",
       "themes": [
         "Agents"
       ]
