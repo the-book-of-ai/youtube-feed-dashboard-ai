@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:52:30+00:00",
+  "generated_at": "2026-12-23T23:22:38+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -65,6 +65,18 @@
       "thumbnail": "https://i1.ytimg.com/vi/Xmwzp6xVEcI/hqdefault.jpg",
       "themes": [
         "Evaluation"
+      ]
+    },
+    {
+      "id": "SH9Jo0JqjtA",
+      "title": "AI Got Better. Did the Code?",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/SH9Jo0JqjtA",
+      "description": "On stage at AGNTCon + MCPCon Europe in Amsterdam. Does your company have a ticket-to-PR agent yet? “You’re falling behind,” jokes Dex Horthy, CEO and co-founder of HumanLayer. But once the agent writes the code in minutes, what happens to the review? #AGNTCon #MCPCon #humanlayer #codereview",
+      "thumbnail": "https://i4.ytimg.com/vi/SH9Jo0JqjtA/hqdefault.jpg",
+      "themes": [
+        "Agents"
       ]
     },
     {
