@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:38:38+00:00",
+  "generated_at": "2026-12-23T18:03:11+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,16 @@
   ],
   "videos": [
     {
+      "id": "P0qu8KeqbFY",
+      "title": "Your Data Storage Problem",
+      "channel": "IBM Technology",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/P0qu8KeqbFY",
+      "description": "Why are companies storing personal information they don't even need for their services? This short explores a critical question in modern cybersecurity: if you're going to collect data, you must protect it—but the better option might be not collecting it at all. Learn why local device storage empowers users and reduces organizational risk, and why trust in data protection is at an all-time low. Discover practical approaches to data minimization and privacy-first design. #DataPrivacy",
+      "thumbnail": "https://i1.ytimg.com/vi/P0qu8KeqbFY/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "g51aR_1GHM0",
       "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
       "channel": "IBM Technology",
@@ -20,6 +30,42 @@
       "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~h9vqJZNtU If world leaders' passports aren't safe, how's yours doing? This week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, attackers are tearing through unpatched web servers using NemesIIS, a critical flaw in Microsoft's ASP.NET. Huntress has already counted more than 3,000",
       "thumbnail": "https://i4.ytimg.com/vi/g51aR_1GHM0/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "WOWr9BhMWe8",
+      "title": "Recent trend: a CPU crunch",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/WOWr9BhMWe8",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i4.ytimg.com/vi/WOWr9BhMWe8/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "KIadIqLawJs",
+      "title": "I Tested 5 Coding Harnesses for Qwen 4 35B So You Don't Have To",
+      "channel": "Kai",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=KIadIqLawJs",
+      "description": "Best harness for Qwen 4 35B: Claude Code, Codex, Pi, OpenCode and Qwen Code compared on the same local LLM, by score and by the minutes each one costs on your own GPU. Start with a 14-day free trial of the Advanced plan: https://coderabbit.link/kaiexplains-001 Claude Code tops the Harness Leaderboard at 62.1%, but rerunning the same harness flips 28.3% of the answers and swapping harnesses flips 31.4%, so most of that ranking is noise. The time is not. On an RTX 3060 12GB, a 30-step job works",
+      "thumbnail": "https://i4.ytimg.com/vi/KIadIqLawJs/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware",
+        "Coding"
+      ]
+    },
+    {
+      "id": "Xmwzp6xVEcI",
+      "title": "Decepticon Built Evil Version of Claude Code for Hacking",
+      "channel": "Kai",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
+      "description": "Decepticon AI is the free, open source tool people call \"Claude Code for hacking\". It runs its own attacks, and in version 2.2.2 the human approval gate is off and the spending cap is set to unlimited. Most videos rank this AI hacker by its 98% XBOW benchmark score, but XBOW now calls that test outdated. This one puts Decepticon next to Claude Code and asks which safety controls made the trip: who approves an action, what stops the bill, what keeps it on target, and what it sends back home.",
+      "thumbnail": "https://i1.ytimg.com/vi/Xmwzp6xVEcI/hqdefault.jpg",
+      "themes": [
+        "Evaluation"
+      ]
     },
     {
       "id": "lPZQhJBZIHw",

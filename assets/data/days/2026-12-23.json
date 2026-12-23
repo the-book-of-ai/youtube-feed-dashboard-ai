@@ -3,6 +3,46 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "P0qu8KeqbFY",
+      "title": "Your Data Storage Problem",
+      "url": "https://www.youtube.com/shorts/P0qu8KeqbFY",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-23T17:00:05+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/P0qu8KeqbFY/hqdefault.jpg",
+      "description": "Why are companies storing personal information they don't even need for their services? This short explores a critical question in modern cybersecurity: if you're going to collect data, you must protect it—but the better option might be not collecting it at all. Learn why local device storage empowers users and reduces organizational risk, and why trust in data protection is at an all-time low. Discover practical approaches to data minimization and privacy-first design. #DataPrivacy"
+    },
+    {
+      "id": "WOWr9BhMWe8",
+      "title": "Recent trend: a CPU crunch",
+      "url": "https://www.youtube.com/shorts/WOWr9BhMWe8",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-23T15:30:19+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/WOWr9BhMWe8/hqdefault.jpg",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "Xmwzp6xVEcI",
+      "title": "Decepticon Built Evil Version of Claude Code for Hacking",
+      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-23T15:30:13+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Xmwzp6xVEcI/hqdefault.jpg",
+      "description": "Decepticon AI is the free, open source tool people call \"Claude Code for hacking\". It runs its own attacks, and in version 2.2.2 the human approval gate is off and the spending cap is set to unlimited. Most videos rank this AI hacker by its 98% XBOW benchmark score, but XBOW now calls that test outdated. This one puts Decepticon next to Claude Code and asks which safety controls made the trip: who approves an action, what stops the bill, what keeps it on target, and what it sends back home."
+    },
+    {
+      "id": "KIadIqLawJs",
+      "title": "I Tested 5 Coding Harnesses for Qwen 4 35B So You Don't Have To",
+      "url": "https://www.youtube.com/watch?v=KIadIqLawJs",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-23T10:30:24+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/KIadIqLawJs/hqdefault.jpg",
+      "description": "Best harness for Qwen 4 35B: Claude Code, Codex, Pi, OpenCode and Qwen Code compared on the same local LLM, by score and by the minutes each one costs on your own GPU. Start with a 14-day free trial of the Advanced plan: https://coderabbit.link/kaiexplains-001 Claude Code tops the Harness Leaderboard at 62.1%, but rerunning the same harness flips 28.3% of the answers and swapping harnesses flips 31.4%, so most of that ranking is noise. The time is not. On an RTX 3060 12GB, a 30-step job works"
+    },
+    {
       "id": "g51aR_1GHM0",
       "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
       "url": "https://www.youtube.com/watch?v=g51aR_1GHM0",
