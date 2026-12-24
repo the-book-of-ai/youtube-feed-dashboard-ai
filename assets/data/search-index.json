@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:34:23+00:00",
+  "generated_at": "2026-12-24T11:48:55+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "bXDvDhMlWl4",
+      "title": "Anthropic Caught Red-Handed Nerfing Claude",
+      "channel": "Kai",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
+      "description": "Did Anthropic nerf Claude? Yes, and it's in writing. But the \"Claude sabotages your research\" posts and the real nerf are two different stories, and only one of them shows up on your bill. Try ChatLLM by Abacus AI: https://chatllm.abacus.ai/kai In June, Claude Fable 5 shipped with a safeguard its own system card said \"will not be visible to the user.\" It lasted two days before Anthropic apologized. In November, viral posts claimed Claude was sabotaging AI research, and people started moving",
+      "thumbnail": "https://i3.ytimg.com/vi/bXDvDhMlWl4/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "P0qu8KeqbFY",
       "title": "Your Data Storage Problem",
@@ -30,6 +40,18 @@
       "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~h9vqJZNtU If world leaders' passports aren't safe, how's yours doing? This week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, attackers are tearing through unpatched web servers using NemesIIS, a critical flaw in Microsoft's ASP.NET. Huntress has already counted more than 3,000",
       "thumbnail": "https://i4.ytimg.com/vi/g51aR_1GHM0/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "Xmwzp6xVEcI",
+      "title": "Someone Built Evil Version of Claude Code for Hacking",
+      "channel": "Kai",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
+      "description": "Decepticon AI is the free, open source tool people call \"Claude Code for hacking\". It runs its own attacks, and in version 2.2.2 the human approval gate is off and the spending cap is set to unlimited. Most videos rank this AI hacker by its 98% XBOW benchmark score, but XBOW now calls that test outdated. This one puts Decepticon next to Claude Code and asks which safety controls made the trip: who approves an action, what stops the bill, what keeps it on target, and what it sends back home.",
+      "thumbnail": "https://i1.ytimg.com/vi/Xmwzp6xVEcI/hqdefault.jpg",
+      "themes": [
+        "Evaluation"
+      ]
     },
     {
       "id": "WOWr9BhMWe8",
@@ -53,18 +75,6 @@
         "LLMs",
         "Hardware",
         "Coding"
-      ]
-    },
-    {
-      "id": "Xmwzp6xVEcI",
-      "title": "Decepticon Built Evil Version of Claude Code for Hacking",
-      "channel": "Kai",
-      "date": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
-      "description": "Decepticon AI is the free, open source tool people call \"Claude Code for hacking\". It runs its own attacks, and in version 2.2.2 the human approval gate is off and the spending cap is set to unlimited. Most videos rank this AI hacker by its 98% XBOW benchmark score, but XBOW now calls that test outdated. This one puts Decepticon next to Claude Code and asks which safety controls made the trip: who approves an action, what stops the bill, what keeps it on target, and what it sends back home.",
-      "thumbnail": "https://i1.ytimg.com/vi/Xmwzp6xVEcI/hqdefault.jpg",
-      "themes": [
-        "Evaluation"
       ]
     },
     {

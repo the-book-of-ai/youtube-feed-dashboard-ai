@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "bXDvDhMlWl4",
+      "title": "Anthropic Caught Red-Handed Nerfing Claude",
+      "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-24T10:30:23+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/bXDvDhMlWl4/hqdefault.jpg",
+      "description": "Did Anthropic nerf Claude? Yes, and it's in writing. But the \"Claude sabotages your research\" posts and the real nerf are two different stories, and only one of them shows up on your bill. Try ChatLLM by Abacus AI: https://chatllm.abacus.ai/kai In June, Claude Fable 5 shipped with a safeguard its own system card said \"will not be visible to the user.\" It lasted two days before Anthropic apologized. In November, viral posts claimed Claude was sabotaging AI research, and people started moving"
+    }
+  ]
+}

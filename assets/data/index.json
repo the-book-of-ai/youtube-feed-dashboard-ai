@@ -1,7 +1,7 @@
 {
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-12-24T03:34:23+00:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T11:48:55+00:00",
+  "today": "2026-12-24",
   "source": "https://raw.githubusercontent.com/DavidGeeraerts/AI/main/chapters/_07.1-youtube-xml-feeds.qmd",
   "section_found": true,
   "channels": [
@@ -9,19 +9,19 @@
       "name": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm4Sy7W36u_ZFOZWX9cd07w",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Agent Zero",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "Agentic AI Foundation",
       "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgkApalw5crKXOtr_mqtPQg",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Agentic AI Foundation",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "AI Engineer",
@@ -45,10 +45,10 @@
       "name": "Armin Ronacher",
       "channel_id": "UC-mexo-76-J1MlQM8NkWCYw",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-mexo-76-J1MlQM8NkWCYw",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Armin Ronacher",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "IBM Technology",
@@ -63,10 +63,10 @@
       "name": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgUfJoPtkt7-RiiuYh4vmGA",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Kai",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "The Pragmatic Engineer",
@@ -81,13 +81,14 @@
       "name": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMUy_WsUIYbM_hKR9drb9dA",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Julia Turc",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     }
   ],
   "days": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
