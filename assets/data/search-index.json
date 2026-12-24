@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:48:55+00:00",
+  "generated_at": "2026-12-24T19:04:41+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,32 @@
   ],
   "videos": [
     {
+      "id": "TDVSP1ragTA",
+      "title": "What Drives AI Costs? From Model Size to AI Agents",
+      "channel": "IBM Technology",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=TDVSP1ragTA",
+      "description": "Learn more about AI TCO & Usage here → https://ibm.biz/~yVPudkAhh What really drives the cost of AI? Martin Keen explains how model training, inference, latency, traffic, data, and infrastructure affect AI costs. Learn why chatbots, batch workloads, and AI agents have different cost drivers, and why cost per completed task matters more than token pricing alone. 00:00 – What Actually Drives the Cost of AI? 00:32 – Compare AI Build Costs vs. Run Costs 01:00 – Understand Model Training Costs 01:31",
+      "thumbnail": "https://i1.ytimg.com/vi/TDVSP1ragTA/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Inference"
+      ]
+    },
+    {
+      "id": "DgNnWKhlo6s",
+      "title": "Is Qwen4 35B Still The Best Local AI?",
+      "channel": "Kai",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "description": "Is Qwen 4 still the best local AI, or should you switch to Muse Glimmer 1.5? I lined up 23 head-to-head tests to find the best local LLM for your card. Qwen 4 35B A3B was the easy pick for a home PC until Meta released Muse Glimmer 1.5 30B. Across 23 published tests from benchmark labs, GitHub, Reddit and YouTube, Glimmer has the better result in 10 and Qwen in 6. The rest are level, split or speed only. Which one finishes first depends on the job, and you can check it on your own PC with two",
+      "thumbnail": "https://i1.ytimg.com/vi/DgNnWKhlo6s/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Evaluation"
+      ]
+    },
+    {
       "id": "bXDvDhMlWl4",
       "title": "Anthropic Caught Red-Handed Nerfing Claude",
       "channel": "Kai",
@@ -19,6 +45,16 @@
       "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
       "description": "Did Anthropic nerf Claude? Yes, and it's in writing. But the \"Claude sabotages your research\" posts and the real nerf are two different stories, and only one of them shows up on your bill. Try ChatLLM by Abacus AI: https://chatllm.abacus.ai/kai In June, Claude Fable 5 shipped with a safeguard its own system card said \"will not be visible to the user.\" It lasted two days before Anthropic apologized. In November, viral posts claimed Claude was sabotaging AI research, and people started moving",
       "thumbnail": "https://i3.ytimg.com/vi/bXDvDhMlWl4/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "IUTb0W5h9uo",
+      "title": "\"Your engineering buddy is called Inspect\"",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/IUTb0W5h9uo",
+      "description": "with Veeral Patel (Head of Applied AI) at Ramp See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i2.ytimg.com/vi/IUTb0W5h9uo/hqdefault.jpg",
       "themes": []
     },
     {
