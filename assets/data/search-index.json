@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:59:20+00:00",
+  "generated_at": "2026-12-25T20:44:47+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,29 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "Gzwiwv1SBNw",
+      "title": "“The best competition is with yourself”",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/Gzwiwv1SBNw",
+      "description": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i4.ytimg.com/vi/Gzwiwv1SBNw/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "M5pn7z-vQNw",
+      "title": "This Free Tool Can Make Your Local AI Inference 83x Faster (NeuralSplice)",
+      "channel": "Kai",
+      "date": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=M5pn7z-vQNw",
+      "description": "NeuralSplice claims 83x faster local AI. Here's what that number really measures, and a two-minute test to see if your own local LLM is losing that speed right now. NeuralSplice is a free, open source AI tool that sits in front of the engine you already run: llama.cpp, vLLM, Ollama, Strata or MLX. On one RTX 3090 24 GB running Qwen 4 35B A3B, a follow-up question on a 246,000-token chat went from 94 seconds to 1.13. But the server that tester already used took 1.79 seconds, and a few hours",
+      "thumbnail": "https://i2.ytimg.com/vi/M5pn7z-vQNw/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Inference"
+      ]
+    },
     {
       "id": "HZSI0NxhhFY",
       "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
