@@ -1,7 +1,7 @@
 {
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-12-25T06:42:36+00:00",
-  "today": "2026-12-24",
+  "generated_at": "2026-12-25T14:59:20+00:00",
+  "today": "2026-12-25",
   "source": "https://raw.githubusercontent.com/DavidGeeraerts/AI/main/chapters/_07.1-youtube-xml-feeds.qmd",
   "section_found": true,
   "channels": [
@@ -9,10 +9,10 @@
       "name": "Agent Zero",
       "channel_id": "UCm4Sy7W36u_ZFOZWX9cd07w",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm4Sy7W36u_ZFOZWX9cd07w",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Agent Zero",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "Agentic AI Foundation",
@@ -27,28 +27,28 @@
       "name": "AI Engineer",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "AI Engineer",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "Andrej Karpathy",
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Andrej Karpathy",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "Armin Ronacher",
       "channel_id": "UC-mexo-76-J1MlQM8NkWCYw",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-mexo-76-J1MlQM8NkWCYw",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Armin Ronacher",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "IBM Technology",
@@ -63,10 +63,10 @@
       "name": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgUfJoPtkt7-RiiuYh4vmGA",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Kai",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     },
     {
       "name": "The Pragmatic Engineer",
@@ -81,13 +81,14 @@
       "name": "Julia Turc",
       "channel_id": "UCMUy_WsUIYbM_hKR9drb9dA",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMUy_WsUIYbM_hKR9drb9dA",
-      "feed_name": null,
-      "status": "error",
-      "videos": 0,
-      "error": "HTTP 503 after 5 attempts"
+      "feed_name": "Julia Turc",
+      "status": "ok",
+      "videos": 15,
+      "error": null
     }
   ],
   "days": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:42:36+00:00",
+  "generated_at": "2026-12-25T14:59:20+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,18 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "HZSI0NxhhFY",
+      "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
+      "channel": "IBM Technology",
+      "date": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=HZSI0NxhhFY",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~nxBZodh5q What will we trust AI to do in 2027 that we don't today? This week on Mixture of Experts, guest host Aili McConnon is joined by Jessica Nahulan, Deepa Krishnan and Judith Aquino to make their AI predictions for 2027. First, Jessica predicts shoppers will start letting AI agents complete their purchases. But who's responsible when an order goes wrong? Next, drawing on what she's seeing in Georgia, Deepa",
+      "thumbnail": "https://i1.ytimg.com/vi/HZSI0NxhhFY/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "TDVSP1ragTA",
       "title": "What Drives AI Costs? From Model Size to AI Agents",
