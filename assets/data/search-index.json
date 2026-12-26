@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:32:36+00:00",
+  "generated_at": "2026-12-26T23:52:32+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "As1axGBM9po",
+      "title": "Steal These 3 AI Slop Fixes",
+      "channel": "Agentic AI Foundation",
+      "date": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/As1axGBM9po",
+      "description": "On stage at AGNTCon + MCPCon Europe in Amsterdam Tired of cleaning up AI slop? Dex Horthy, CEO and co-founder of HumanLayer, shares three things you can use today, including one for TypeScript devs: \"Go get this repo right now.\" Show Me skill: npx skills add humanlayer/skills --skill show-me Anti-slop rules by Dillon Mulroy: github.com/dmmulroy/anti-slop Newer version of these rules: github.com/cloudflare/oxlint-config",
+      "thumbnail": "https://i2.ytimg.com/vi/As1axGBM9po/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "pOXjgLcSyN4",
       "title": "I Tested Dory 2.0: The End of 35B Models? (LOOPED)",

@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "As1axGBM9po",
+      "title": "Steal These 3 AI Slop Fixes",
+      "url": "https://www.youtube.com/shorts/As1axGBM9po",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-26T22:40:57+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/As1axGBM9po/hqdefault.jpg",
+      "description": "On stage at AGNTCon + MCPCon Europe in Amsterdam Tired of cleaning up AI slop? Dex Horthy, CEO and co-founder of HumanLayer, shares three things you can use today, including one for TypeScript devs: \"Go get this repo right now.\" Show Me skill: npx skills add humanlayer/skills --skill show-me Anti-slop rules by Dillon Mulroy: github.com/dmmulroy/anti-slop Newer version of these rules: github.com/cloudflare/oxlint-config"
+    },
+    {
       "id": "T4v1HNh3sy8",
       "title": "CPU crunch - Anthropic is even feeling it",
       "url": "https://www.youtube.com/shorts/T4v1HNh3sy8",
