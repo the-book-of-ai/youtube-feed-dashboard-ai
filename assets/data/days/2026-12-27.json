@@ -3,6 +3,36 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "erZS_cWqVoM",
+      "title": "Are code reviews dead?",
+      "url": "https://www.youtube.com/shorts/erZS_cWqVoM",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-27T16:00:16+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/erZS_cWqVoM/hqdefault.jpg",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "nEkQ_v6_K88",
+      "title": "MemKernel | Is This The End of Vector Databases?",
+      "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-27T15:30:37+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/nEkQ_v6_K88/hqdefault.jpg",
+      "description": "MemKernel is a free, open source AI agent memory layer in one 128 KB file. On a 12 GB card, Qwen 4 35B went from 3 to 12 right answers out of 12. But in the maker's own 500-question test it got 339 right, and it forgets what the AI told you far more often than what you told it. This video explains the AI agent memory architecture in plain words: how a long-term memory for AI works without a vector database, what this LLM memory keeps and loses, how text notes compare with Mem0 and Honcho, and"
+    },
+    {
+      "id": "jz0tnXM9a0I",
+      "title": "One Bash Tool Can Replace a Stack of Agent Tools",
+      "url": "https://www.youtube.com/shorts/jz0tnXM9a0I",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-27T15:00:11+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/jz0tnXM9a0I/hqdefault.jpg",
+      "description": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work. Full talk from AI Engineer Code Summit https://youtu.be/AnUH-wLTizU"
+    },
+    {
       "id": "AM5A4yig7UY",
       "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
       "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",

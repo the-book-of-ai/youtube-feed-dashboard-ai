@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:48:05+00:00",
+  "generated_at": "2026-12-27T18:59:59+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,32 @@
   ],
   "videos": [
     {
+      "id": "jz0tnXM9a0I",
+      "title": "One Bash Tool Can Replace a Stack of Agent Tools",
+      "channel": "AI Engineer",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/jz0tnXM9a0I",
+      "description": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work. Full talk from AI Engineer Code Summit https://youtu.be/AnUH-wLTizU",
+      "thumbnail": "https://i3.ytimg.com/vi/jz0tnXM9a0I/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "nEkQ_v6_K88",
+      "title": "MemKernel | Is This The End of Vector Databases?",
+      "channel": "Kai",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+      "description": "MemKernel is a free, open source AI agent memory layer in one 128 KB file. On a 12 GB card, Qwen 4 35B went from 3 to 12 right answers out of 12. But in the maker's own 500-question test it got 339 right, and it forgets what the AI told you far more often than what you told it. This video explains the AI agent memory architecture in plain words: how a long-term memory for AI works without a vector database, what this LLM memory keeps and loses, how text notes compare with Mem0 and Honcho, and",
+      "thumbnail": "https://i3.ytimg.com/vi/nEkQ_v6_K88/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "LLMs",
+        "Hardware"
+      ]
+    },
+    {
       "id": "AM5A4yig7UY",
       "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
       "channel": "IBM Technology",
@@ -22,6 +48,16 @@
       "themes": [
         "Agents"
       ]
+    },
+    {
+      "id": "erZS_cWqVoM",
+      "title": "Are code reviews dead?",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/erZS_cWqVoM",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i2.ytimg.com/vi/erZS_cWqVoM/hqdefault.jpg",
+      "themes": []
     },
     {
       "id": "DMhL3UD7x5I",
