@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-27",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "AM5A4yig7UY",
+      "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+      "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-27T12:00:07+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/AM5A4yig7UY/hqdefault.jpg",
+      "description": "Learn more about Medallion Architecture here → https://ibm.biz/~HzxNVscLI AI agents can act in milliseconds and still make decisions using stale data. Shelby Fink explains how Medallion Architecture refines data through Bronze, Silver, and Gold, and why scheduled pipelines can delay that process. Learn how streaming data, continuous refinement, and governance help deliver current, trusted information to real-time AI agents. 00:00 – Why AI Agents Need Real-Time Medallion Data 00:42 – Understand"
+    }
+  ]
+}

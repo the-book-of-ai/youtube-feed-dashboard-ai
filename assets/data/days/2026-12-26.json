@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "DMhL3UD7x5I",
+      "title": "When Coding Agents Became an Everyday Tool",
+      "url": "https://www.youtube.com/shorts/DMhL3UD7x5I",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-27T03:00:30+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/DMhL3UD7x5I/hqdefault.jpg",
+      "description": "Simon Willison (@swillison) puts the turning point in November 2025. What changed with Claude Opus 4.5 from @anthropic-ai and GPT-5.1 from @OpenAI? Full talk from AI Engineer Code Summit https://youtu.be/9RKrSF9d2SE"
+    },
+    {
       "id": "As1axGBM9po",
       "title": "Steal These 3 AI Slop Fixes",
       "url": "https://www.youtube.com/shorts/As1axGBM9po",
