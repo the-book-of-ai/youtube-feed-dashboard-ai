@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:03:51+00:00",
+  "generated_at": "2026-12-28T12:04:53+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "EBOcP1_LBjQ",
+      "title": "Who Reviews Hundreds of Pull Requests a Day?",
+      "channel": "AI Engineer",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/EBOcP1_LBjQ",
+      "description": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make. Full talk from AI Engineer Code Summit https://youtu.be/OU0iA4Xo3Xw",
+      "thumbnail": "https://i2.ytimg.com/vi/EBOcP1_LBjQ/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "jz0tnXM9a0I",
       "title": "One Bash Tool Can Replace a Stack of Agent Tools",

@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "EBOcP1_LBjQ",
+      "title": "Who Reviews Hundreds of Pull Requests a Day?",
+      "url": "https://www.youtube.com/shorts/EBOcP1_LBjQ",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-28T03:00:38+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/EBOcP1_LBjQ/hqdefault.jpg",
+      "description": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make. Full talk from AI Engineer Code Summit https://youtu.be/OU0iA4Xo3Xw"
+    },
+    {
       "id": "erZS_cWqVoM",
       "title": "Are code reviews dead?",
       "url": "https://www.youtube.com/shorts/erZS_cWqVoM",
