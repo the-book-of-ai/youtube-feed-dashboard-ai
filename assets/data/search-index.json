@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:47:34+00:00",
+  "generated_at": "2026-12-29T13:49:50+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,16 @@
   ],
   "videos": [
     {
+      "id": "Z3rvGt5TVTM",
+      "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+      "channel": "IBM Technology",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
+      "description": "Learn more about choosing between AI APIs & Self-Hosted AI here → https://ibm.biz/~2VbbQbMDd Should you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn when managed services, self-hosting, or hybrid AI deployment make sense and how each affects control over your AI systems. 00:00 – Choose Between AI APIs and Self-Hosted Models 00:13 – See How Hosted AI APIs",
+      "thumbnail": "https://i3.ytimg.com/vi/Z3rvGt5TVTM/hqdefault.jpg",
+      "themes": []
+    },
+    {
       "id": "sarJmP5fFbw",
       "title": "Turn Your Last 1,000 Review Comments Into 20 Checks",
       "channel": "AI Engineer",
@@ -20,6 +30,18 @@
       "description": "Ankit Jain of Aviator explains how to mine recurring feedback and put it to work in CI. Full talk from AI Engineer Code Summit https://youtu.be/Hs6nyeN5-bw",
       "thumbnail": "https://i4.ytimg.com/vi/sarJmP5fFbw/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "CT_DhVgO4Y4",
+      "title": "The Agent Made Up an Email. The Judge Approved It.",
+      "channel": "AI Engineer",
+      "date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/CT_DhVgO4Y4",
+      "description": "Brian Kennedy of ZoomInfo checks the tool logs. The agent had no way to send the email it claimed to schedule. The @Salesforce record creation failed too. Full talk from AI Engineer Code Summit https://youtu.be/DQwcuXgAIA0",
+      "thumbnail": "https://i4.ytimg.com/vi/CT_DhVgO4Y4/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
     },
     {
       "id": "btWcH2HHlUQ",
@@ -47,7 +69,7 @@
     },
     {
       "id": "1SV4AYubI6A",
-      "title": "Anthropic Just Launched Model 8….",
+      "title": "Anthropic Just Revealed Model 8….",
       "channel": "Kai",
       "date": "2026-12-28",
       "url": "https://www.youtube.com/watch?v=1SV4AYubI6A",

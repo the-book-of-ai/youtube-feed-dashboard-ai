@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "CT_DhVgO4Y4",
+      "title": "The Agent Made Up an Email. The Judge Approved It.",
+      "url": "https://www.youtube.com/shorts/CT_DhVgO4Y4",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-29T03:00:02+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/CT_DhVgO4Y4/hqdefault.jpg",
+      "description": "Brian Kennedy of ZoomInfo checks the tool logs. The agent had no way to send the email it claimed to schedule. The @Salesforce record creation failed too. Full talk from AI Engineer Code Summit https://youtu.be/DQwcuXgAIA0"
+    },
+    {
       "id": "btWcH2HHlUQ",
       "title": "Oncall at Anthropic: alerts go to an AI agent first",
       "url": "https://www.youtube.com/shorts/btWcH2HHlUQ",
@@ -14,7 +24,7 @@
     },
     {
       "id": "1SV4AYubI6A",
-      "title": "Anthropic Just Launched Model 8….",
+      "title": "Anthropic Just Revealed Model 8….",
       "url": "https://www.youtube.com/watch?v=1SV4AYubI6A",
       "channel": "Kai",
       "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
