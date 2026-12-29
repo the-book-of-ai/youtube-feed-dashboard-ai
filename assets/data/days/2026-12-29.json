@@ -3,6 +3,46 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "jCSgEBL_Ev0",
+      "title": "When AI Gets Really Good at Doing the Wrong Thing",
+      "url": "https://www.youtube.com/shorts/jCSgEBL_Ev0",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-29T17:00:37+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/jCSgEBL_Ev0/hqdefault.jpg",
+      "description": "AI loops can make systems smarter and more effective, but what happens when AI becomes exceptionally good at doing the wrong thing? As AI systems become more autonomous, human oversight and guardrails are essential to keeping them on track. Discover why building better AI isn't just about improving performance, but also ensuring AI delivers the right results, the right way. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI"
+    },
+    {
+      "id": "aIMYxBI6EYA",
+      "title": "A data center where you can pull any cable out of the wall",
+      "url": "https://www.youtube.com/shorts/aIMYxBI6EYA",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-29T16:00:15+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/aIMYxBI6EYA/hqdefault.jpg",
+      "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "-yhOY0S1ufo",
+      "title": "I Ran Full Qwen 4 35B on My 8GB Laptop",
+      "url": "https://www.youtube.com/watch?v=-yhOY0S1ufo",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-29T15:30:21+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/-yhOY0S1ufo/hqdefault.jpg",
+      "description": "Can you run the full Qwen 4 35B on an 8GB laptop with no GPU? On the right MacBook, yes: about 5 tokens a second, with every expert it asks for. On Windows, it depends on your SSD. Qwen 35B is one of the best local AI models you can download, but the original needs 69GB of memory. New engines keep the busiest parts in RAM and read the rest from your SSD. This video shows the one sum that tells you how fast a local LLM like this can run on your laptop, before you download anything. It's free,"
+    },
+    {
+      "id": "2xO9EckDzKE",
+      "title": "How to Stop an Agent From Taking Migration Shortcuts",
+      "url": "https://www.youtube.com/shorts/2xO9EckDzKE",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-29T15:00:08+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/2xO9EckDzKE/hqdefault.jpg",
+      "description": "Justin Poehnelt shows how to protect a public API with ast-grep rules and code owners. Full talk from AI Engineer Code Summit https://youtu.be/BLXKd0IUqM8"
+    },
+    {
       "id": "Z3rvGt5TVTM",
       "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
       "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:49:50+00:00",
+  "generated_at": "2026-12-29T21:25:52+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,43 @@
   ],
   "videos": [
     {
+      "id": "jCSgEBL_Ev0",
+      "title": "When AI Gets Really Good at Doing the Wrong Thing",
+      "channel": "IBM Technology",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/jCSgEBL_Ev0",
+      "description": "AI loops can make systems smarter and more effective, but what happens when AI becomes exceptionally good at doing the wrong thing? As AI systems become more autonomous, human oversight and guardrails are essential to keeping them on track. Discover why building better AI isn't just about improving performance, but also ensuring AI delivers the right results, the right way. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI",
+      "thumbnail": "https://i3.ytimg.com/vi/jCSgEBL_Ev0/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
+      "id": "-yhOY0S1ufo",
+      "title": "I Ran Full Qwen 4 35B on My 8GB Laptop",
+      "channel": "Kai",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=-yhOY0S1ufo",
+      "description": "Can you run the full Qwen 4 35B on an 8GB laptop with no GPU? On the right MacBook, yes: about 5 tokens a second, with every expert it asks for. On Windows, it depends on your SSD. Qwen 35B is one of the best local AI models you can download, but the original needs 69GB of memory. New engines keep the busiest parts in RAM and read the rest from your SSD. This video shows the one sum that tells you how fast a local LLM like this can run on your laptop, before you download anything. It's free,",
+      "thumbnail": "https://i2.ytimg.com/vi/-yhOY0S1ufo/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
+    },
+    {
+      "id": "2xO9EckDzKE",
+      "title": "How to Stop an Agent From Taking Migration Shortcuts",
+      "channel": "AI Engineer",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/2xO9EckDzKE",
+      "description": "Justin Poehnelt shows how to protect a public API with ast-grep rules and code owners. Full talk from AI Engineer Code Summit https://youtu.be/BLXKd0IUqM8",
+      "thumbnail": "https://i3.ytimg.com/vi/2xO9EckDzKE/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
+    {
       "id": "Z3rvGt5TVTM",
       "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
       "channel": "IBM Technology",
@@ -19,6 +56,16 @@
       "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
       "description": "Learn more about choosing between AI APIs & Self-Hosted AI here → https://ibm.biz/~2VbbQbMDd Should you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn when managed services, self-hosting, or hybrid AI deployment make sense and how each affects control over your AI systems. 00:00 – Choose Between AI APIs and Self-Hosted Models 00:13 – See How Hosted AI APIs",
       "thumbnail": "https://i3.ytimg.com/vi/Z3rvGt5TVTM/hqdefault.jpg",
+      "themes": []
+    },
+    {
+      "id": "aIMYxBI6EYA",
+      "title": "A data center where you can pull any cable out of the wall",
+      "channel": "The Pragmatic Engineer",
+      "date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/aIMYxBI6EYA",
+      "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i2.ytimg.com/vi/aIMYxBI6EYA/hqdefault.jpg",
       "themes": []
     },
     {
