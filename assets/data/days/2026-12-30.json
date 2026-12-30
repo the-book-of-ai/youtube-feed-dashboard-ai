@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-30",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "m9_vREW9O3A",
+      "title": "We Made AI Smart. But Did We Make It Good?",
+      "url": "https://www.youtube.com/shorts/m9_vREW9O3A",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-30T17:00:37+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/m9_vREW9O3A/hqdefault.jpg",
+      "description": "We've spent over 50 years making AI smarter, but how much time have we spent making it behave responsibly? As AI agents become more autonomous, intelligence alone isn't enough. Just like children learning boundaries, AI systems need to understand acceptable behavior. The challenge isn't just building smarter AI, but building AI we can trust. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://www.ibm.com/forms/news-mkt-52954 AI was used in the creation of the"
+    },
+    {
+      "id": "iz4N7v1awbY",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://www.youtube.com/watch?v=iz4N7v1awbY",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-30T16:02:14+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/iz4N7v1awbY/hqdefault.jpg",
+      "description": "How can you engineer “career luck” in tech for yourself? Shawn “swyx” Wang is an engineer who co-founded the AI Engineer conference series and hosts the Latent Space podcast. However, few people know that he is a career changer: he worked for a decade in the finance industry, and at the age of 30, he took off a year to learn to code and break into the tech industry. And it worked: in his first year as a software engineer, he was already moderating the React subreddit and presented at React"
+    },
+    {
+      "id": "YkkIYdQolY0",
+      "title": "Claude Just Passed 2 Billion MCP Tool Calls!",
+      "url": "https://www.youtube.com/shorts/YkkIYdQolY0",
+      "channel": "Agentic AI Foundation",
+      "channel_id": "UCgkApalw5crKXOtr_mqtPQg",
+      "published": "2026-12-30T16:01:40+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/YkkIYdQolY0/hqdefault.jpg",
+      "description": "David Soria Parra, co-creator of MCP at Anthropic, on why general knowledge work needs connectivity, and how Claude just crossed 2 billion MCP tool calls."
+    },
+    {
+      "id": "gDvUIHGmiP8",
+      "title": "Taking away your “driver's license” to ship code",
+      "url": "https://www.youtube.com/shorts/gDvUIHGmiP8",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-30T16:00:37+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/gDvUIHGmiP8/hqdefault.jpg",
+      "description": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "a6OdEQMb69Q",
+      "title": "Anthropic Hacks 16 Million Claude Users…",
+      "url": "https://www.youtube.com/watch?v=a6OdEQMb69Q",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2026-12-30T15:30:30+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/a6OdEQMb69Q/hqdefault.jpg",
+      "description": "\"Anthropic hacks 16 million Claude users\" is the claim. I found no evidence of a hack. But Claude Desktop did hide a device check called Umber Finch. Is it Claude spyware, and did it run on your PC? Posts online call it Anthropic spyware, Claude Desktop spyware, Claude malware and a Claude hidden scanner. Anthropic, the AI company led by Dario Amodei, calls it a fraud prevention test. I compare the developers' teardown with Anthropic's own help page to show what the Claude Umber Finch file"
+    },
+    {
+      "id": "v8-AMSrHFc4",
+      "title": "Never Let a Pull Request Rewrite Its Own Review Rules",
+      "url": "https://www.youtube.com/shorts/v8-AMSrHFc4",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-30T15:00:14+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/v8-AMSrHFc4/hqdefault.jpg",
+      "description": "Luke Alvoeiro of Factory explains why the judge tests the branch but reads its policy from main. Full talk from AI Engineer Code Summit https://youtu.be/PEkRWqhBbl4"
+    },
+    {
+      "id": "4PhI4smC4pw",
+      "title": "Can AI fix the security problems it creates? IBM's Jeff Crume checks his crystal ball",
+      "url": "https://www.youtube.com/watch?v=4PhI4smC4pw",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-30T09:30:37+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/4PhI4smC4pw/hqdefault.jpg",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~MwRrslEqX We've spent decades making AI smarter. Will 2027 be the year we teach it how to behave? This week on Security Intelligence, IBM Distinguished Engineer Jeff Crume joins host Patrick Austin for a year-end special looking back at 2026 and ahead to what 2027 holds for defenders. First, the bad news: Cybercrime is increasingly operating like a business, rogue AI agents are misbehaving and the time it takes"
+    }
+  ]
+}
