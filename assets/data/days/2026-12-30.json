@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "ziDmifk9XRc",
+      "title": "An Agent Is a While Loop. What Goes Inside It?",
+      "url": "https://www.youtube.com/shorts/ziDmifk9XRc",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-31T03:00:35+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/ziDmifk9XRc/hqdefault.jpg",
+      "description": "Owen Kephart of Vercel walks through the loop that turns a model response into a tool call. Full talk from AI Engineer Code Summit https://youtu.be/8ySD9XA19_Y"
+    },
+    {
       "id": "m9_vREW9O3A",
       "title": "We Made AI Smart. But Did We Make It Good?",
       "url": "https://www.youtube.com/shorts/m9_vREW9O3A",

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "IVWK9njNV7o",
+      "title": "Why Search Breaks When an Agent Writes the Query",
+      "url": "https://www.youtube.com/shorts/IVWK9njNV7o",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2026-12-31T15:00:23+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/IVWK9njNV7o/hqdefault.jpg",
+      "description": "Jeffrey Pinner of Exa compares short @Google queries with the constraints agents pack into a single search. Full talk from AI Engineer Code Summit https://youtu.be/4P4T9fvAsmA"
+    },
+    {
+      "id": "YApiUrerPtA",
+      "title": "At Anthropic, Product Managers push code to production",
+      "url": "https://www.youtube.com/shorts/YApiUrerPtA",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2026-12-31T13:00:34+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/YApiUrerPtA/hqdefault.jpg",
+      "description": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "Ui3NfHhkhZI",
+      "title": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+      "url": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2026-12-31T12:00:14+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/Ui3NfHhkhZI/hqdefault.jpg",
+      "description": "Learn more about Context Engineering here → https://ibm.biz/~55cXYdtv5 AI coding agents need to divide work without losing context. Martin Keen explains how skills provide reusable instructions while subagents handle delegated tasks in separate context windows. Learn when to use skills, subagents, both, or neither to manage context and coordinate complex AI coding workflows. 00:00 – Compare Skills vs. Subagents for AI Coding Agents 00:36 – Understand the AI Agent Context Window 01:30 – See How"
+    }
+  ]
+}
