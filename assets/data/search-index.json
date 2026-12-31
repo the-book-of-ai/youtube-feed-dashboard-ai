@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:35:51+00:00",
+  "generated_at": "2026-12-31T22:01:43+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -34,6 +34,19 @@
       "themes": [
         "Agents",
         "Coding"
+      ]
+    },
+    {
+      "id": "VlmW0w_uUiE",
+      "title": "China Just Showed a 96GB Gaming GPU.  But there's a Catch.",
+      "channel": "Kai",
+      "date": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=VlmW0w_uUiE",
+      "description": "China just showed a 96GB gaming GPU, the Moore Threads MTT S180. It has three times the memory of an RTX 5090, and on paper it matches an RTX 5080. The catch is how much of that speed you'd actually get. The man who used to run Nvidia's business in China is behind this 96GB graphics card. So is Nvidia vs China a real fight now? In games, the first outside benchmark puts it next to an RTX 5060. As a local AI GPU it has a second catch: the company's other cards, including the MTT S80, used only",
+      "thumbnail": "https://i3.ytimg.com/vi/VlmW0w_uUiE/hqdefault.jpg",
+      "themes": [
+        "Hardware",
+        "Evaluation"
       ]
     },
     {
