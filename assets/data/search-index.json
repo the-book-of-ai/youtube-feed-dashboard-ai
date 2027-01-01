@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:37:36+00:00",
+  "generated_at": "2027-01-01T20:14:27+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -12,6 +12,31 @@
   ],
   "videos": [
     {
+      "id": "gVnMNEBkpj8",
+      "title": "What Would You Build If Inference Were 10x Faster?",
+      "channel": "AI Engineer",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/gVnMNEBkpj8",
+      "description": "Natalie Serrino (@gimletlabs) on the products that become possible when latency drops. Full talk from AI Engineer Code Summit https://youtu.be/5cLSqc4i3WY",
+      "thumbnail": "https://i4.ytimg.com/vi/gVnMNEBkpj8/hqdefault.jpg",
+      "themes": [
+        "Inference"
+      ]
+    },
+    {
+      "id": "5omyUGgEhR0",
+      "title": "Is This The End of VRAM Limits?",
+      "channel": "Kai",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=5omyUGgEhR0",
+      "description": "Long chats fill your VRAM, not just the model. KVBits cuts that AI memory (the KV cache) 72x, and a 24GB card went from 3 long chats to 169. On Qwen 4, the saving is under 3x. Here's the KV cache explained simply, what KV cache compression makes a local LLM forget, and how to fix out of memory errors tonight on 6GB to 32GB cards, AMD and Mac. SETTINGS 1. Raise your context length first (Ollama starts at about 4K tokens under 24GB VRAM) 2. Still out of memory? Use 8-bit KV cache quantization:",
+      "thumbnail": "https://i2.ytimg.com/vi/5omyUGgEhR0/hqdefault.jpg",
+      "themes": [
+        "LLMs",
+        "Hardware"
+      ]
+    },
+    {
       "id": "6M6NGnJP1WA",
       "title": "Inside AI's black box: The year in interpretability",
       "channel": "IBM Technology",
@@ -20,6 +45,18 @@
       "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~UaMjS5DRr This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. First, they cover the basics: what a model is made of, why models are grown rather than programmed and why a single neuron can respond to both a cat's face and a car. Next, they examine why understanding how models work matters",
       "thumbnail": "https://i3.ytimg.com/vi/6M6NGnJP1WA/hqdefault.jpg",
       "themes": []
+    },
+    {
+      "id": "H-O7aL7zS8g",
+      "title": "\"Software development is dead, software engineering is not\"",
+      "channel": "The Pragmatic Engineer",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/H-O7aL7zS8g",
+      "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+      "thumbnail": "https://i1.ytimg.com/vi/H-O7aL7zS8g/hqdefault.jpg",
+      "themes": [
+        "Coding"
+      ]
     },
     {
       "id": "IVWK9njNV7o",

@@ -3,6 +3,36 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "H-O7aL7zS8g",
+      "title": "\"Software development is dead, software engineering is not\"",
+      "url": "https://www.youtube.com/shorts/H-O7aL7zS8g",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published": "2027-01-01T16:00:31+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/H-O7aL7zS8g/hqdefault.jpg",
+      "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "id": "5omyUGgEhR0",
+      "title": "Is This The End of VRAM Limits?",
+      "url": "https://www.youtube.com/watch?v=5omyUGgEhR0",
+      "channel": "Kai",
+      "channel_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+      "published": "2027-01-01T15:30:03+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5omyUGgEhR0/hqdefault.jpg",
+      "description": "Long chats fill your VRAM, not just the model. KVBits cuts that AI memory (the KV cache) 72x, and a 24GB card went from 3 long chats to 169. On Qwen 4, the saving is under 3x. Here's the KV cache explained simply, what KV cache compression makes a local LLM forget, and how to fix out of memory errors tonight on 6GB to 32GB cards, AMD and Mac. SETTINGS 1. Raise your context length first (Ollama starts at about 4K tokens under 24GB VRAM) 2. Still out of memory? Use 8-bit KV cache quantization:"
+    },
+    {
+      "id": "gVnMNEBkpj8",
+      "title": "What Would You Build If Inference Were 10x Faster?",
+      "url": "https://www.youtube.com/shorts/gVnMNEBkpj8",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2027-01-01T15:00:13+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/gVnMNEBkpj8/hqdefault.jpg",
+      "description": "Natalie Serrino (@gimletlabs) on the products that become possible when latency drops. Full talk from AI Engineer Code Summit https://youtu.be/5cLSqc4i3WY"
+    },
+    {
       "id": "6M6NGnJP1WA",
       "title": "Inside AI's black box: The year in interpretability",
       "url": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
