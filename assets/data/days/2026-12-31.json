@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "kjpMxTT3ec0",
+      "title": "Five Coding Agents, Twenty Questions Each",
+      "url": "https://www.youtube.com/shorts/kjpMxTT3ec0",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2027-01-01T03:00:27+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/kjpMxTT3ec0/hqdefault.jpg",
+      "description": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted. Full talk from AI Engineer Code Summit https://youtu.be/6zJIyE-Wy_8"
+    },
+    {
       "id": "VlmW0w_uUiE",
       "title": "China Just Showed a 96GB Gaming GPU.  But there's a Catch.",
       "url": "https://www.youtube.com/watch?v=VlmW0w_uUiE",

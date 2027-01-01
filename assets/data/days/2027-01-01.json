@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-01",
+  "timezone": "America/Los_Angeles",
+  "videos": [
+    {
+      "id": "6M6NGnJP1WA",
+      "title": "Inside AI's black box: The year in interpretability",
+      "url": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
+      "channel": "IBM Technology",
+      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "published": "2027-01-01T09:30:02+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/6M6NGnJP1WA/hqdefault.jpg",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~UaMjS5DRr This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. First, they cover the basics: what a model is made of, why models are grown rather than programmed and why a single neuron can respond to both a cat's face and a car. Next, they examine why understanding how models work matters"
+    }
+  ]
+}

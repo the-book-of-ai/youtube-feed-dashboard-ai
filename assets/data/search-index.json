@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:59:50+00:00",
+  "generated_at": "2027-01-01T11:37:36+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,16 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "6M6NGnJP1WA",
+      "title": "Inside AI's black box: The year in interpretability",
+      "channel": "IBM Technology",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~UaMjS5DRr This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. First, they cover the basics: what a model is made of, why models are grown rather than programmed and why a single neuron can respond to both a cat's face and a car. Next, they examine why understanding how models work matters",
+      "thumbnail": "https://i3.ytimg.com/vi/6M6NGnJP1WA/hqdefault.jpg",
+      "themes": []
+    },
     {
       "id": "IVWK9njNV7o",
       "title": "Why Search Breaks When an Agent Writes the Query",
@@ -31,6 +41,19 @@
       "url": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
       "description": "Learn more about Context Engineering here → https://ibm.biz/~55cXYdtv5 AI coding agents need to divide work without losing context. Martin Keen explains how skills provide reusable instructions while subagents handle delegated tasks in separate context windows. Learn when to use skills, subagents, both, or neither to manage context and coordinate complex AI coding workflows. 00:00 – Compare Skills vs. Subagents for AI Coding Agents 00:36 – Understand the AI Agent Context Window 01:30 – See How",
       "thumbnail": "https://i2.ytimg.com/vi/Ui3NfHhkhZI/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Coding"
+      ]
+    },
+    {
+      "id": "kjpMxTT3ec0",
+      "title": "Five Coding Agents, Twenty Questions Each",
+      "channel": "AI Engineer",
+      "date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/kjpMxTT3ec0",
+      "description": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted. Full talk from AI Engineer Code Summit https://youtu.be/6zJIyE-Wy_8",
+      "thumbnail": "https://i4.ytimg.com/vi/kjpMxTT3ec0/hqdefault.jpg",
       "themes": [
         "Agents",
         "Coding"
