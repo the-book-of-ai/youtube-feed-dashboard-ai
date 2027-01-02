@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:07:12+00:00",
+  "generated_at": "2027-01-02T15:37:41+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,34 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "DMn2PHRUlVo",
+      "title": "I Ran Qwen 4 on a $16 CPU (No GPU Needed)",
+      "channel": "Kai",
+      "date": "2027-01-02",
+      "url": "https://www.youtube.com/watch?v=DMn2PHRUlVo",
+      "description": "Qwen 4 local on a $16 CPU with no GPU: the 35B model writes 18.8 tokens per second on an old Xeon E5-2690 v4. But the RAM costs $376, and there's a wait the thumbnails leave out. Try Lumo Code, the private, open source AI coding agent for your terminal: https://www.proton.me/kaiexplains Want to run AI locally without buying a graphics card? I break down Junk GPU Lab's Qwen 4 35B test to show what this local LLM build really costs, and who should copy it. Chapters: 0:00 The $16 CPU that runs",
+      "thumbnail": "https://i1.ytimg.com/vi/DMn2PHRUlVo/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "LLMs",
+        "Hardware",
+        "Coding"
+      ]
+    },
+    {
+      "id": "QMmdX1EG9o8",
+      "title": "Agent Memory Has a Staleness Problem",
+      "channel": "AI Engineer",
+      "date": "2027-01-02",
+      "url": "https://www.youtube.com/shorts/QMmdX1EG9o8",
+      "description": "Ankit Mathur (@Databricks) explains what happens when agents keep conflicting notes and nobody reconciles them. Full talk from AI Engineer Code Summit https://youtu.be/1KedACPCONk",
+      "thumbnail": "https://i2.ytimg.com/vi/QMmdX1EG9o8/hqdefault.jpg",
+      "themes": [
+        "Agents",
+        "Hardware"
+      ]
+    },
     {
       "id": "Ke8eJ1CjAiI",
       "title": "Where to Put Guardrails in an Agent Loop",
