@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:26:24+00:00",
+  "generated_at": "2027-01-02T08:07:12+00:00",
   "themes": [
     "Agents",
     "LLMs",
@@ -11,6 +11,18 @@
     "Coding"
   ],
   "videos": [
+    {
+      "id": "Ke8eJ1CjAiI",
+      "title": "Where to Put Guardrails in an Agent Loop",
+      "channel": "AI Engineer",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/Ke8eJ1CjAiI",
+      "description": "Frank Coyle (@BerkeleyNews) shows how hooks let you intervene when a prompt arrives or a permission request fires. Full talk from AI Engineer Code Summit https://youtu.be/438fSpJ-FjE",
+      "thumbnail": "https://i4.ytimg.com/vi/Ke8eJ1CjAiI/hqdefault.jpg",
+      "themes": [
+        "Agents"
+      ]
+    },
     {
       "id": "gVnMNEBkpj8",
       "title": "What Would You Build If Inference Were 10x Faster?",

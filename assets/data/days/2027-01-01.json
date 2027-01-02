@@ -3,6 +3,16 @@
   "timezone": "America/Los_Angeles",
   "videos": [
     {
+      "id": "Ke8eJ1CjAiI",
+      "title": "Where to Put Guardrails in an Agent Loop",
+      "url": "https://www.youtube.com/shorts/Ke8eJ1CjAiI",
+      "channel": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "published": "2027-01-02T03:00:37+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/Ke8eJ1CjAiI/hqdefault.jpg",
+      "description": "Frank Coyle (@BerkeleyNews) shows how hooks let you intervene when a prompt arrives or a permission request fires. Full talk from AI Engineer Code Summit https://youtu.be/438fSpJ-FjE"
+    },
+    {
       "id": "H-O7aL7zS8g",
       "title": "\"Software development is dead, software engineering is not\"",
       "url": "https://www.youtube.com/shorts/H-O7aL7zS8g",
